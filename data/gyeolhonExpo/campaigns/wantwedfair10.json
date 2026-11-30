@@ -1,0 +1,208 @@
+{
+  "campaign_id": "wantwedfair10",
+  "gather_name": "대전 원트웨딩 웨딩박람회",
+  "organizer_name": "패밀리투어",
+  "seo_metadata": {
+    "title": "대전 원트웨딩 웨딩박람회 | DCC 12월 최대 할인 및 방문 혜택",
+    "meta_description": "2026년 12월 19일~20일, DCC 대전 컨벤션센터에서 열리는 대전 원트웨딩 웨딩박람회! 스드메 최대 50% 할인, 혼수·예물 특전 및 방문 계약자 특별 선물을 지금 바로 확인하고 사전등록하세요.",
+    "keywords": [
+      "대전웨딩박람회",
+      "결혼준비",
+      "대전스드메",
+      "대전웨딩홀",
+      "원트웨딩",
+      "DCC웨딩박람회",
+      "대전혼수",
+      "결혼박람회일정",
+      "웨딩박람회혜택",
+      "대전결혼준비"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "이번 대전 원트웨딩 웨딩박람회, 참가를 고민 중이시라면 아래 정보를 참고해보세요. 결혼 준비의 시작부터 마무리까지 한자리에서 효율적으로 비교할 수 있는 기회로, 12월 19일부터 20일까지 DCC 대전 컨벤션센터에서 진행됩니다.",
+    "benefits_description": "이번 박람회에서는 방문객 대상 스타벅스 텀블러 등 실속 있는 선물을 제공하며, 계약 시 웨딩홀 할인 및 혼수 브랜드별 특별 혜택이 기다리고 있습니다. 특히 스드메 패키지 최대 50% 할인 등 예비부부의 경제적 부담을 덜어줄 다채로운 혜택이 준비되어 있습니다. 현장 상담 시 추가 할인과 업그레이드 등 박람회 전용 프로모션이 적용되므로, 실속 있는 결혼 준비를 원하신다면 이번 일정을 놓치지 마세요.",
+    "summary_for_search": "12월 19일~20일 DCC 대전 컨벤션센터에서 개최되는 대전 원트웨딩 웨딩박람회. 스드메 최대 50% 할인, 혼수 특별 혜택 및 방문·계약 사은품 증정. 대전 예비부부를 위한 실속 있는 결혼 준비 필수 코스입니다."
+  },
+  "marketing_hooks": {
+    "primary_headline": "결혼 준비의 모든 것, 대전 원트웨딩 웨딩박람회에서 한 번에!",
+    "secondary_headline": "스드메 최대 50% 할인부터 혼수 상담 특별 사은품까지, 12월 대전 최대 웨딩 이벤트",
+    "urgency_text": "12월 19일~20일, 단 이틀간 진행되는 특별 혜택!",
+    "call_to_action_text": "지금 무료 참가 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "현장 방문 시 스타벅스 텀블러 증정",
+      "선착순 경품 추첨"
+    ],
+    "contract_benefits": [
+      "스드메 패키지 최대 50% 할인",
+      "웨딩홀 대관료 및 식대 추가 할인",
+      "혼수(가전·예물·한복·정장) 브랜드별 25~30% 할인",
+      "허니문 여행지별 특전 및 할인"
+    ],
+    "special_events": [
+      "웨딩 드레스 피팅 체험",
+      "1:1 맞춤 웨딩 컨설팅",
+      "웨딩홀 투어 예약 지원"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "display_date": "12월 19일(토) ~ 12월 20일(일)",
+      "original_display_date": "12월 19일(토) ~ 12월 20일(일)"
+    },
+    "location": {
+      "sido": "대전",
+      "sido_en": "daejeon",
+      "sigungu": "유성구",
+      "sigungu_en": "yuseong",
+      "address": "대전 유성구 엑스포로 107",
+      "venue": "DCC 대전 컨벤션센터 1층 특별행사장",
+      "parking_info": "DCC 내 주차장 이용 가능 (상세 정보는 홈페이지 사전등록 확인)",
+      "region_code": "chungcheong"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "예식 예정일"
+    ],
+    "gift_conditions": "박람회 현장 방문 및 상담 완료 시 혜택 제공 (사전등록 필수)",
+    "trust_indicators": [
+      "대전 최대 규모 웨딩 박람회",
+      "검증된 스드메·혼수 업체 입점",
+      "1:1 전문가 맞춤 상담 보장"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "대전 원트웨딩 웨딩박람회",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": {
+        "@type": "Place",
+        "name": "DCC 대전 컨벤션센터",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1층 특별행사장",
+          "addressLocality": "대전 유성구",
+          "addressCountry": "KR"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "패밀리투어",
+        "url": "https://ad.cpaad.co.kr/wantwedfair10/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회는 누구나 무료로 입장할 수 있나요?",
+        "answer": "사전등록을 완료하시면 무료 입장이 가능합니다."
+      },
+      {
+        "question": "주차장은 어떻게 이용하나요?",
+        "answer": "DCC 대전 컨벤션센터 주차장을 이용할 수 있으며, 박람회 상황에 따라 주차 지원 여부를 확인하시기 바랍니다."
+      },
+      {
+        "question": "상담만 받아도 사은품을 주나요?",
+        "answer": "방문 및 현장 상담 완료 시 다양한 사은품과 혜택이 준비되어 있습니다."
+      },
+      {
+        "question": "스드메 패키지 가격을 미리 알 수 있나요?",
+        "answer": "박람회 현장에서 1:1 맞춤 상담을 통해 예산과 취향에 맞는 패키지 견적을 안내받으실 수 있습니다."
+      },
+      {
+        "question": "어떤 업체들이 참가하나요?",
+        "answer": "웨딩홀, 스튜디오, 드레스, 메이크업(스드메)을 비롯하여 예물, 예복, 한복, 혼수가전, 허니문 업체가 다양하게 참가합니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞두고 막막함을 느끼는 예비부부, 합리적인 비용으로 스드메를 준비하고 싶은 커플, 대전 지역 내에서 웨딩홀부터 혼수가전까지 한자리에서 비교하고 싶은 신혼부부 모두에게 적합합니다. 박람회는 전문 웨딩 컨설턴트와의 1:1 상담을 통해 개인의 취향과 예산에 맞춘 맞춤형 웨딩 플랜을 제안받을 수 있어, 결혼 준비가 처음인 분들에게 실질적인 가이드를 제공합니다.",
+    "exhibitor_highlights": [
+      "웨딩 스튜디오",
+      "웨딩 드레스 샵",
+      "메이크업 전문 업체",
+      "웨딩홀 리스트 상담",
+      "혼수(예물, 예복, 한복, 가전)",
+      "허니문 여행사"
+    ],
+    "comparison_hooks": [
+      "현장 상담 시 전용 추가 할인 혜택 제공",
+      "대전 지역 최다 웨딩 브랜드 입점",
+      "업체별 1:1 전문 컨설팅 및 실시간 견적 비교 가능"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "웨딩박람회 준비물",
+      "대전 웨딩홀 추천",
+      "스드메 패키지 비용",
+      "결혼 박람회 예약 방법",
+      "대전 웨딩박람회 일정",
+      "신혼여행 패키지 비교",
+      "웨딩 컨설팅 후기",
+      "혼수 가전 준비 리스트",
+      "예복 브랜드 추천",
+      "웨딩박람회 계약 주의사항"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "대전 웨딩홀 전체 리스트",
+        "category": "wedding_hall"
+      },
+      {
+        "anchor": "스드메 등급표 및 가격 안내",
+        "category": "sdm"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "본식스냅",
+      "허니문",
+      "가전",
+      "결혼준비",
+      "예복",
+      "한복"
+    ]
+  },
+  "social_meta": {
+    "og_title": "대전 웨딩박람회 정보 확인! 스드메 최대 50% 할인",
+    "og_description": "12월 19일~20일 DCC! 대전 예비부부를 위한 최대 웨딩 혜택 총집합. 지금 사전등록하고 혜택 챙기세요.",
+    "hashtags": [
+      "#대전웨딩박람회",
+      "#대전결혼준비",
+      "#원트웨딩",
+      "#대전웨딩홀",
+      "#대전스드메",
+      "#예비부부",
+      "#결혼준비",
+      "#DCC웨딩박람회",
+      "#웨딩박람회혜택",
+      "#대전예신"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/wantwedfair10/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_nMNwN8flrYplF5aT86FyuCj1X7YAI5.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_68LHKfBjGkTZ.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_8Z9iBxLIaPhKSdw25rvak63eSte.jpg"
+  },
+  "updated_at": "2026-11-30 13:31:49"
+}
