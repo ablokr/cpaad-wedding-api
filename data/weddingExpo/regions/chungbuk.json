@@ -1247,5 +1247,205 @@
     },
     "updated_at": "2026-11-26 20:12:57",
     "revenue": 50000
+  },
+  {
+    "idx": 1330,
+    "campaign_id": "familywedding11",
+    "gather_name": "청주 OSCO 웨딩박람회",
+    "organizer_name": "패밀리투어",
+    "seo_metadata": {
+      "title": "청주 OSCO 웨딩박람회 | 상담만 받아도 스타벅스 텀블러 증정",
+      "meta_description": "12월 19일~20일, 청주오스코에서 열리는 청주 웨딩박람회! 스드메 할인부터 허니문, 예물, 혼수 가전까지 한자리에서 비교하세요. 지금 사전 등록하고 상담 선물과 계약 혜택을 확인하세요.",
+      "keywords": [
+        "청주웨딩박람회",
+        "청주결혼준비",
+        "청주스드메",
+        "청주웨딩홀",
+        "청주예물",
+        "청주허니문",
+        "청주혼수가전",
+        "충북웨딩박람회",
+        "청주오스코박람회",
+        "결혼준비 체크리스트"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 시작, 어디서부터 어떻게 해야 할지 고민인 예비부부님들을 위해 청주 OSCO 웨딩박람회가 열립니다. 최신 웨딩 트렌드부터 실속 있는 혼수 준비까지, 현장에서 직접 비교하고 합리적인 결정을 내릴 수 있도록 돕습니다.",
+      "benefits_description": "이번 박람회에서는 방문만 해도 스타벅스 텀블러 등 실속 있는 선물을 제공하며, 상담 및 계약 시 청소기 등 가전 경품과 웨딩 패키지 할인 혜택을 받아보실 수 있습니다. 특히 드레스 50% 할인, 허니문 특가, 예물·한복·정장 브랜드의 제휴 할인까지 마련되어 있어 예산 절감에 실질적인 도움을 드립니다. 구체적인 경품 수령 조건과 추가 혜택 적용 대상은 현장 부스 상담을 통해 정확히 확인해 보시길 권장합니다.",
+      "summary_for_search": "청주 OSCO 웨딩박람회 12월 19일~20일 개최. 스드메, 웨딩홀, 혼수, 신혼여행 원스톱 상담. 현장 방문 및 계약 시 스타벅스 텀블러, 가전 경품 등 특별 혜택 제공."
+    },
+    "marketing_hooks": {
+      "primary_headline": "청주 OSCO 초대형 웨딩박람회, 지금 신청하면 혜택 가득!",
+      "secondary_headline": "스드메부터 혼수, 신혼여행까지! 전문가와 1:1 상담으로 완벽한 결혼 준비를 시작하세요.",
+      "urgency_text": "12월 19일(토) ~ 12월 20일(일) 단 이틀간 개최",
+      "call_to_action_text": "무료 참가 신청하기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "상담 완료 시 스타벅스 텀블러 증정",
+        "방문객 대상 경품 추첨"
+      ],
+      "contract_benefits": [
+        "웨딩 드레스 최대 50% 할인",
+        "혼수/가전/예물/한복/정장 계약 시 제휴 할인",
+        "상담 및 계약 시 로봇청소기 등 경품 지원"
+      ],
+      "special_events": [
+        "웨딩 스튜디오 및 드레스 최신 트렌드 전시",
+        "허니문 특가 프로모션"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-19",
+        "end_date": "2026-12-20",
+        "display_date": "12월 19일(토) ~ 12월 20일(일)",
+        "original_display_date": "12월 19일(토) ~ 12월 20일(일)"
+      },
+      "location": {
+        "sido": "충북",
+        "sido_en": "chungbuk",
+        "sigungu": "청주시",
+        "sigungu_en": "cheongju",
+        "address": "충북 청주시 흥덕구 오송읍 오송생명로 250",
+        "venue": "청주오스코 특별행사장",
+        "parking_info": "대중교통 이용 권장 또는 현장 문의",
+        "region_code": "chungcheong"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "예식 예정일"
+      ],
+      "gift_conditions": "방문 상담 완료 및 계약 조건 충족 시 제공(자세한 내용은 현장 문의)",
+      "trust_indicators": [
+        "전문가 1:1 맞춤 상담 제공",
+        "다양한 웨딩 카테고리 입점",
+        "검증된 지역 웨딩 업체 참여"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "청주 OSCO 웨딩박람회",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-20",
+        "location": {
+          "@type": "Place",
+          "name": "청주오스코 특별행사장",
+          "address": "충청북도 청주시"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "패밀리투어",
+          "url": "https://ad.cpaad.co.kr/familywedding11/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 참가 비용은 얼마인가요?",
+          "answer": "청주 OSCO 웨딩박람회는 사전 신청 시 무료로 관람 및 상담이 가능합니다."
+        },
+        {
+          "question": "방문 상담만 받아도 선물을 주나요?",
+          "answer": "네, 상담 완료 시 스타벅스 텀블러 등 증정 혜택이 준비되어 있으나 수량 및 조건은 현장 상황에 따라 다를 수 있습니다."
+        },
+        {
+          "question": "어떤 업체들이 참여하나요?",
+          "answer": "스드메, 웨딩홀, 허니문, 예물, 혼수가전, 정장, 한복 등 결혼 준비 전 카테고리의 전문 업체가 참여합니다."
+        },
+        {
+          "question": "예식 날짜가 정해지지 않았어도 상담 가능한가요?",
+          "answer": "네, 예식 예정일이 미정이시더라도 전문가와 함께 전반적인 결혼 준비 과정과 예산을 설계해 보실 수 있습니다."
+        },
+        {
+          "question": "주차는 가능한가요?",
+          "answer": "행사장 내 주차 이용 안내는 주최 측의 공식 공지사항을 확인해 주세요."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "결혼을 앞두고 막막함을 느끼는 예비부부, 스드메 구성과 혼수 가전 비용을 효율적으로 비교하고 싶은 커플에게 최적화된 행사입니다. 결혼 준비의 전체적인 흐름을 파악하고 싶거나, 웨딩홀부터 신혼여행까지 전문가의 조언을 통해 나만의 맞춤 웨딩을 계획하고자 하는 분들이 방문하면 좋습니다. 결혼 6개월 전후로 구체적인 일정을 짜야 하는 커플들에게 유용한 정보를 제공합니다.",
+      "exhibitor_highlights": [
+        "웨딩 드레스 샵",
+        "웨딩 스튜디오",
+        "메이크업 업체",
+        "허니문 전문 여행사",
+        "예물 및 귀금속 브랜드",
+        "맞춤 정장 및 한복점",
+        "혼수 가전 브랜드",
+        "웨딩홀 추천 업체"
+      ],
+      "comparison_hooks": [
+        "다양한 웨딩 카테고리 업체 한자리 비교",
+        "전문가와 함께하는 1:1 맞춤형 컨설팅",
+        "박람회 특별 계약 혜택 및 추가 할인 제공"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "웨딩박람회 준비물",
+        "결혼 준비 순서",
+        "스드메 패키지 가격",
+        "웨딩박람회 상담 팁",
+        "혼수 가전 견적 비교",
+        "결혼식 예산 세우기",
+        "웨딩홀 투어 체크리스트",
+        "신혼여행 예약 시기",
+        "예물 예복 준비",
+        "웨딩박람회 계약 주의사항"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "청주 웨딩박람회 일정 확인",
+          "category": "local_wedding_expo"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "예식장",
+        "웨딩홀",
+        "신혼여행",
+        "예물",
+        "한복",
+        "웨딩드레스",
+        "결혼준비",
+        "상담"
+      ]
+    },
+    "social_meta": {
+      "og_title": "청주 OSCO 웨딩박람회 | 예비부부 필수 코스!",
+      "og_description": "12월 19일-20일, 청주오스코에서 진행되는 웨딩 혜택을 놓치지 마세요. 상담만 받아도 선물이 쏟아집니다!",
+      "hashtags": [
+        "#청주웨딩박람회",
+        "#청주결혼준비",
+        "#청주웨딩홀",
+        "#청주스드메",
+        "#결혼준비",
+        "#예비부부",
+        "#청주예물",
+        "#청주허니문",
+        "#웨딩박람회혜택",
+        "#오스코웨딩"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/familywedding11/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202506/892ab487ea3d4bc46f77994e7078533a_hoENLagldxosJqE5RNriCoEntv.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202506/892ab487ea3d4bc46f77994e7078533a_pqQUzBW5XHk1da7ztVDhCx4.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202506/892ab487ea3d4bc46f77994e7078533a_XeZtchApJFo.jpg"
+    },
+    "updated_at": "2026-11-30 20:05:49",
+    "revenue": 30000
   }
 ]
