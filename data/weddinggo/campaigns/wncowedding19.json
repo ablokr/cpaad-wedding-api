@@ -1,0 +1,206 @@
+{
+  "idx": 1753,
+  "campaign_id": "wncowedding19",
+  "gather_name": "고양 웨딩박람회",
+  "organizer_name": "더블유앤코",
+  "seo_metadata": {
+    "title": "고양 웨딩박람회 | 스타필드 고양 특별 초대전, 방문자 혜택 가득",
+    "meta_description": "12월 12일~13일 스타필드 고양에서 열리는 고양 웨딩박람회! 스드메 패키지 특가부터 혼수, 예물, 한복까지 한눈에 비교하고 상담만 받아도 100% 선물 증정 기회를 잡으세요.",
+    "keywords": [
+      "고양 웨딩박람회",
+      "스타필드 고양 웨딩",
+      "일산 결혼준비",
+      "스드메 패키지",
+      "결혼박람회 일정",
+      "예물 예복 할인",
+      "혼수 가전 혜택",
+      "경기 웨딩박람회",
+      "신혼부부 가전",
+      "결혼 준비 비용"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 시작, 어디서부터 어떻게 해야 할지 고민이신가요? 12월 12일부터 13일까지 스타필드 고양에서 개최되는 '고양 웨딩박람회'가 예비부부님들의 설레는 첫걸음을 함께합니다. 검증된 브랜드와 최신 트렌드를 한자리에서 만나보며 합리적인 예산으로 결혼의 모든 것을 준비하세요.",
+    "benefits_description": "이번 박람회는 단순한 정보 제공을 넘어 실질적인 혜택을 제공합니다. 현장 방문 시 상담만 받아도 100% 증정되는 방문 사은품은 물론, 박람회 기간 중 계약하신 커플께는 스드메 패키지 최고급 액자 증정, 웨딩드레스 피팅권, 원본 사진 무료 제공 등 파격적인 특전이 기다리고 있습니다. 복잡한 결혼 준비를 한눈에 비교하고, 전문가의 1:1 맞춤 상담을 통해 가장 현명한 선택을 내려보세요.",
+    "summary_for_search": "12월 12일~13일, 스타필드 고양에서 개최되는 고양 웨딩박람회! 스드메부터 예물, 가전까지 전 품목 할인과 상담만 받아도 100% 사은품을 드리는 특별한 기회를 지금 확인하세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "스타필드 고양 웨딩박람회, 예비부부라면 무조건 방문!",
+    "secondary_headline": "스드메부터 예물, 혼수까지! 고양시 최대 규모 웨딩 박람회 특별 초대전",
+    "urgency_text": "선착순 방문객 사은품 한정 수량 제공",
+    "call_to_action_text": "무료 참가 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "상담만 받아도 100% 증정 사은품",
+      "심플리 데일리 토스터기 증정(상담 완료 시)"
+    ],
+    "contract_benefits": [
+      "스드메 계약 시 최고급 액자 증정",
+      "웨딩드레스 무료 피팅권 제공",
+      "본식 사진 원본 무료 제공",
+      "혼수 가전 할인 및 추가 혜택",
+      "맞춤 정장 10만원 할인권 및 구두 서비스"
+    ],
+    "special_events": [
+      "웨딩홀 실시간 견적 비교 서비스",
+      "스몰&하우스 웨딩 전문 컨설팅",
+      "신혼여행지 1:1 맞춤 상담"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "display_date": "12월 12일(토) ~ 12월 13일(일)",
+      "original_display_date": "12월 12일(토) ~ 12월 13일(일)"
+    },
+    "location": {
+      "sido": "경기",
+      "sido_en": "gyeonggi",
+      "sigungu": "고양시",
+      "sigungu_en": "goyang",
+      "address": "경기 고양시 덕양구 고양대로 1955 지하1층",
+      "venue": "스타필드 고양 (한샘)",
+      "parking_info": "스타필드 고양 주차장 이용 가능",
+      "region_code": "gyeonggi"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "결혼 예정일"
+    ],
+    "gift_conditions": "현장 상담 완료 후 QR코드 스캔 시 사은품 증정",
+    "trust_indicators": [
+      "검증된 전문 업체 입점",
+      "1:1 맞춤 웨딩 컨설팅 보장",
+      "스타필드 고양 개최 신뢰도"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "고양 웨딩박람회",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "location": {
+        "@type": "Place",
+        "name": "스타필드 고양",
+        "address": "경기 고양시"
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "더블유앤코",
+        "url": "https://ad.cpaad.co.kr/wncowedding19/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "방문하면 무엇을 받을 수 있나요?",
+        "answer": "상담 완료 시 심플리 데일리 토스터기 등 다양한 사은품을 100% 증정합니다."
+      },
+      {
+        "question": "무료로 참여 가능한가요?",
+        "answer": "네, 사전 참가 신청을 하시면 무료로 입장이 가능하며 전문가 상담을 받으실 수 있습니다."
+      },
+      {
+        "question": "주차는 가능한가요?",
+        "answer": "스타필드 고양 내 주차장을 편리하게 이용하실 수 있습니다."
+      },
+      {
+        "question": "스드메 외에 어떤 업체를 만날 수 있나요?",
+        "answer": "예물, 예복, 한복, 혼수 가전, 신혼여행 등 결혼에 필요한 모든 업체를 한곳에서 비교할 수 있습니다."
+      },
+      {
+        "question": "결혼 준비가 처음인데 상담이 가능할까요?",
+        "answer": "네, 1:1 맞춤 컨설팅을 통해 예비부부의 예산과 취향에 맞춘 최적의 플랜을 제안해 드립니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞두고 막막함을 느끼는 예비부부, 스드메 비용과 웨딩홀 견적 비교에 지친 커플, 합리적인 예산으로 고퀄리티 웨딩을 준비하고 싶은 신혼부부를 대상으로 합니다. 본 박람회는 복잡한 결혼 준비 과정을 체계적으로 정리해주며, 실제 방문 상담을 통해 현명한 선택을 할 수 있도록 돕는 실질적인 가이드라인을 제공합니다.",
+    "exhibitor_highlights": [
+      "웨딩홀 실시간 추천 업체",
+      "스드메 패키지 전문 스튜디오",
+      "예물 및 명품 브랜드",
+      "맞춤 정장 및 한복 브랜드",
+      "신혼여행 전문 여행사",
+      "혼수 가전 브랜드"
+    ],
+    "comparison_hooks": [
+      "현장 즉시 비교 가능한 웨딩홀 실시간 견적",
+      "전문가의 1:1 밀착 웨딩 컨설팅",
+      "박람회 계약 커플 한정 파격 할인 혜택"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "웨딩박람회 준비물",
+      "결혼 준비 체크리스트",
+      "스드메 비용 절약법",
+      "일산 웨딩홀 추천",
+      "웨딩박람회 상담 시간",
+      "혼수 가전 할인 행사",
+      "맞춤 정장 박람회 혜택",
+      "신혼여행지 추천",
+      "박람회 방문 예약 방법",
+      "결혼식 예산 짜기"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "웨딩홀 견적 비교 바로가기",
+        "category": "wedding_hall"
+      },
+      {
+        "anchor": "스드메 패키지 혜택 모음",
+        "category": "studi_dress_makeup"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "웨딩홀",
+      "혼수",
+      "예물",
+      "맞춤예복",
+      "결혼준비",
+      "신혼여행",
+      "예식장",
+      "웨딩드레스",
+      "본식스냅"
+    ]
+  },
+  "social_meta": {
+    "og_title": "고양 웨딩박람회 | 상담만 받아도 선물 증정!",
+    "og_description": "12월 스타필드 고양에서 열리는 웨딩박람회! 결혼 준비의 모든 것, 지금 신청하고 혜택을 확인하세요.",
+    "hashtags": [
+      "#고양웨딩박람회",
+      "#스타필드고양",
+      "#결혼준비",
+      "#스드메",
+      "#예비부부",
+      "#웨딩박람회혜택",
+      "#일산결혼준비",
+      "#혼수준비",
+      "#결혼식",
+      "#예물"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/wncowedding19/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202601/568762912459e51e2cbac9155f241418_Q2EvNtIgfjwzU6kqEQk5Yr.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202601/568762912459e51e2cbac9155f241418_etnBxxNkqgPA2oH9EoRQ6ACkNpKPbS.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202601/568762912459e51e2cbac9155f241418_ZjG7irjkku4hdMRxm.jpg"
+  },
+  "updated_at": "2026-11-30 16:01:25",
+  "revenue": 30000
+}
