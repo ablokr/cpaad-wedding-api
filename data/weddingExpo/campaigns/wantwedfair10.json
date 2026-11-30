@@ -1,0 +1,207 @@
+{
+  "campaign_id": "wantwedfair10",
+  "gather_name": "대전 원트웨딩 웨딩박람회",
+  "organizer_name": "패밀리투어",
+  "seo_metadata": {
+    "title": "대전 원트웨딩 웨딩박람회 | DCC 개최, 스드메·혼수 최신 혜택",
+    "meta_description": "2026년 12월 19일-20일 대전 DCC에서 열리는 원트웨딩 박람회. 스드메 패키지, 웨딩홀, 혼수 가전 등 결혼 준비의 모든 것을 비교하고 특별 계약 혜택을 확인하세요.",
+    "keywords": [
+      "대전웨딩박람회",
+      "대전결혼박람회",
+      "대전원트웨딩",
+      "DCC웨딩박람회",
+      "대전스드메",
+      "대전웨딩홀",
+      "대전혼수",
+      "대전예물",
+      "대전예복",
+      "대전신혼여행"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 첫 단추를 어디서부터 끼워야 할지 막막하신가요? 대전 원트웨딩 웨딩박람회는 웨딩홀부터 스드메, 혼수, 신혼여행까지 예비부부님들이 고민하는 모든 과정을 한자리에서 비교하고 준비할 수 있도록 마련된 행사입니다.",
+    "benefits_description": "상담만 받아도 준비되는 실용적인 방문 혜택부터 계약 시 제공되는 특별 혜택까지 예비부부님을 위한 구성이 준비되어 있습니다. 이번 박람회에서는 스드메 패키지는 물론 예물, 예복, 가전 등 혼수 분야에서 현장 할인이 제공됩니다. 특히 드레스 50% 할인 혜택과 업체별 추가 서비스가 제공되니, 상담 시 포함 항목과 추가 비용 여부를 꼼꼼히 체크해 보시길 권장합니다. 현장 혜택은 상담 완료 및 계약 조건에 따라 달라질 수 있으니, 궁금한 점은 현장 전문가에게 상세히 문의해 보세요.",
+    "summary_for_search": "12월 19일부터 20일까지 대전 DCC에서 열리는 대전 원트웨딩 웨딩박람회. 스드메, 웨딩홀, 혼수, 신혼여행 등 결혼 준비 필수 정보를 확인하고 다양한 현장 계약 혜택을 받아보세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "대전 원트웨딩 박람회, 결혼 준비 한 번에 끝내기",
+    "secondary_headline": "스드메부터 혼수까지, 전문가와 함께하는 대전 최대 규모 결혼 준비의 장",
+    "urgency_text": "12월 19일 ~ 12월 20일, 이틀간만 진행되는 특별 프로모션",
+    "call_to_action_text": "무료 참가 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "상담 완료 시 스타벅스 쿠폰 증정 (안내 자료 확인)",
+      "선착순 방문객 대상 특별 선물 증정"
+    ],
+    "contract_benefits": [
+      "드레스 대여료 최대 50% 할인",
+      "예물 최대 25% 할인 및 혜택",
+      "한복 최대 30% 할인 및 혜택",
+      "맞춤 정장 25% 할인",
+      "가전 구매 시 금액대별 사은품 및 추가 혜택 제공"
+    ],
+    "special_events": [
+      "스드메 1:1 맞춤형 컨설팅",
+      "웨딩홀 실시간 비교 상담"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "display_date": "12월 19일(토) ~ 12월 20일(일)",
+      "original_display_date": "12월 19일(토) ~ 12월 20일(일)"
+    },
+    "location": {
+      "sido": "대전",
+      "sido_en": "daejeon",
+      "sigungu": "유성구",
+      "sigungu_en": "yuseong",
+      "address": "대전 유성구 엑스포로 107",
+      "venue": "DCC 대전 컨벤션센터 1층 특별행사장",
+      "parking_info": "대중교통 이용 권장 또는 현장 문의",
+      "region_code": "chungcheong"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "예식 예정일"
+    ],
+    "gift_conditions": "상담 완료 및 현장 방문 시 제공 (상세 조건은 주최 측 확인)",
+    "trust_indicators": [
+      "전문가 1:1 맞춤 상담 제공",
+      "다양한 웨딩 브랜드 입점",
+      "투명한 스드메 패키지 구성"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "대전 원트웨딩 웨딩박람회",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "location": {
+        "@type": "Place",
+        "name": "DCC 대전 컨벤션센터",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1층 특별행사장",
+          "addressLocality": "대전 유성구",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "패밀리투어",
+        "url": "https://ad.cpaad.co.kr/wantwedfair10/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 입장은 무료인가요?",
+        "answer": "사전 등록을 완료한 예비부부는 무료로 입장할 수 있습니다."
+      },
+      {
+        "question": "상담만 받아도 혜택을 받을 수 있나요?",
+        "answer": "네, 상담 완료 시 스타벅스 쿠폰 등 방문 혜택이 제공됩니다. 상세 지급 조건은 현장에서 확인 바랍니다."
+      },
+      {
+        "question": "스드메 패키지에 추가 비용이 발생하나요?",
+        "answer": "패키지 구성에 따라 포함 항목이 다르므로 상담 시 반드시 추가 비용 항목을 확인하시기 바랍니다."
+      },
+      {
+        "question": "주차장은 이용 가능한가요?",
+        "answer": "DCC 대전 컨벤션센터 주차장을 이용할 수 있습니다. 자세한 지원 여부는 주최 측에 문의해 주세요."
+      },
+      {
+        "question": "예약은 어떻게 하나요?",
+        "answer": "페이지 내 무료 참가 신청 폼을 작성하시면 상담 예약이 진행됩니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞둔 대전 및 인근 지역 예비부부들을 위한 맞춤형 박람회입니다. 결혼 준비를 어디서부터 시작해야 할지 고민인 커플, 스드메 패키지의 구체적인 가격과 구성이 궁금한 신혼부부, 혹은 효율적으로 웨딩홀과 혼수 정보를 비교하고자 하는 분들에게 적합합니다. 전문가와 1:1 상담을 통해 나만의 웨딩 콘셉트를 설정하고 예산에 최적화된 상품을 설계할 수 있는 기회를 제공합니다.",
+    "exhibitor_highlights": [
+      "스드메 패키지 업체",
+      "웨딩홀 예약 상담 센터",
+      "허니문 여행사",
+      "예물·예복 브랜드",
+      "한복 전문점",
+      "혼수 가전"
+    ],
+    "comparison_hooks": [
+      "웨딩홀부터 가전까지 혼수 전 품목 원스톱 상담",
+      "브랜드별 즉시 할인 및 추가 서비스 제공",
+      "전문가 1:1 밀착 웨딩 컨설팅 보장"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "대전 웨딩박람회 일정",
+      "대전 스드메 비용 비교",
+      "웨딩박람회 준비물",
+      "대전 웨딩홀 추천",
+      "결혼 준비 체크리스트",
+      "웨딩박람회 계약 시 주의사항",
+      "대전 혼수 가전 할인",
+      "대전 예물 예복 추천",
+      "대전 신혼여행 허니문 박람회",
+      "박람회 상담 예약 방법"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "대전 결혼 준비 전체 가이드",
+        "category": "wedding_guide"
+      },
+      {
+        "anchor": "최신 스드메 패키지 정보",
+        "category": "wedding_packages"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "허니문",
+      "신혼여행",
+      "결혼준비",
+      "예물",
+      "예복",
+      "한복"
+    ]
+  },
+  "social_meta": {
+    "og_title": "대전 원트웨딩 박람회 12월 개최",
+    "og_description": "대전 DCC에서 열리는 웨딩 박람회! 스드메, 혼수 파격 혜택 확인하고 무료 상담 신청하세요.",
+    "hashtags": [
+      "#대전웨딩박람회",
+      "#대전결혼준비",
+      "#대전스드메",
+      "#대전웨딩홀",
+      "#대전혼수",
+      "#결혼준비",
+      "#예비부부",
+      "#원트웨딩",
+      "#DCC박람회",
+      "#대전데이트"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/wantwedfair10/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_nMNwN8flrYplF5aT86FyuCj1X7YAI5.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_68LHKfBjGkTZ.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_8Z9iBxLIaPhKSdw25rvak63eSte.jpg"
+  },
+  "updated_at": "2026-11-30 14:01:19"
+}
