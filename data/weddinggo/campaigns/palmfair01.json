@@ -1,0 +1,211 @@
+{
+  "idx": 580,
+  "campaign_id": "palmfair01",
+  "gather_name": "팜투어 직거래 허니문 박람회",
+  "organizer_name": "제이씨커뮤니케이션",
+  "seo_metadata": {
+    "title": "팜투어 강남 허니문 박람회 | 12월 서울 신혼여행 최대 혜택",
+    "meta_description": "12월 5일~6일, 강남 건설회관에서 열리는 팜투어 허니문 박람회! 신혼여행 최대 10% 할인, 최대 100만원 현금 환급 혜택을 놓치지 마세요. 지금 무료 참가 신청하세요.",
+    "keywords": [
+      "서울웨딩박람회",
+      "팜투어허니문박람회",
+      "강남웨딩박람회",
+      "신혼여행박람회",
+      "결혼준비",
+      "신혼부부혜택",
+      "허니문특가",
+      "스드메",
+      "예식장",
+      "신혼여행지추천"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 시작, 신혼여행부터 완벽하게 준비하고 싶다면 이번 12월 팜투어 직거래 허니문 박람회를 주목하세요. 서울 강남 건설회관에서 개최되는 이번 박람회는 예비부부를 위한 파격적인 특가와 풍성한 사은품으로 가득 채워져 있습니다.",
+    "benefits_description": "현장 방문객을 위한 스타벅스 쿠폰 및 선착순 여행용 파우치 증정은 물론, 계약 고객에게는 최대 100만원 상당의 현금 환급 혜택과 프리미엄 가전/쇼핑몰 상품권 등 역대급 사은품을 제공합니다. 팜투어만의 직거래 시스템으로 거품 없는 허니문 비용을 실현하며, 신혼부부의 소중한 예산을 더욱 알차게 활용할 수 있도록 1:1 맞춤 컨설팅을 진행합니다.",
+    "summary_for_search": "12월 5일-6일 서울 강남 건설회관에서 열리는 팜투어 허니문 박람회! 허니문 최저가 보장, 최대 100만원 현금 환급 혜택과 신혼여행 전문 상담을 지금 바로 만나보세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "허니문 여행, 평균 10% 더 저렴하게! 최대 100만원 환급 혜택",
+    "secondary_headline": "팜투어 직거래 허니문 박람회, 12월 5일-6일 강남 건설회관 단 이틀간 개최",
+    "urgency_text": "단 이틀간 열리는 2026년 마지막 파격 특가, 선착순 마감 주의!",
+    "call_to_action_text": "지금 무료 초대권 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "현장 방문 시 스타벅스 쿠폰 증정",
+      "오전 타임 방문 시 여행용 파우치 세트 선착순 증정",
+      "오후 타임 방문 시 고급 여행용 캐리어 파우치 증정"
+    ],
+    "contract_benefits": [
+      "최대 100만원 현금 환급 혜택",
+      "명품 가전/생활가전 사은품 증정",
+      "신혼여행지별 단독 프로모션 할인",
+      "허니문 비용 평균 10% 절감 보장"
+    ],
+    "special_events": [
+      "허니문 1:1 전문 맞춤 상담",
+      "팜투어 유튜브 구독 이벤트",
+      "신혼여행 안심 보험 가입 지원"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "display_date": "12월 05일(토) ~ 12월 06일(일)",
+      "original_display_date": "12월 05일(토) ~ 12월 06일(일)"
+    },
+    "location": {
+      "sido": "서울",
+      "sido_en": "seoul",
+      "sigungu": "강남구",
+      "sigungu_en": "gangnam",
+      "address": "서울시 강남구 언주로 711",
+      "venue": "건설회관빌딩 1층",
+      "parking_info": "건물 내 주차 가능 (무료)",
+      "region_code": "capital"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "예식 예정일",
+      "관심 신혼여행지"
+    ],
+    "gift_conditions": "현장 상담 완료 후 전문 컨설턴트 상담 및 QR 인증 시 수령 가능",
+    "trust_indicators": [
+      "2026년 대한민국 소비자 평가 최고 브랜드 대상 수상",
+      "누적 이용객 21만 쌍 돌파",
+      "직거래 박람회 평균 10% 비용 절감",
+      "허니문 전문 2,150,000,000원 안심 보험 가입"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "팜투어 직거래 허니문 박람회",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-06",
+      "location": {
+        "@type": "Place",
+        "name": "건설회관빌딩",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "강남구 언주로",
+          "addressLocality": "서울",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "제이씨커뮤니케이션",
+        "url": "https://ad.cpaad.co.kr/palmfair01/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 참가비는 얼마인가요?",
+        "answer": "본 박람회는 예비부부를 위해 무료로 진행됩니다. 사전 신청을 통해 초대권을 받아 방문하세요."
+      },
+      {
+        "question": "주차는 가능한가요?",
+        "answer": "네, 행사장인 건설회관 내에 무료 주차가 가능하여 편리하게 이용하실 수 있습니다."
+      },
+      {
+        "question": "상담 시 혜택을 받으려면 어떻게 해야 하나요?",
+        "answer": "현장에 방문하여 담당 컨설턴트와 1:1 상담을 진행하고 QR코드를 스캔하여 인증하시면 다양한 방문 및 계약 사은품을 받으실 수 있습니다."
+      },
+      {
+        "question": "이미 허니문지를 정했는데 상담받아도 되나요?",
+        "answer": "네, 희망하시는 여행지에 대해 최저가 보장 혜택과 비교 견적을 도와드리니 부담 없이 상담받으시길 권장합니다."
+      },
+      {
+        "question": "혼자 가도 되나요?",
+        "answer": "박람회 특성상 예비부부가 함께 방문하시는 것이 상담 효율이 좋으나, 개인적으로도 방문하여 정보 수집이 가능합니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "본 박람회는 결혼을 앞둔 예비부부 및 결혼식 6개월 이내의 신혼부부를 대상으로 합니다. 특히 복잡한 결혼 준비 비용 속에서 '허니문 여행 비용'을 합리적으로 절감하고 싶은 분, 스드메 패키지와 허니문을 동시에 효율적으로 비교하고 싶은 분들에게 최적화되어 있습니다. 신혼여행지 선택에 고민이 많은 커플에게 전문가의 1:1 컨설팅과 현장 특가 프로모션을 통해 신뢰도 높은 의사결정을 지원합니다.",
+    "exhibitor_highlights": [
+      "허니문 직거래 여행사",
+      "스드메 웨딩 패키지",
+      "명품 가전 업체",
+      "신혼여행 관련 보험사"
+    ],
+    "comparison_hooks": [
+      "중간 유통 마진을 뺀 '진짜' 직거래 시스템으로 평균 10% 저렴한 비용",
+      "계약 시 최대 100만원 현금 환급이라는 압도적인 혜택 제공",
+      "대한민국 소비자 평가 최고 브랜드 대상 수상 경력으로 검증된 신뢰성"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "신혼여행 비용 절약 방법",
+      "허니문 박람회 비교",
+      "팜투어 후기",
+      "강남 웨딩박람회 일정",
+      "결혼 준비 체크리스트",
+      "스드메 박람회 추천",
+      "허니문 안심 보험",
+      "2026년 결혼 박람회",
+      "신혼여행지 순위",
+      "웨딩박람회 방문 팁"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "서울 웨딩 박람회 전체 일정",
+        "category": "seoul_events"
+      },
+      {
+        "anchor": "허니문 인기 여행지 순위",
+        "category": "honeymoon_guide"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "허니문",
+      "결혼박람회",
+      "직거래",
+      "신혼여행지",
+      "예식장",
+      "혼수",
+      "웨딩홀",
+      "최저가보장",
+      "캐시백"
+    ]
+  },
+  "social_meta": {
+    "og_title": "12월 강남 허니문 박람회 | 최대 100만원 현금 환급",
+    "og_description": "팜투어 단독! 허니문 평균 10% 할인 받고 100만원 현금 환급받으세요. 강남 건설회관에서 열리는 12월의 특별한 혜택!",
+    "hashtags": [
+      "#웨딩박람회",
+      "#팜투어",
+      "#허니문박람회",
+      "#신혼여행",
+      "#결혼준비",
+      "#강남웨딩박람회",
+      "#스드메",
+      "#예비부부",
+      "#신혼여행특가",
+      "#결혼식준비"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/palmfair01/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_kOzQ7ljjiXGVdLwZyYzi6ZQ4WckeN5.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_lOGVcpYCCIt.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_CrgDTpKXBmQSLuqJ.jpg"
+  },
+  "updated_at": "2026-11-30 19:01:20",
+  "revenue": 40000
+}
