@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total_count": 165,
+    "total_count": 167,
     "region_count": 16,
     "district_count": 51,
-    "updated_at": "2026-11-30 20:09:32"
+    "updated_at": "2026-12-01 14:00:32"
   },
   "items": [
     {
@@ -1986,6 +1986,7 @@
       "revenue": 30000
     },
     {
+      "idx": 1438,
       "campaign_id": "wedingcrowd58",
       "gather_name": "대전 NC백화점 대형 웨딩박람회",
       "display_date": "12월 19일(토) ~ 12월 20일(일)",
@@ -1994,7 +1995,8 @@
       "sigungu": "유성구",
       "region_en": "daejeon",
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202407/2337ea9ac0ebeb271ae4fe609b8d7149_OUwyXAwa.jpg",
-      "updated_at": "2026-11-30 20:05:33"
+      "updated_at": "2026-11-30 20:05:33",
+      "revenue": 30000
     },
     {
       "idx": 1330,
@@ -2151,6 +2153,32 @@
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202603/568762912459e51e2cbac9155f241418_2UMkLWvcwvkhjkMCZ1p36LPix.jpg",
       "updated_at": "2026-11-30 20:09:32",
       "revenue": 35000
+    },
+    {
+      "idx": 1830,
+      "campaign_id": "connectwedding07",
+      "gather_name": "라멜드 DDP 웨딩박람회",
+      "display_date": "12월 19일(토) ~ 12월 20일(일)",
+      "venue": "동대문디자인플라자 디자인랩 잔디사랑방",
+      "sido": "서울",
+      "sigungu": "중구",
+      "region_en": "seoul",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_a64cjXpeKWswG9mcdtRhRIWvQk2.jpg",
+      "updated_at": "2026-12-01 14:00:18",
+      "revenue": 30000
+    },
+    {
+      "idx": 1272,
+      "campaign_id": "laelwedding02",
+      "gather_name": "제주 라마다호텔 웨딩박람회",
+      "display_date": "12월 26일(토) ~ 12월 27일(일)",
+      "venue": "제주 라마다호텔 특별행사장",
+      "sido": "제주",
+      "sigungu": "제주시",
+      "region_en": "jeju",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_a3ojjT7KXptB7.jpg",
+      "updated_at": "2026-12-01 14:00:32",
+      "revenue": 30000
     }
   ]
 }
