@@ -5590,5 +5590,207 @@
     },
     "updated_at": "2026-11-30 19:30:21",
     "revenue": 40000
+  },
+  {
+    "idx": 1830,
+    "campaign_id": "connectwedding07",
+    "gather_name": "라멜드 DDP 웨딩박람회",
+    "organizer_name": "커넥팅웨딩",
+    "seo_metadata": {
+      "title": "라멜드 DDP 웨딩박람회 | 서울 결혼 준비 최대 혜택 안내",
+      "meta_description": "12월 19일~20일, 동대문디자인플라자(DDP)에서 열리는 라멜드 웨딩박람회! 스드메 패키지 99만 원부터, 방문 상담 시 다양한 선물 증정. 지금 사전등록하고 알뜰한 결혼 준비를 시작하세요.",
+      "keywords": [
+        "라멜드웨딩박람회",
+        "DDP웨딩박람회",
+        "서울웨딩박람회",
+        "결혼준비",
+        "스드메패키지",
+        "웨딩홀추천",
+        "결혼준비박람회",
+        "스드메비용",
+        "웨딩박람회일정",
+        "예물예복할인"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "이번 라멜드 DDP 웨딩박람회, 참가를 고민 중이시라면 아래 정보를 참고해보세요. 결혼 준비의 시작부터 마무리까지 한자리에서 효율적으로 해결할 수 있는 이번 행사는 실속 있는 가격과 풍성한 혜택으로 예비부부의 부담을 덜어드릴 예정입니다.",
+      "benefits_description": "이번 박람회에서는 스드메 패키지를 99만 원부터 제공하는 등 파격적인 가격 혜택을 선보입니다. 현장 방문 시 상담만 받아도 푸짐한 사은품이 제공되며, 계약자 대상으로는 추가 할인 및 특별 선물을 증정하여 예산 절감 효과가 큽니다. 특히 전문 플래너가 1:1로 맞춤 상담을 진행하므로, 본인들에게 딱 맞는 웨딩 스타일을 찾는 데 실질적인 도움을 받으실 수 있습니다.",
+      "summary_for_search": "12월 19일부터 20일까지 동대문디자인플라자(DDP)에서 라멜드 웨딩박람회가 개최됩니다. 스드메 패키지 최저가 보장제와 방문/계약 혜택을 확인하고 사전등록으로 알뜰한 결혼 준비를 시작해보세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "결혼 준비, 거품을 빼고 알뜰하게 시작하세요",
+      "secondary_headline": "스드메 패키지 99만 원부터! 라멜드 DDP 웨딩박람회에서 드리는 특별한 혜택을 놓치지 마세요.",
+      "urgency_text": "이번 주말까지만 진행되는 특별 프로모션, 지금 사전등록하고 혜택을 선점하세요.",
+      "call_to_action_text": "지금 무료 사전등록하고 혜택 받기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "방문 상담 시 사은품 증정",
+        "스튜디오 무료 샘플 촬영 체험"
+      ],
+      "contract_benefits": [
+        "스드메 패키지 99만 원~",
+        "웨딩홀 대관료 할인 및 무료 섭외",
+        "허니문 여행권 및 예물/예복 최대 할인"
+      ],
+      "special_events": [
+        "1:1 웨딩 전문 플래너 맞춤 상담",
+        "웨딩홀 비교 분석 서비스",
+        "웨딩 케어 프로그램 제공"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-19",
+        "end_date": "2026-12-20",
+        "display_date": "12월 19일(토) ~ 12월 20일(일)",
+        "original_display_date": "12월 19일(토) ~ 12월 20일(일)"
+      },
+      "location": {
+        "sido": "서울",
+        "sido_en": "seoul",
+        "sigungu": "중구",
+        "sigungu_en": "jung",
+        "address": "서울 중구 을지로 281",
+        "venue": "동대문디자인플라자 디자인랩 잔디사랑방",
+        "parking_info": "DDP 주차장 이용 가능 (유료)",
+        "region_code": "capital"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "예식 예정일"
+      ],
+      "gift_conditions": "현장 방문 및 상담 완료 시 혜택 제공",
+      "trust_indicators": [
+        "전국 700여 개 웨딩 리스트 확보",
+        "1:1 전문 플래너 매칭",
+        "수수료 없는 정직한 견적"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "라멜드 DDP 웨딩박람회",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-20",
+        "location": {
+          "@type": "Place",
+          "name": "동대문디자인플라자 디자인랩 잔디사랑방",
+          "address": "서울 중구"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "커넥팅웨딩",
+          "url": "https://ad.cpaad.co.kr/connectwedding07/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "사전등록은 어떻게 하나요?",
+          "answer": "공식 웹사이트의 예약 폼에 성함, 연락처, 예식 예정일을 입력하시면 간편하게 신청이 가능합니다."
+        },
+        {
+          "question": "박람회 참가비가 있나요?",
+          "answer": "아니요, 무료로 입장 및 상담이 가능합니다."
+        },
+        {
+          "question": "방문하면 무엇을 받을 수 있나요?",
+          "answer": "방문 상담 시 업체별 특별 사은품과 웨딩 관련 다양한 혜택을 제공받으실 수 있습니다."
+        },
+        {
+          "question": "주차는 가능한가요?",
+          "answer": "동대문디자인플라자 내 주차장 이용이 가능하며, 주차비는 유료로 운영됩니다."
+        },
+        {
+          "question": "스드메 패키지 가격은 어느 정도인가요?",
+          "answer": "이번 박람회에서는 구성에 따라 99만 원부터 159만 원까지 합리적인 가격의 패키지를 확인하실 수 있습니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "이제 막 결혼 준비를 시작하여 무엇부터 해야 할지 막막한 예비부부, 스드메(스튜디오, 드레스, 메이크업) 비용을 비교하며 합리적인 선택을 고민하는 신혼부부에게 적합합니다. 또한, 복잡한 결혼 준비 과정을 1:1 전문가의 도움으로 간편하고 투명하게 진행하고 싶은 분들에게도 추천합니다. 특히 2026년 봄·가을 예식을 앞두고 예산 계획을 세우는 커플들이 효율적인 비용으로 고퀄리티 서비스를 경험할 수 있는 최적의 기회입니다.",
+      "exhibitor_highlights": [
+        "웨딩 스튜디오 업체",
+        "웨딩 드레스 브랜드",
+        "메이크업 전문샵",
+        "웨딩홀 추천 업체",
+        "허니문 여행사",
+        "예물 및 예복 브랜드"
+      ],
+      "comparison_hooks": [
+        "정찰제와 투명한 견적을 통해 추가 비용 없는 상담 제공",
+        "국내 700여 개 업체 정보를 한 번에 비교 가능한 데이터베이스 보유",
+        "1:1 밀착 상담을 통한 예비부부 맞춤형 웨딩 컨설팅 보장"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "웨딩박람회 준비물",
+        "스드메 패키지 구성",
+        "웨딩홀 투어 꿀팁",
+        "신혼여행 준비 리스트",
+        "예물 예복 브랜드 추천",
+        "결혼 예산 세우는 법",
+        "웨딩박람회 예약 혜택",
+        "라멜드 웨딩 후기",
+        "DDP 주차 정보",
+        "결혼 준비 체크리스트"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "서울 웨딩박람회 일정 전체보기",
+          "category": "seoul_events"
+        },
+        {
+          "anchor": "알뜰한 결혼 준비 가이드",
+          "category": "wedding_prep"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "예식장",
+        "웨딩홀",
+        "부케",
+        "혼수가전",
+        "신혼여행",
+        "웨딩플래너",
+        "결혼준비비용"
+      ]
+    },
+    "social_meta": {
+      "og_title": "라멜드 DDP 웨딩박람회 | 스드메 99만원부터",
+      "og_description": "결혼 준비, 어떻게 시작할지 막막하다면? DDP 웨딩박람회에서 합리적인 패키지와 푸짐한 혜택을 확인하세요!",
+      "hashtags": [
+        "#웨딩박람회",
+        "#라멜드웨딩",
+        "#결혼준비",
+        "#DDP웨딩박람회",
+        "#스드메",
+        "#웨딩홀추천",
+        "#서울예식",
+        "#신혼부부",
+        "#웨딩플래너",
+        "#결혼준비시작"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/connectwedding07/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_sefCJVQvRgV6Fkyoqi.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_a64cjXpeKWswG9mcdtRhRIWvQk2.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_CVHYEESGd.jpg"
+    },
+    "updated_at": "2026-12-01 13:30:18",
+    "revenue": 30000
   }
 ]
