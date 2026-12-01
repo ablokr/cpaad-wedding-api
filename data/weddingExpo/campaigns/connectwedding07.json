@@ -1,0 +1,206 @@
+{
+  "idx": 1830,
+  "campaign_id": "connectwedding07",
+  "gather_name": "라멜드 DDP 웨딩박람회",
+  "organizer_name": "커넥팅웨딩",
+  "seo_metadata": {
+    "title": "라멜드 DDP 웨딩박람회 | 서울 결혼 준비 필수 체크리스트",
+    "meta_description": "12월 19일~20일, 동대문디자인플라자(DDP)에서 열리는 라멜드 웨딩박람회. 스드메 패키지 특가와 혼수 혜택을 한 번에 확인하세요. 사전등록 시 무료입장 가능.",
+    "keywords": [
+      "서울웨딩박람회",
+      "DDP웨딩박람회",
+      "라멜드웨딩",
+      "스드메패키지",
+      "결혼준비",
+      "웨딩홀추천",
+      "혼수박람회",
+      "결혼준비비용",
+      "예비부부",
+      "스드메견적"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼을 앞두고 어디서부터 어떻게 시작해야 할지 고민인 예비부부라면, 이번 라멜드 DDP 웨딩박람회를 주목해 보세요. 12월 19일부터 20일까지 동대문디자인플라자에서 열리는 이번 행사는 예식장부터 스드메, 혼수까지 결혼 준비의 전 과정을 합리적인 비용으로 비교할 수 있는 기회입니다.",
+    "benefits_description": "이번 박람회에서는 스튜디오, 드레스, 메이크업으로 구성된 스드메 패키지를 합리적인 가격대로 선보입니다. 현장에서는 단순한 상품 제시를 넘어, 예비부부의 취향을 반영한 1:1 맞춤 상담이 이루어지며, 계약 시 예물, 예복, 혼수 등 다양한 품목에 대한 추가 혜택이 제공됩니다. 구체적인 할인율과 사은품 품목은 방문 시 상담을 통해 확인 가능하며, 미리 사전등록을 마치시면 더욱 원활한 현장 입장이 가능합니다.",
+    "summary_for_search": "12월 19일~20일 DDP에서 열리는 라멜드 웨딩박람회. 스드메 패키지 구성 확인부터 혼수 상담까지, 결혼 준비의 모든 것을 한자리에서 비교하세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "결혼, 비싸게 할 필요 없습니다. DDP 웨딩박람회 특별전",
+    "secondary_headline": "합리적인 예산을 위한 스마트한 선택, 라멜드 DDP 웨딩박람회",
+    "urgency_text": "12월 19일~20일, 단 2일간 진행",
+    "call_to_action_text": "무료 사전참가신청"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "사전 예약 시 무료 입장",
+      "상담 완료 후 경품 증정"
+    ],
+    "contract_benefits": [
+      "스드메 패키지 최저가 상담",
+      "혼수 업체 할인 및 사은품 증정",
+      "상담 시 예물·예복 특별 추가 혜택"
+    ],
+    "special_events": [
+      "스드메 맞춤 상담",
+      "혼수 브랜드 투어"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "display_date": "12월 19일(토) ~ 12월 20일(일)",
+      "original_display_date": "12월 19일(토) ~ 12월 20일(일)"
+    },
+    "location": {
+      "sido": "서울",
+      "sido_en": "seoul",
+      "sigungu": "중구",
+      "sigungu_en": "jung",
+      "address": "서울 중구 을지로 281",
+      "venue": "동대문디자인플라자 디자인랩 잔디사랑방",
+      "parking_info": "대중교통 이용 권장 또는 현장 문의",
+      "region_code": "capital"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "성함(신랑/신부)",
+      "연락처",
+      "결혼예정일"
+    ],
+    "gift_conditions": "현장 상담 완료 후 제공되며, 구체적인 수량과 조건은 주최 측 확인 필요",
+    "trust_indicators": [
+      "라멜드 전문 플래너 1:1 상담",
+      "합리적인 스드메 정찰제 운영",
+      "다양한 웨딩홀 비교 서비스 제공"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "라멜드 DDP 웨딩박람회",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "location": {
+        "@type": "Place",
+        "name": "동대문디자인플라자 디자인랩 잔디사랑방",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "서울 중구 을지로 281",
+          "addressLocality": "서울",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "커넥팅웨딩",
+        "url": "https://ad.cpaad.co.kr/connectwedding07/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "사전등록은 꼭 해야 하나요?",
+        "answer": "사전등록을 하시면 현장에서 대기 없이 빠른 입장이 가능하며, 박람회 방문 혜택을 챙기실 수 있습니다."
+      },
+      {
+        "question": "스드메 패키지 비용은 어떻게 되나요?",
+        "answer": "제시된 패키지 상품은 구성에 따라 다르며, 정확한 항목과 추가 비용 여부는 현장 상담을 통해 안내받으실 수 있습니다."
+      },
+      {
+        "question": "혼수 상담도 현장에서 가능한가요?",
+        "answer": "네, 박람회 현장에서 예물, 예복, 가전 등 다양한 혼수 브랜드 상담이 가능합니다."
+      },
+      {
+        "question": "박람회 방문 시 준비물이 있나요?",
+        "answer": "상담 시 예식 예정일과 원하는 결혼식 스타일을 대략적으로 알고 오시면 더욱 효율적인 상담이 가능합니다."
+      },
+      {
+        "question": "웨딩홀도 추천받을 수 있나요?",
+        "answer": "네, 예비부부의 예산과 희망 지역에 맞춘 웨딩홀 비교 서비스가 제공됩니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞두고 예산 계획을 세우는 예비부부, 스드메 업체를 비교하며 합리적인 결혼 준비를 꿈꾸는 커플, 웨딩홀 예약부터 혼수까지 한 번에 정보를 얻고 싶은 분들을 위한 박람회입니다. 결혼 준비의 막막함을 해소하고 싶은 모든 커플에게 추천합니다.",
+    "exhibitor_highlights": [
+      "스드메 패키지 업체",
+      "웨딩홀 제휴처",
+      "예물 및 예복 브랜드",
+      "허니문 여행사",
+      "가전 및 혼수 브랜드"
+    ],
+    "comparison_hooks": [
+      "투명한 정찰제 스드메 구성",
+      "1:1 전문 플래너 맞춤 컨설팅",
+      "다양한 브랜드 혼수 통합 비교"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "웨딩박람회 방문 혜택",
+      "결혼 준비 체크리스트",
+      "스드메 비용 절약법",
+      "웨딩홀 투어 팁",
+      "박람회 계약 시 주의사항",
+      "서울 웨딩박람회 추천",
+      "라멜드 박람회 후기",
+      "혼수 준비 순서",
+      "결혼식 예산 짜기",
+      "웨딩박람회 예약 방법"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "웨딩홀 비교 리스트",
+        "category": "wedding_venue"
+      },
+      {
+        "anchor": "스드메 등급별 가격",
+        "category": "studiomakeup"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "예물",
+      "예복",
+      "허니문",
+      "웨딩플래너",
+      "결혼예산",
+      "웨딩드레스"
+    ]
+  },
+  "social_meta": {
+    "og_title": "라멜드 DDP 웨딩박람회, 결혼 준비 시작!",
+    "og_description": "합리적인 스드메 패키지부터 혼수 상담까지, 이번 주말 DDP에서 결혼 준비를 끝내보세요.",
+    "hashtags": [
+      "#웨딩박람회",
+      "#DDP웨딩박람회",
+      "#결혼준비",
+      "#라멜드",
+      "#스드메",
+      "#신혼부부",
+      "#서울결혼준비",
+      "#웨딩홀",
+      "#혼수준비",
+      "#예비부부"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/connectwedding07/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_sefCJVQvRgV6Fkyoqi.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_a64cjXpeKWswG9mcdtRhRIWvQk2.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_CVHYEESGd.jpg"
+  },
+  "updated_at": "2026-12-01 14:00:18",
+  "revenue": 30000
+}
