@@ -2274,5 +2274,218 @@
     },
     "updated_at": "2026-12-04 14:00:34",
     "revenue": 30000
+  },
+  {
+    "idx": 1183,
+    "campaign_id": "withyouwedding06",
+    "gather_name": "대전 위드유 웨딩박람회",
+    "organizer_name": "위드유 웨딩박람회",
+    "seo_metadata": {
+      "title": "대전 위드유 웨딩박람회 | 대전 서구 결혼 준비 상담 및 특별 혜택",
+      "meta_description": "대전 서구 LG전자베스트샵에서 열리는 위드유 웨딩박람회. 스드메 패키지, 예물, 허니문 상담 혜택과 다양한 방문 사은품을 확인하고 지금 무료 사전등록하세요.",
+      "keywords": [
+        "대전웨딩박람회",
+        "대전결혼준비",
+        "위드유웨딩박람회",
+        "대전스드메",
+        "대전예식장",
+        "대전혼수",
+        "대전웨딩홀추천",
+        "결혼준비체크리스트",
+        "대전예물",
+        "대전허니문"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 시작을 앞둔 예비부부님이라면 대전 위드유 웨딩박람회에서 합리적인 솔루션을 찾아보세요. 복잡한 결혼 준비 과정을 한자리에서 해결하고, 전문가의 1:1 상담을 통해 두 분만의 특별한 웨딩을 계획하실 수 있습니다.",
+      "benefits_description": "이번 박람회는 방문만 하셔도 식전영상 무료 쿠폰, 웨딩 다이어리 등 다양한 선물이 준비되어 있습니다. 또한, 스튜디오 촬영, 드레스 패키지 등 상담 시 제공되는 특별 할인 혜택과 계약 시 지원되는 축하금 및 사은품까지 놓치지 마세요. 현장에서 직접 각 분야 전문가와 대화하며 예산에 맞는 최적의 구성을 상담받으실 수 있습니다. 상담 시 포함 항목과 추가 비용 발생 여부를 꼼꼼히 확인하여 후회 없는 선택이 되시길 바랍니다.",
+      "summary_for_search": "대전 서구 LG전자베스트샵에서 개최되는 위드유 웨딩박람회. 스드메, 예물, 허니문 등 결혼 준비의 모든 것과 다양한 계약 혜택 및 사은품을 만나보세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "결혼 준비의 모든 것, 대전 위드유 웨딩박람회",
+      "secondary_headline": "스드메부터 허니문까지, 1:1 맞춤 상담으로 실속 있게 준비하세요.",
+      "urgency_text": "이번 주말, 한정 기간 진행",
+      "call_to_action_text": "무료 사전등록하기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "식전영상 무료 쿠폰",
+        "모바일 청첩장 무료 쿠폰",
+        "종이 청첩장 할인 쿠폰",
+        "웨딩 다이어리",
+        "웨딩 건강검진권 증정"
+      ],
+      "contract_benefits": [
+        "계약 축하금 최대 50만원 지원",
+        "웨딩 상품권 증정",
+        "스드메 패키지 특별가 제공",
+        "업체별 상담 시 사은품 증정(예물, 가전 등)"
+      ],
+      "special_events": [
+        "1:1 전문가 맞춤 상담",
+        "스드메 구성 상담",
+        "전후기 이벤트"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-19",
+        "end_date": "2026-12-20",
+        "display_date": "12월 19일(토) ~ 12월 20일(일)",
+        "original_display_date": "12월 19일(토) ~ 12월 20일(일)"
+      },
+      "location": {
+        "sido": "대전",
+        "sido_en": "daejeon",
+        "sigungu": "서구",
+        "sigungu_en": "seo",
+        "address": "대전 서구 계룡로 598",
+        "venue": "LG전자베스트샵 특별행사장",
+        "parking_info": "대중교통 이용 권장 또는 현장 문의",
+        "region_code": "chungcheong"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "신랑님 성함",
+        "신부님 성함",
+        "연락처",
+        "예식 예정일"
+      ],
+      "gift_conditions": "상담 완료 및 현장 이벤트 참여 조건에 따라 사은품이 차등 제공됩니다.",
+      "trust_indicators": [
+        "대전 지역 전문 웨딩박람회",
+        "분야별 검증된 업체 참여",
+        "1:1 맞춤형 전문 상담 지원"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "대전 위드유 웨딩박람회",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-20",
+        "location": {
+          "@type": "Place",
+          "name": "LG전자베스트샵 특별행사장",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "대전 서구",
+            "addressCountry": "KR"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "위드유 웨딩박람회",
+          "url": "https://ad.cpaad.co.kr/withyouwedding06/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 참가 비용은 얼마인가요?",
+          "answer": "대전 위드유 웨딩박람회는 사전등록 시 무료로 입장하실 수 있습니다."
+        },
+        {
+          "question": "상담 예약은 어떻게 하나요?",
+          "answer": "페이지 내 무료 초대장 신청 양식에 정보를 입력하시면 안내받으실 수 있습니다."
+        },
+        {
+          "question": "어떤 업체들이 참여하나요?",
+          "answer": "스튜디오, 드레스, 메이크업(스드메)을 포함하여 예물, 예복, 허니문 여행사 등 결혼 준비 필수 업체들이 참여합니다."
+        },
+        {
+          "question": "방문하면 선물을 받을 수 있나요?",
+          "answer": "네, 현장 상담 및 이벤트 참여 시 식전영상 쿠폰, 다이어리 등 다양한 선물을 증정합니다."
+        },
+        {
+          "question": "계약 혜택은 어떤 것이 있나요?",
+          "answer": "업체별 계약 시 축하금 지원 및 할인 혜택이 적용되며, 현장에서 상세 내용을 확인하실 수 있습니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "결혼 날짜는 잡았지만 구체적인 준비 순서가 막막한 예비부부, 스드메 비용의 적정선을 비교하고 싶은 신혼부부, 바쁜 일정 중 한 장소에서 효율적으로 상담을 받고 싶은 커플을 위한 행사입니다. 결혼 준비 6개월 이내의 예비부부라면 현장 전문가의 조언을 통해 시행착오를 줄이고 예산에 맞는 웨딩을 완성하실 수 있습니다. 결혼식의 전반적인 구성부터 개별 품목 상담까지 필요한 정보를 찾으시는 모든 분께 최적의 선택지입니다.",
+      "exhibitor_highlights": [
+        "스튜디오",
+        "드레스샵",
+        "메이크업",
+        "예물 브랜드",
+        "예복 테일러샵",
+        "허니문 여행사",
+        "가전 브랜드"
+      ],
+      "comparison_hooks": [
+        "1:1 맞춤 상담으로 나만의 웨딩 구성 가능",
+        "상담만 받아도 식전영상 등 실속 선물 제공",
+        "스드메부터 혼수까지 한자리에서 비교 분석"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "웨딩박람회 준비물",
+        "결혼 준비 체크리스트",
+        "스드메 평균 비용",
+        "웨딩박람회 사은품 혜택",
+        "대전 웨딩홀 투어",
+        "신혼여행 준비 기간",
+        "예물 예복 상담 예약",
+        "박람회 계약 주의사항",
+        "대전 결혼식장 추천",
+        "웨딩 스튜디오 촬영 준비"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "대전 웨딩홀 정보 확인",
+          "category": "wedding_venue"
+        },
+        {
+          "anchor": "결혼 준비 체크리스트 보기",
+          "category": "planning_guide"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "예식장",
+        "웨딩홀",
+        "신혼여행",
+        "웨딩드레스",
+        "맞춤정장",
+        "혼수가전",
+        "결혼준비",
+        "예물"
+      ]
+    },
+    "social_meta": {
+      "og_title": "대전 위드유 웨딩박람회 | 대전 결혼 준비 필수 코스",
+      "og_description": "지금 사전등록하고 무료 초대권과 상담 선물을 받아보세요! 스드메, 혼수, 허니문 한 번에 해결!",
+      "hashtags": [
+        "#대전웨딩박람회",
+        "#대전결혼준비",
+        "#위드유웨딩",
+        "#대전스드메",
+        "#대전예식장",
+        "#결혼준비체크리스트",
+        "#신혼부부",
+        "#웨딩박람회혜택",
+        "#대전데이트",
+        "#예비부부"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/withyouwedding06/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_iXlBdwe4lo3OkbuRvIL5RNKsR.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_6Z3ALlM6gfaaTF.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_ONUfkvOIwyJG3wx9Iap9BCu.jpg"
+    },
+    "updated_at": "2026-12-07 20:03:00",
+    "revenue": 30000
   }
 ]
