@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total_count": 137,
+    "total_count": 141,
     "region_count": 16,
-    "district_count": 44,
-    "updated_at": "2026-12-07 13:07:59"
+    "district_count": 45,
+    "updated_at": "2026-12-07 16:01:46"
   },
   "items": [
     {
@@ -27951,211 +27951,6 @@
       "revenue": 30000
     },
     {
-      "idx": 1726,
-      "campaign_id": "palmfair05",
-      "gather_name": "제주 팜투어 허니문박람회",
-      "organizer_name": "제이씨커뮤니케이션",
-      "seo_metadata": {
-        "title": "제주 팜투어 허니문박람회 | 12월 제주 예비부부 신혼여행 단독 특가",
-        "meta_description": "12월 12일-13일 제주연빌딩에서 열리는 제주 팜투어 허니문박람회! 방문객 전원 14인치 여행용 캐리어 증정 및 신혼여행 최대 215만원 할인 혜택을 놓치지 마세요. 지금 바로 무료 사전 등록하고 실속 있는 결혼 준비를 시작하세요.",
-        "keywords": [
-          "제주허니문박람회",
-          "팜투어제주",
-          "제주웨딩박람회",
-          "신혼여행준비",
-          "허니문특가",
-          "제주결혼준비",
-          "신혼여행지추천",
-          "팜투어혜택",
-          "제주예비부부",
-          "허니문박람회일정"
-        ]
-      },
-      "detailed_content": {
-        "intro_text": "결혼 준비의 시작, 설레는 신혼여행 계획부터 꼼꼼하게 준비하세요. 2026년 12월, 제주 예비부부를 위해 팜투어가 야심 차게 준비한 '제주 팜투어 허니문박람회'가 개최됩니다.",
-        "benefits_description": "이번 박람회에서는 방문하시는 모든 분께 14인치 여행용 캐리어를 증정하며, 상담 및 계약 시 신라면세점 할인, 몬크로스 캐리어 또는 브랜드 쇼핑백 등 풍성한 사은품을 제공합니다. 특히 허니문 여행 상품 계약 시 최대 215만 원 할인이라는 파격적인 혜택을 준비했으니, 비용 부담은 줄이고 만족도는 높이는 최상의 기회를 잡으시길 바랍니다.",
-        "summary_for_search": "12월 12일부터 13일까지 제주연빌딩에서 열리는 제주 팜투어 허니문박람회! 방문 시 캐리어 증정 및 신혼여행 최대 215만원 할인 혜택을 제공합니다. 2027 예비부부를 위한 단독 특가를 지금 확인하세요."
-      },
-      "marketing_hooks": {
-        "primary_headline": "신혼여행 최대 215만원 할인! 팜투어 제주 단독 허니문박람회",
-        "secondary_headline": "14인치 캐리어 전원 증정! 2027 결혼 준비하는 예비부부를 위한 맞춤형 혜택",
-        "urgency_text": "단 이틀간만 제공되는 박람회 단독 특가 찬스",
-        "call_to_action_text": "지금 무료 상담 신청하고 혜택받기"
-      },
-      "benefits": {
-        "visit_gifts": [
-          "방문객 전원 14인치 여행용 캐리어 증정",
-          "신라면세점 할인 혜택"
-        ],
-        "contract_benefits": [
-          "신혼여행 상품 최대 215만원 할인",
-          "몬크로스 캐리어 또는 브랜드 쇼핑백 증정",
-          "팜투어만의 허니문 단독 특가 제공"
-        ],
-        "special_events": [
-          "2027 허니문 인기 지역별 단독 프로모션",
-          "1:1 허니문 전문 플래너 상담"
-        ]
-      },
-      "event_details": {
-        "event": {
-          "start_date": "2026-12-12",
-          "end_date": "2026-12-13",
-          "display_date": "12월 12일(토) ~ 12월 13일(일)",
-          "original_display_date": "12월 12일(토) ~ 12월 13일(일)"
-        },
-        "location": {
-          "sido": "제주",
-          "sido_en": "jeju",
-          "sigungu": "제주시",
-          "sigungu_en": "jeju",
-          "address": "제주특별자치도 제주시 연삼로 38",
-          "venue": "제주연빌딩",
-          "parking_info": "이미지상 별도 표기 없음",
-          "region_code": "jeju"
-        }
-      },
-      "conversion_and_trust": {
-        "required_form_fields": [
-          "이름",
-          "연락처",
-          "결혼 예정일"
-        ],
-        "gift_conditions": "상담 및 계약 체결 시 지급",
-        "trust_indicators": [
-          "대한민국 허니문 박람회 1위 브랜드",
-          "2026 대한민국 브랜드 대상 수상",
-          "팜투어 10년 연속 허니문 송출 1위"
-        ]
-      },
-      "structured_data": {
-        "event_schema": {
-          "@context": "https://schema.org",
-          "@type": "Event",
-          "name": "제주 팜투어 허니문박람회",
-          "startDate": "2026-12-12",
-          "endDate": "2026-12-13",
-          "eventStatus": "https://schema.org/EventScheduled",
-          "location": {
-            "@type": "Place",
-            "name": "제주연빌딩",
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "제주 제주시",
-              "addressCountry": "KR"
-            }
-          },
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "KRW",
-            "availability": "https://schema.org/InStock"
-          },
-          "organizer": {
-            "@type": "Organization",
-            "name": "제이씨커뮤니케이션",
-            "url": "https://ad.cpaad.co.kr/palmfair05/"
-          }
-        },
-        "faq_schema": [
-          {
-            "question": "박람회 방문 시 어떤 혜택이 있나요?",
-            "answer": "방문하시는 모든 분께 14인치 여행용 캐리어를 증정하며, 상담 시 다양한 추가 사은품과 여행 계약 시 최대 215만 원의 할인 혜택을 드립니다."
-          },
-          {
-            "question": "신혼여행 준비를 처음 시작하는데 괜찮을까요?",
-            "answer": "네, 팜투어 전문 플래너가 1:1 맞춤 상담을 통해 취향에 맞는 여행지 추천부터 예산 설계까지 꼼꼼하게 도와드립니다."
-          },
-          {
-            "question": "박람회는 언제 어디서 열리나요?",
-            "answer": "2026년 12월 12일(토)부터 13일(일)까지 제주연빌딩에서 개최됩니다."
-          },
-          {
-            "question": "별도의 참가비가 있나요?",
-            "answer": "아니요, 사전 신청을 하시면 무료로 박람회에 입장하실 수 있습니다."
-          },
-          {
-            "question": "왜 팜투어 박람회를 선택해야 하나요?",
-            "answer": "10년 연속 허니문 송출 1위의 전문성과 브랜드 대상 수상에 빛나는 신뢰도로, 합리적인 비용의 프리미엄 허니문을 제안하기 때문입니다."
-          }
-        ]
-      },
-      "content_depth": {
-        "target_audience_description": "결혼식을 앞두고 복잡한 준비 과정에서 신혼여행만큼은 가장 특별하고 합리적으로 다녀오고 싶은 예비부부를 대상으로 합니다. 특히 결혼 준비를 6개월~1년 앞두고 해외여행지 선정, 예산 산출, 항공권 예약 등에 고민이 많은 커플에게 최적화되어 있습니다. 스드메를 넘어 인생의 단 한 번뿐인 신혼여행을 전문적이고 안전하게 준비하고자 하는 분들께 1:1 맞춤형 컨설팅과 다양한 실속 혜택을 제공합니다.",
-        "exhibitor_highlights": [
-          "신혼여행지 리조트 담당자",
-          "허니문 전문 투어 플래너",
-          "면세점 제휴 브랜드",
-          "웨딩 여행 보험 서비스"
-        ],
-        "comparison_hooks": [
-          "10년 연속 허니문 송출 1위의 압도적인 노하우",
-          "박람회 단독 특가로 시중가 대비 평균 10% 이상 저렴한 가격",
-          "현장 즉시 계약 시 최대 215만 원 파격 할인 보장"
-        ]
-      },
-      "search_cluster": {
-        "related_queries": [
-          "신혼여행지 추천 순위",
-          "허니문 박람회 방문 후기",
-          "제주 신혼여행 준비",
-          "팜투어 박람회 혜택",
-          "결혼 준비 체크리스트",
-          "해외 신혼여행지 비교",
-          "신혼여행 비용 줄이는 법",
-          "박람회 캐리어 증정 조건",
-          "허니문 여행사 추천",
-          "2027 결혼 준비 일정"
-        ],
-        "internal_link_anchors": [
-          {
-            "anchor": "신혼여행 인기 지역 확인하기",
-            "category": "honeymoon_destinations"
-          },
-          {
-            "anchor": "전체 박람회 일정 보기",
-            "category": "fair_schedule"
-          }
-        ],
-        "semantic_keywords": [
-          "신혼여행",
-          "허니문",
-          "웨딩박람회",
-          "예비부부",
-          "신혼여행지",
-          "항공권",
-          "리조트",
-          "결혼준비",
-          "팜투어",
-          "면세점"
-        ]
-      },
-      "social_meta": {
-        "og_title": "제주 팜투어 허니문박람회 | 최대 215만원 할인",
-        "og_description": "방문객 전원 캐리어 증정! 12월 제주연빌딩에서 만나는 특별한 신혼여행 박람회에 초대합니다.",
-        "hashtags": [
-          "#제주웨딩박람회",
-          "#팜투어",
-          "#신혼여행",
-          "#허니문박람회",
-          "#제주결혼준비",
-          "#예비부부",
-          "#신혼여행지추천",
-          "#결혼준비",
-          "#제주박람회",
-          "#허니문특가"
-        ]
-      },
-      "campaign_assets": {
-        "target_url": "https://ad.cpaad.co.kr/palmfair05/",
-        "mainvisual": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_k8wEnTf5lipBcKmSmauaBY6XjMMqtD.jpg",
-        "thumbnail": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_xawaGpCkayO4K.jpg",
-        "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_BUTXtyQ9Yy2XZ.jpg"
-      },
-      "updated_at": "2026-12-07 13:07:43",
-      "revenue": 35000
-    },
-    {
       "idx": 1865,
       "campaign_id": "atelierbella01",
       "gather_name": "제주 아뜰리에벨라 웨딩박람회",
@@ -28359,6 +28154,1042 @@
         "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_uuVXvZhM154.jpg"
       },
       "updated_at": "2026-12-07 13:07:59",
+      "revenue": 30000
+    },
+    {
+      "idx": 1549,
+      "campaign_id": "wncowedding05",
+      "gather_name": "수원 웨딩박람회",
+      "organizer_name": "더블유앤코",
+      "seo_metadata": {
+        "title": "수원 웨딩박람회 | 12월 타임빌라스 수원 특별 혜택 및 무료 초대권",
+        "meta_description": "2026년 12월 19일~20일, 타임빌라스 수원에서 열리는 수원 웨딩박람회! 스드메 계약 시 최고급 웨딩액자 증정 및 다양한 혼수 할인 혜택을 놓치지 마세요. 지금 바로 무료 사전 신청하세요.",
+        "keywords": [
+          "수원웨딩박람회",
+          "수원결혼준비",
+          "타임빌라스수원웨딩",
+          "수원스드메",
+          "결혼준비체크리스트",
+          "웨딩박람회일정",
+          "혼수박람회",
+          "수원웨딩홀",
+          "신혼부부혜택",
+          "웨딩패키지할인"
+        ]
+      },
+      "detailed_content": {
+        "intro_text": "결혼을 앞둔 예비부부라면 꼭 가봐야 할 2026 수원 웨딩박람회가 타임빌라스 수원 특별행사장에서 개최됩니다. 복잡하고 어려운 결혼 준비를 한자리에서 전문가와 함께 효율적으로 해결할 수 있는 최적의 기회입니다.",
+        "benefits_description": "이번 박람회에서는 방문만 해도 증정되는 럭셔리 데일리 토스터기부터, 계약 시 제공되는 최대 50만원 상당의 지원금까지 풍성한 혜택이 준비되어 있습니다. 특히 스드메 계약 시 최고급 웨딩액자 증정 및 웨딩드레스 무료 피팅 기회까지 주어지니, 예산 절감과 퀄리티를 모두 잡는 현명한 선택을 지금 바로 시작해보세요.",
+        "summary_for_search": "12월 19일~20일, 타임빌라스 수원에서 열리는 수원 웨딩박람회. 스드메부터 혼수, 예물까지 한자리에서 비교하고 상담 시 현장 혜택과 경품을 받아가세요."
+      },
+      "marketing_hooks": {
+        "primary_headline": "2026년 결혼 준비의 시작, 수원 웨딩박람회 파격 혜택전",
+        "secondary_headline": "스드메부터 혼수, 예물까지 수원 최저가 보장 혜택을 확인하세요.",
+        "urgency_text": "선착순 방문객 대상 특별 경품 한정 증정",
+        "call_to_action_text": "무료 사전 신청하고 혜택받기"
+      },
+      "benefits": {
+        "visit_gifts": [
+          "방문 상담 시 데일리 토스터기 증정",
+          "웨딩 다이어리 및 청첩장 할인권"
+        ],
+        "contract_benefits": [
+          "스드메 계약 시 최고급 웨딩액자 증정",
+          "웨딩드레스 무료 피팅 및 예식장 대관료 할인",
+          "가전 구매 시 최대 금액 지원 및 사은품"
+        ],
+        "special_events": [
+          "스튜디오 촬영 현장 체험",
+          "웨딩 드레스 피팅 이벤트",
+          "삼성 AI 가전 구독 상담"
+        ]
+      },
+      "event_details": {
+        "event": {
+          "start_date": "2026-12-19",
+          "end_date": "2026-12-20",
+          "display_date": "12월 19일(토) ~ 12월 20일(일)",
+          "original_display_date": "12월 19일(토) ~ 12월 20일(일)"
+        },
+        "location": {
+          "sido": "경기",
+          "sido_en": "gyeonggi",
+          "sigungu": "수원시",
+          "sigungu_en": "suwon",
+          "address": "경기 수원시 권선구 세화로 134",
+          "venue": "타임빌라스 수원 B1 특별행사장",
+          "parking_info": "타임빌라스 수원 주차장 이용 가능",
+          "region_code": "gyeonggi"
+        }
+      },
+      "conversion_and_trust": {
+        "required_form_fields": [
+          "이름",
+          "연락처",
+          "예식 예정일"
+        ],
+        "gift_conditions": "박람회 현장 방문 및 상담 완료 시 증정",
+        "trust_indicators": [
+          "수원 최대 규모 입점 업체",
+          "1:1 맞춤형 웨딩 컨설팅",
+          "검증된 프리미엄 웨딩 브랜드 참여"
+        ]
+      },
+      "structured_data": {
+        "event_schema": {
+          "@context": "https://schema.org",
+          "@type": "Event",
+          "name": "수원 웨딩박람회",
+          "startDate": "2026-12-19",
+          "endDate": "2026-12-20",
+          "location": {
+            "@type": "Place",
+            "name": "타임빌라스 수원 B1 특별행사장",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "경기 수원시"
+            }
+          },
+          "eventStatus": "https://schema.org/EventScheduled",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "KRW"
+          },
+          "organizer": {
+            "@type": "Organization",
+            "name": "더블유앤코",
+            "url": "https://ad.cpaad.co.kr/wncowedding05/"
+          }
+        },
+        "faq_schema": [
+          {
+            "question": "웨딩박람회 방문은 예약해야 하나요?",
+            "answer": "무료 입장을 위해 사전 예약 신청이 필수입니다. 예약 시 박람회장 입장 및 상담 우선권이 주어집니다."
+          },
+          {
+            "question": "주차는 가능한가요?",
+            "answer": "타임빌라스 수원 주차장을 편리하게 이용하실 수 있습니다."
+          },
+          {
+            "question": "스드메 비용은 어느 정도 예상하면 될까요?",
+            "answer": "박람회 현장에서 예산에 맞춘 다양한 패키지를 비교해볼 수 있으며, 상담 시 최저가 견적을 안내받을 수 있습니다."
+          },
+          {
+            "question": "혼수 업체도 많이 참여하나요?",
+            "answer": "예물, 예복, 한복, 가전 등 결혼 준비에 필요한 모든 카테고리 업체가 입점해 있어 원스톱 상담이 가능합니다."
+          },
+          {
+            "question": "상담만 받아도 경품을 주나요?",
+            "answer": "네, 현장에서 상담을 진행하시는 모든 분께 방문 기념품을 증정하고 있습니다."
+          }
+        ]
+      },
+      "content_depth": {
+        "target_audience_description": "본 박람회는 결혼을 앞두고 막막함을 느끼는 예비 신랑·신부를 위한 맞춤형 행사입니다. 특히 스드메(스튜디오, 드레스, 메이크업) 업체 선정에 고민이 많은 커플, 합리적인 비용으로 혼수를 준비하려는 신혼부부, 바쁜 일정 중 효율적인 상담을 원하는 분들에게 최적화되어 있습니다. 결혼 준비의 전체적인 로드맵과 견적 비교를 통해 실패 없는 웨딩을 준비하고자 하는 분들을 전문 플래너가 1:1로 밀착 케어합니다.",
+        "exhibitor_highlights": [
+          "스드메 패키지 전문 브랜드",
+          "고급 예물 및 다이아몬드 브랜드",
+          "맞춤형 신랑 예복 및 한복점",
+          "신혼 가전 전문관"
+        ],
+        "comparison_hooks": [
+          "현장 즉시 계약 시 혜택 보장",
+          "수원 내 최다 유명 브랜드 입점",
+          "전문 웨딩 플래너의 투명한 견적 상담"
+        ]
+      },
+      "search_cluster": {
+        "related_queries": [
+          "수원 웨딩박람회 후기",
+          "스드메 견적 비교",
+          "결혼 준비 체크리스트",
+          "웨딩박람회 선물",
+          "수원 웨딩홀 대관료",
+          "혼수 가전 저렴하게 사는 법",
+          "웨딩 드레스 피팅 예약",
+          "신혼부부 가전 추천",
+          "웨딩박람회 사기 방지",
+          "결혼 준비 비용 절감 팁"
+        ],
+        "internal_link_anchors": [
+          {
+            "anchor": "수원 웨딩박람회 전체 일정",
+            "category": "weddings"
+          },
+          {
+            "anchor": "결혼 준비 가이드",
+            "category": "tips"
+          }
+        ],
+        "semantic_keywords": [
+          "스드메",
+          "혼수",
+          "예식장",
+          "예복",
+          "한복",
+          "웨딩촬영",
+          "청첩장",
+          "결혼준비비용"
+        ]
+      },
+      "social_meta": {
+        "og_title": "수원 웨딩박람회, 결혼 준비 혜택 한눈에!",
+        "og_description": "12월 타임빌라스 수원 웨딩박람회 방문하고 토스터기부터 스드메 할인까지 모든 혜택 받아가세요!",
+        "hashtags": [
+          "#수원웨딩박람회",
+          "#결혼준비",
+          "#수원결혼",
+          "#스드메",
+          "#신혼부부혜택",
+          "#타임빌라스수원",
+          "#예비부부",
+          "#웨딩박람회",
+          "#혼수준비",
+          "#수원웨딩홀"
+        ]
+      },
+      "campaign_assets": {
+        "target_url": "https://ad.cpaad.co.kr/wncowedding05/",
+        "mainvisual": "https://ad.cpaad.co.kr/data/ad/202412/2337ea9ac0ebeb271ae4fe609b8d7149_peAk7krRTYN9uKO3cYQVdTtQ3Lc3.jpg",
+        "thumbnail": "https://ad.cpaad.co.kr/data/ad/202412/2337ea9ac0ebeb271ae4fe609b8d7149_H35nrpVGxxYIrA.jpg",
+        "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202412/2337ea9ac0ebeb271ae4fe609b8d7149_SKTo9H2QyYirljcc.jpg"
+      },
+      "updated_at": "2026-12-07 16:00:40",
+      "revenue": 30000
+    },
+    {
+      "idx": 1545,
+      "campaign_id": "wncowedding04",
+      "gather_name": "원주 웨딩박람회",
+      "organizer_name": "더블유앤코",
+      "seo_metadata": {
+        "title": "원주 웨딩박람회 | AK플라자 원주 상담 시 100% 선물 증정",
+        "meta_description": "2026년 12월 19일~20일, AK플라자 원주에서 열리는 원주 웨딩박람회! 스드메 패키지 할인부터 혼수, 예물 특별 혜택까지. 지금 사전 등록하고 방문 상담 시 100% 증정 선물을 받아가세요.",
+        "keywords": [
+          "원주 웨딩박람회",
+          "원주 결혼준비",
+          "원주 웨딩홀",
+          "강원도 웨딩박람회",
+          "원주 스드메",
+          "AK플라자 원주 웨딩",
+          "결혼준비 체크리스트",
+          "신혼부부 혜택",
+          "원주 예물",
+          "원주 한복"
+        ]
+      },
+      "detailed_content": {
+        "intro_text": "결혼 준비의 시작, 막막함을 설렘으로 바꾸는 원주 웨딩박람회가 AK플라자 원주에서 개최됩니다. 복잡한 웨딩 준비 과정을 한눈에 정리하고, 합리적인 비용으로 최상의 퀄리티를 누릴 수 있는 특별한 기회를 잡으세요.",
+        "benefits_description": "이번 원주 웨딩박람회는 예비부부를 위해 파격적인 혜택을 준비했습니다. 현장 방문만 해도 증정되는 100% 선물은 물론, 스드메 패키지 계약 시 본식 원판 무료, 드레스 업그레이드 등 실질적인 비용 절감 효과를 경험하실 수 있습니다. 혼수, 예물, 한복, 허니문까지 원스톱으로 비교하고 상담받으며 예산에 맞춘 최적의 플랜을 완성해보세요. 전문가의 1:1 컨설팅으로 결혼 준비의 효율성을 극대화할 수 있습니다.",
+        "summary_for_search": "12월 19일~20일 AK플라자 원주에서 개최되는 원주 웨딩박람회. 방문 상담 시 100% 증정 선물 및 스드메, 웨딩홀, 혼수 특별 프로모션을 확인하세요. 합리적인 결혼 준비의 시작입니다."
+      },
+      "marketing_hooks": {
+        "primary_headline": "2026 원주 웨딩박람회, 지금 신청하면 100% 선물 증정!",
+        "secondary_headline": "스드메부터 허니문까지, 원주 최대 규모 웨딩 페스티벌에서 합리적인 결혼 준비를 시작하세요.",
+        "urgency_text": "선착순 방문객 한정, 지금 바로 사전 예약하세요!",
+        "call_to_action_text": "무료 사전 참가 신청하기"
+      },
+      "benefits": {
+        "visit_gifts": [
+          "방문 상담 시 100% 증정 선물",
+          "실시간 데일리 토스터기 증정(조건 충족 시)",
+          "웨딩 다이어리 증정"
+        ],
+        "contract_benefits": [
+          "스드메 패키지 계약 시 본식 원판 무료",
+          "드레스 업그레이드 및 신상 드레스 혜택",
+          "혼수/예물/한복/정장 맞춤 할인",
+          "계약 축하 사은품(가전제품 등)"
+        ],
+        "special_events": [
+          "1:1 웨딩 전문가 무료 컨설팅",
+          "스몰/하우스 웨딩 특별 기획전",
+          "허니문 여행지 특별 프로모션"
+        ]
+      },
+      "event_details": {
+        "event": {
+          "start_date": "2026-12-19",
+          "end_date": "2026-12-20",
+          "display_date": "12월 19일(토) ~ 12월 20일(일)",
+          "original_display_date": "12월 19일(토) ~ 12월 20일(일)"
+        },
+        "location": {
+          "sido": "강원",
+          "sido_en": "gangwon",
+          "sigungu": "원주시",
+          "sigungu_en": "wonju",
+          "address": "강원특별자치도 원주시 봉화로 1",
+          "venue": "AK플라자 원주 6층 특별행사장",
+          "parking_info": "AK플라자 원주 주차장 이용 가능",
+          "region_code": "gangwon"
+        }
+      },
+      "conversion_and_trust": {
+        "required_form_fields": [
+          "이름",
+          "연락처",
+          "예식 예정일"
+        ],
+        "gift_conditions": "박람회 현장 방문 및 웨딩 전문가 상담 완료 시 증정",
+        "trust_indicators": [
+          "1:1 맞춤형 전문 웨딩 컨설팅",
+          "원주 최대 규모 웨딩 업체 참여",
+          "검증된 프리미엄 웨딩 브랜드 입점"
+        ]
+      },
+      "structured_data": {
+        "event_schema": {
+          "@context": "https://schema.org",
+          "@type": "Event",
+          "name": "원주 웨딩박람회",
+          "startDate": "2026-12-19",
+          "endDate": "2026-12-20",
+          "location": {
+            "@type": "Place",
+            "name": "AK플라자 원주 6층",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "강원특별자치도 원주시",
+              "addressLocality": "원주시",
+              "addressCountry": "KR"
+            }
+          },
+          "eventStatus": "https://schema.org/EventScheduled",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "KRW",
+            "availability": "https://schema.org/InStock"
+          },
+          "organizer": {
+            "@type": "Organization",
+            "name": "더블유앤코",
+            "url": "https://ad.cpaad.co.kr/wncowedding04/"
+          }
+        },
+        "faq_schema": [
+          {
+            "question": "박람회 방문 상담은 유료인가요?",
+            "answer": "원주 웨딩박람회는 사전 신청 시 무료로 입장 및 전문가 1:1 상담이 가능합니다."
+          },
+          {
+            "question": "주차는 가능한가요?",
+            "answer": "행사장인 AK플라자 원주 내 주차장을 이용하실 수 있습니다."
+          },
+          {
+            "question": "어떤 혜택을 받을 수 있나요?",
+            "answer": "방문객 전원에게는 100% 증정 선물이 제공되며, 계약 시 스드메 할인, 혼수 특별가, 가전 증정 등 다양한 계약 혜택이 준비되어 있습니다."
+          },
+          {
+            "question": "예식 예정일이 한참 남았는데 가도 될까요?",
+            "answer": "결혼 준비는 일찍 시작할수록 정보가 많아 유리합니다. 트렌드 파악과 예산 계획을 위해 미리 방문하시는 것을 추천드립니다."
+          },
+          {
+            "question": "혼자 가도 되나요?",
+            "answer": "예비 신부님들끼리 방문하시거나 예비 신랑님과 함께 방문하시는 분들이 많습니다. 부담 없이 오셔서 상담받으세요."
+          }
+        ]
+      },
+      "content_depth": {
+        "target_audience_description": "결혼 날짜는 잡았지만 막막한 예비부부, 스드메 비용 비교가 어려운 신혼부부, 바쁜 일정으로 한곳에서 혼수까지 해결하고 싶은 커플을 위한 전문 박람회입니다. 결혼 준비 순서부터 예산 관리, 나에게 맞는 웨딩홀 찾기 등 복잡한 고민을 1:1 전문가 상담을 통해 명쾌하게 해결해 드립니다. 2026년 웨딩 트렌드와 합리적인 스몰 웨딩 정보를 찾는 모든 분께 최적의 가이드를 제공합니다.",
+        "exhibitor_highlights": [
+          "스드메 패키지 전문 업체",
+          "원주 웨딩홀 제휴처",
+          "허니문 여행사",
+          "예물 및 예복 브랜드",
+          "한복 대여/맞춤 업체"
+        ],
+        "comparison_hooks": [
+          "원주 지역 최대 규모, 검증된 업체만 엄선",
+          "현장 상담 즉시 계약 시 최저가 보장제 운영",
+          "일반 견적 대비 최소 20% 이상 절감 가능한 박람회 전용 패키지"
+        ]
+      },
+      "search_cluster": {
+        "related_queries": [
+          "원주 웨딩홀 추천",
+          "결혼 준비 체크리스트",
+          "스드메 비용 평균",
+          "웨딩박람회 혜택",
+          "원주 한복 대여 가격",
+          "신혼여행 패키지 추천",
+          "원주 예물 투어",
+          "스몰 웨딩 비용",
+          "웨딩 박람회 필수 방문 이유",
+          "2026 결혼 트렌드"
+        ],
+        "internal_link_anchors": [
+          {
+            "anchor": "원주 웨딩박람회 전체 일정",
+            "category": "events"
+          },
+          {
+            "anchor": "강원도 지역 웨딩홀 정보",
+            "category": "wedding_hall"
+          }
+        ],
+        "semantic_keywords": [
+          "스드메",
+          "웨딩홀",
+          "혼수",
+          "허니문",
+          "신혼가전",
+          "결혼식 준비",
+          "예물",
+          "본식 스냅"
+        ]
+      },
+      "social_meta": {
+        "og_title": "2026 원주 웨딩박람회 | 사전 신청 시 100% 선물",
+        "og_description": "AK플라자 원주에서 만나는 결혼 준비 페스티벌! 지금 신청하고 방문 상담받으면 특별 선물 증정. 스드메부터 예물까지 한 번에 끝내세요.",
+        "hashtags": [
+          "#원주웨딩박람회",
+          "#원주결혼준비",
+          "#결혼준비",
+          "#원주스드메",
+          "#강원도웨딩박람회",
+          "#원주웨딩홀",
+          "#신혼부부혜택",
+          "#예비부부",
+          "#웨딩플래너",
+          "#원주데이트"
+        ]
+      },
+      "campaign_assets": {
+        "target_url": "https://ad.cpaad.co.kr/wncowedding04/",
+        "mainvisual": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_BgAXbRSKqqYGsC.jpg",
+        "thumbnail": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_T1lvrj4bHb.jpg",
+        "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_t6z57iBAfF8uY6nazzXdEPupIWSQoO.jpg"
+      },
+      "updated_at": "2026-12-07 16:00:55",
+      "revenue": 30000
+    },
+    {
+      "idx": 1537,
+      "campaign_id": "wncowedding02",
+      "gather_name": "동탄웨딩박람회",
+      "organizer_name": "더블유앤코",
+      "seo_metadata": {
+        "title": "동탄 웨딩박람회 | 롯데백화점 특별행사장 방문 시 100% 선물 증정",
+        "meta_description": "2026년 12월 26일-27일, 동탄 웨딩박람회 개최! 방문만 해도 데일리 토스터기 등 100% 선물 증정. 스드메 패키지 최대 할인과 허니문 혜택까지, 결혼 준비의 모든 것을 한곳에서 확인하세요.",
+        "keywords": [
+          "동탄웨딩박람회",
+          "화성웨딩박람회",
+          "결혼준비",
+          "스드메패키지",
+          "신혼부부혜택",
+          "웨딩홀추천",
+          "동탄결혼준비",
+          "허니문특전",
+          "예물반지",
+          "웨딩박람회일정"
+        ]
+      },
+      "detailed_content": {
+        "intro_text": "결혼 준비, 어디서부터 시작해야 할지 막막하신가요? 12월 26일부터 27일까지 롯데백화점 동탄점 6층 특별행사장에서 열리는 동탄 웨딩박람회에서 그 해답을 찾으세요. 검증된 업체들과 함께 1:1 맞춤형 상담을 통해 당신만을 위한 완벽한 웨딩 플랜을 제안합니다.",
+        "benefits_description": "이번 동탄 웨딩박람회는 방문객을 위한 파격적인 혜택이 가득합니다. 현장 방문만 해도 데일리 토스터기, 웨딩 다이어리 등 100% 증정 선물을 드립니다. 또한 스드메 패키지 계약 시 최상급 웨딩 액자 무료 제작, 드레스 무료 피팅, 본식 사진 원본 무료 제공 등 예비부부의 비용 부담을 획기적으로 낮출 다양한 프로모션이 준비되어 있습니다. 지금 바로 신청하여 결혼 준비의 첫 단추를 스마트하게 끼워보세요.",
+        "summary_for_search": "12월 26일~27일, 롯데백화점 동탄점에서 열리는 동탄 웨딩박람회! 방문 시 데일리 토스터기 등 100% 선물 증정. 스드메 패키지 할인과 예물, 한복, 허니문 특전까지 결혼 준비의 모든 혜택을 한자리에서 만나보세요."
+      },
+      "marketing_hooks": {
+        "primary_headline": "지금 신청 시 최대 혜택! 2026 동탄 웨딩박람회",
+        "secondary_headline": "방문만 해도 100% 선물 증정! 스드메부터 허니문까지 결혼 준비의 시작.",
+        "urgency_text": "선착순 조기 마감 예정! 이번 주말, 롯데백화점 동탄점에서 만나요.",
+        "call_to_action_text": "무료 상담 신청하고 혜택 받기"
+      },
+      "benefits": {
+        "visit_gifts": [
+          "실시간 데일리 토스터기",
+          "웨딩 다이어리",
+          "방문객 전원 100% 선물 증정"
+        ],
+        "contract_benefits": [
+          "스드메 패키지 현장 계약 할인",
+          "최상급 웨딩 액자 제공",
+          "드레스 무료 피팅 기회",
+          "본식 사진 원본 무료",
+          "혼수/예물/한복/정장 제휴 할인"
+        ],
+        "special_events": [
+          "스몰/하우스 웨딩 특별 기획전",
+          "허니문 박람회 특전",
+          "1:1 전문가 맞춤 웨딩 상담"
+        ]
+      },
+      "event_details": {
+        "event": {
+          "start_date": "2026-12-26",
+          "end_date": "2026-12-27",
+          "display_date": "12월 26일(토) ~ 12월 27일(일)",
+          "original_display_date": "12월 26일(토) ~ 12월 27일(일)"
+        },
+        "location": {
+          "sido": "경기",
+          "sido_en": "gyeonggi",
+          "sigungu": "화성시",
+          "sigungu_en": "hwaseong",
+          "address": "경기 화성시 동탄역로 160",
+          "venue": "롯데백화점 동탄점 6층 특별행사장",
+          "parking_info": "롯데백화점 동탄점 주차장 이용 가능",
+          "region_code": "gyeonggi"
+        }
+      },
+      "conversion_and_trust": {
+        "required_form_fields": [
+          "성함",
+          "연락처",
+          "결혼 예정일"
+        ],
+        "gift_conditions": "현장 상담 완료 후 증정",
+        "trust_indicators": [
+          "전문 웨딩 플래너 1:1 상담",
+          "검증된 우수 입점 업체",
+          "롯데백화점 공식 행사장"
+        ]
+      },
+      "structured_data": {
+        "event_schema": {
+          "@context": "https://schema.org",
+          "@type": "Event",
+          "name": "동탄 웨딩박람회",
+          "startDate": "2026-12-26",
+          "endDate": "2026-12-27",
+          "location": {
+            "@type": "Place",
+            "name": "롯데백화점 동탄점",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "6층 특별행사장",
+              "addressLocality": "경기 화성시",
+              "addressCountry": "KR"
+            }
+          },
+          "eventStatus": "https://schema.org/EventScheduled",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "KRW",
+            "availability": "https://schema.org/InStock"
+          },
+          "organizer": {
+            "@type": "Organization",
+            "name": "더블유앤코",
+            "url": "https://ad.cpaad.co.kr/wncowedding02/"
+          }
+        },
+        "faq_schema": [
+          {
+            "question": "박람회 입장료는 무료인가요?",
+            "answer": "네, 사전 신청 시 전 일정 무료 입장이 가능합니다."
+          },
+          {
+            "question": "방문만 해도 선물을 주나요?",
+            "answer": "네, 방문하시는 모든 분들께 데일리 토스터기 등 다양한 100% 당첨 선물을 드립니다."
+          },
+          {
+            "question": "주차는 편리한가요?",
+            "answer": "롯데백화점 동탄점 주차장을 이용하실 수 있어 편리한 방문이 가능합니다."
+          },
+          {
+            "question": "어떤 업체들이 참여하나요?",
+            "answer": "웨딩홀, 스드메 패키지, 예물, 한복, 허니문 여행사 등 결혼 준비와 관련된 우수 업체들이 대거 참여합니다."
+          },
+          {
+            "question": "상담 시간은 얼마나 걸리나요?",
+            "answer": "개인별 맞춤 상담으로 진행되며, 보통 1시간에서 1시간 30분 정도 소요됩니다."
+          }
+        ]
+      },
+      "content_depth": {
+        "target_audience_description": "결혼을 앞두고 막막함을 느끼는 예비부부, 합리적인 스드메 비용과 효율적인 웨딩홀 정보를 찾는 분들, 직장 생활로 바빠 한곳에서 모든 혼수·예물·허니문 정보를 확인하고 싶은 커플을 대상으로 합니다. 결혼 준비의 기준이 필요한 초보 커플부터, 비교 분석을 통해 거품 없는 견적을 원하는 실속파 예비부부까지 모두에게 전문적인 컨설팅과 다양한 실질적 혜택을 제공합니다.",
+        "exhibitor_highlights": [
+          "웨딩홀 섭외 업체",
+          "스드메 토털 패키지",
+          "맞춤 정장 브랜드",
+          "프리미엄 예물 브랜드",
+          "결혼 한복 전문점",
+          "허니문 전문 여행사"
+        ],
+        "comparison_hooks": [
+          "백화점 내부 특별행사장 개최로 높은 신뢰도 보장",
+          "방문객 전원 100% 선물 증정으로 꽝 없는 혜택",
+          "스드메 현장 계약 시 최대 할인 및 원본 사진 무료 제공"
+        ]
+      },
+      "search_cluster": {
+        "related_queries": [
+          "동탄 웨딩홀 추천",
+          "스드메 패키지 비용",
+          "결혼 준비 체크리스트",
+          "예물반지 트렌드",
+          "신혼여행지 추천",
+          "한복 대여 가격",
+          "웨딩박람회 계약 꿀팁",
+          "맞춤 정장 가격비교",
+          "결혼 준비 기간",
+          "스몰웨딩 비용"
+        ],
+        "internal_link_anchors": [
+          {
+            "anchor": "경기 웨딩박람회 일정",
+            "category": "local_events"
+          },
+          {
+            "anchor": "스드메 패키지 비교하기",
+            "category": "wedding_services"
+          }
+        ],
+        "semantic_keywords": [
+          "스드메",
+          "혼수",
+          "예식장",
+          "본식스냅",
+          "예복",
+          "허니문",
+          "신혼가전"
+        ]
+      },
+      "social_meta": {
+        "og_title": "동탄 웨딩박람회 개최! 100% 선물 증정",
+        "og_description": "12월 26-27일, 롯데백화점 동탄점! 지금 신청하고 웨딩 상담 혜택과 푸짐한 사은품을 모두 가져가세요.",
+        "hashtags": [
+          "#동탄웨딩박람회",
+          "#화성결혼준비",
+          "#웨딩박람회혜택",
+          "#스드메준비",
+          "#예비부부",
+          "#동탄웨딩",
+          "#결혼준비시작",
+          "#웨딩플래너",
+          "#신혼여행",
+          "#예물추천"
+        ]
+      },
+      "campaign_assets": {
+        "target_url": "https://ad.cpaad.co.kr/wncowedding02/",
+        "mainvisual": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_wkoIHrzPGHkncQZyx9ju3hjN9URA4.jpg",
+        "thumbnail": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_Zx6ce3PrGLegmrhF.jpg",
+        "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_Bq2KGeWx.jpg"
+      },
+      "updated_at": "2026-12-07 16:01:13",
+      "revenue": 30000
+    },
+    {
+      "idx": 1832,
+      "campaign_id": "wncowedding21",
+      "gather_name": "안산 웨딩박람회",
+      "organizer_name": "더블유앤코",
+      "seo_metadata": {
+        "title": "안산 웨딩박람회 | 12월 26-27일 롯데백화점 최대 혜택 및 무료 초대권",
+        "meta_description": "12월 26일~27일 안산 롯데백화점에서 열리는 안산 웨딩박람회! 스드메 패키지 계약 시 최대 할인과 허니문 특전, 방문객 전원 선물 증정 혜택을 지금 바로 확인하고 무료 초대권을 신청하세요.",
+        "keywords": [
+          "안산 웨딩박람회",
+          "결혼준비",
+          "안산 웨딩홀",
+          "안산 스드메",
+          "경기 웨딩박람회",
+          "신혼부부 혜택",
+          "결혼 준비 체크리스트",
+          "안산 혼수",
+          "2026 결혼준비",
+          "롯데백화점 웨딩박람회"
+        ]
+      },
+      "detailed_content": {
+        "intro_text": "결혼 준비의 막막함을 해결할 안산 웨딩박람회가 12월 26일부터 27일까지 안산롯데백화점 신관 5층 문화홀에서 개최됩니다. 복잡한 스드메(스튜디오, 드레스, 메이크업)부터 혼수, 허니문까지 전문가의 1:1 맞춤 상담을 통해 합리적이고 완벽한 결혼식을 설계해보세요.",
+        "benefits_description": "이번 안산 웨딩박람회는 방문만 해도 데일리 토스터기와 웨딩 다이어리 등 푸짐한 선물을 100% 증정합니다. 현장에서 스드메 패키지를 계약하시는 예비부부님께는 최대 금액 할인, 최고급 웨딩액자 증정, 웨딩드레스 무료 피팅권 등 파격적인 특전을 제공합니다. 또한 예물, 한복, 맞춤정장 브랜드의 단독 할인 이벤트까지 더해져 예산 절감의 최적 기회를 누리실 수 있습니다.",
+        "summary_for_search": "12월 26일~27일, 안산롯데백화점 신관 5층에서 열리는 안산 웨딩박람회. 방문 시 100% 사은품 증정 및 스드메 계약 최대 혜택과 허니문 특별 프로모션을 경험하세요."
+      },
+      "marketing_hooks": {
+        "primary_headline": "안산 최대 규모 웨딩박람회, 12월 26-27일 롯데백화점 오픈!",
+        "secondary_headline": "스드메 패키지 특전부터 허니문, 예물까지 한자리에서 끝내는 결혼 준비 솔루션",
+        "urgency_text": "선착순 방문객 대상 사은품 증정! 이번 주말, 딱 이틀간 진행되는 특별 혜택을 놓치지 마세요.",
+        "call_to_action_text": "지금 무료 사전참가 신청하기"
+      },
+      "benefits": {
+        "visit_gifts": [
+          "현장 방문객 전원 사은품 증정",
+          "데일리 토스터기 증정",
+          "웨딩 다이어리 100% 증정"
+        ],
+        "contract_benefits": [
+          "스드메 패키지 현장 계약 추가 할인",
+          "최고급 웨딩액자 증정",
+          "웨딩드레스 무료 피팅권 제공",
+          "본식 사진 원본 증정",
+          "예물/한복/맞춤정장 계약 시 현장 축하금 및 특별 할인"
+        ],
+        "special_events": [
+          "스몰/하우스 웨딩 상담",
+          "허니문 여행지 특별 프로모션",
+          "1:1 웨딩 전문가 무료 컨설팅"
+        ]
+      },
+      "event_details": {
+        "event": {
+          "start_date": "2026-12-26",
+          "end_date": "2026-12-27",
+          "display_date": "12월 26일(토) ~ 12월 27일(일)",
+          "original_display_date": "12월 26일(토) ~ 12월 27일(일)"
+        },
+        "location": {
+          "sido": "경기",
+          "sido_en": "gyeonggi",
+          "sigungu": "안산시",
+          "sigungu_en": "ansan",
+          "address": "경기 안산시 단원구 중앙대로 873",
+          "venue": "안산롯데백화점 신관 5층 문화홀 특별행사장",
+          "parking_info": "롯데백화점 안산점 주차장 이용 가능",
+          "region_code": "gyeonggi"
+        }
+      },
+      "conversion_and_trust": {
+        "required_form_fields": [
+          "이름",
+          "연락처",
+          "예식 예정일"
+        ],
+        "gift_conditions": "현장 상담 완료 후 QR코드 스캔 및 상담 확인 시 증정",
+        "trust_indicators": [
+          "안산 최대 규모 개최",
+          "전문 웨딩 플래너 1:1 상담",
+          "롯데백화점 공식 인증 행사"
+        ]
+      },
+      "structured_data": {
+        "event_schema": {
+          "@context": "https://schema.org",
+          "@type": "Event",
+          "name": "안산 웨딩박람회",
+          "startDate": "2026-12-26",
+          "endDate": "2026-12-27",
+          "location": {
+            "@type": "Place",
+            "name": "안산롯데백화점 신관 5층 문화홀",
+            "address": "경기 안산시"
+          },
+          "eventStatus": "https://schema.org/EventScheduled",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "KRW"
+          },
+          "organizer": {
+            "@type": "Organization",
+            "name": "더블유앤코",
+            "url": "https://ad.cpaad.co.kr/wncowedding21/"
+          }
+        },
+        "faq_schema": [
+          {
+            "question": "웨딩박람회 방문 예약은 필수인가요?",
+            "answer": "무료 사전참가를 신청하시면 기다림 없이 신속한 1:1 상담이 가능하며, 방문객 전원 사은품 증정 혜택을 누리실 수 있습니다."
+          },
+          {
+            "question": "현장에서 상담받으면 비용이 발생하나요?",
+            "answer": "아니요, 안산 웨딩박람회는 전문가와의 상담과 견적 비교를 무료로 제공하고 있습니다. 부담 없이 방문해 보세요."
+          },
+          {
+            "question": "주차는 가능한가요?",
+            "answer": "행사가 진행되는 롯데백화점 안산점의 주차 시설을 편리하게 이용하실 수 있습니다."
+          },
+          {
+            "question": "스드메 패키지 외에 예물이나 혼수 상담도 가능한가요?",
+            "answer": "네, 스드메뿐만 아니라 예물, 예복, 한복, 허니문까지 결혼 준비의 모든 항목을 한자리에서 비교하고 특별 할인 혜택까지 받아보실 수 있습니다."
+          },
+          {
+            "question": "이미 웨딩홀을 예약했는데 상담받을 수 있나요?",
+            "answer": "물론입니다. 웨딩홀 예약 여부와 상관없이 스드메, 혼수 등 나머지 준비 과정에 대한 합리적인 제안과 혜택을 받아보실 수 있습니다."
+          }
+        ]
+      },
+      "content_depth": {
+        "target_audience_description": "이제 막 결혼 준비를 시작하여 무엇부터 해야 할지 막막한 예비부부, 스드메 패키지 비용 비교를 통해 합리적인 소비를 지향하는 커플, 결혼 6개월 이내의 바쁜 예비부부들에게 최적화된 행사입니다. 웨딩홀 섭외부터 허니문까지 복잡한 일정을 전문가의 도움을 받아 한 번에 해결하고 싶은 모든 분을 환영합니다.",
+        "exhibitor_highlights": [
+          "스드메 패키지 전문 업체",
+          "웨딩홀 컨설팅",
+          "허니문 여행사",
+          "예물 및 커플링 브랜드",
+          "맞춤정장 및 한복 브랜드"
+        ],
+        "comparison_hooks": [
+          "안산 최대 규모의 업체 라인업과 단독 할인 제공",
+          "1:1 웨딩 플래너의 맞춤형 예산 설계 보장",
+          "롯데백화점 내 개최로 신뢰할 수 있는 브랜드만 엄선"
+        ]
+      },
+      "search_cluster": {
+        "related_queries": [
+          "웨딩박람회 방문 꿀팁",
+          "안산 웨딩홀 추천",
+          "스드메 패키지 가격대",
+          "결혼 준비 순서",
+          "웨딩박람회 사은품",
+          "안산 예물샵 추천",
+          "결혼 예산 절약 방법",
+          "신혼여행지 추천",
+          "안산 웨딩박람회 예약",
+          "맞춤정장 업체 비교"
+        ],
+        "internal_link_anchors": [
+          {
+            "anchor": "안산 웨딩박람회 전체 일정",
+            "category": "event_calendar"
+          },
+          {
+            "anchor": "결혼 준비 체크리스트",
+            "category": "wedding_guide"
+          }
+        ],
+        "semantic_keywords": [
+          "스드메",
+          "혼수",
+          "웨딩홀",
+          "허니문",
+          "예물",
+          "한복",
+          "맞춤정장",
+          "결혼식 준비",
+          "예비부부",
+          "웨딩 컨설팅"
+        ]
+      },
+      "social_meta": {
+        "og_title": "안산 웨딩박람회 12월 26일 오픈! 방문 시 100% 사은품",
+        "og_description": "예비부부 필수 코스! 안산 최대 웨딩박람회에서 스드메 특전과 허니문 혜택을 확인하세요.",
+        "hashtags": [
+          "#안산웨딩박람회",
+          "#결혼준비",
+          "#안산웨딩홀",
+          "#신혼부부혜택",
+          "#안산스드메",
+          "#웨딩박람회혜택",
+          "#결혼준비시작",
+          "#예비부부",
+          "#안산결혼준비",
+          "#웨딩꿀팁"
+        ]
+      },
+      "campaign_assets": {
+        "target_url": "https://ad.cpaad.co.kr/wncowedding21/",
+        "mainvisual": "https://ad.cpaad.co.kr/data/ad/202605/568762912459e51e2cbac9155f241418_wGQRqL74X.jpg",
+        "thumbnail": "https://ad.cpaad.co.kr/data/ad/202605/568762912459e51e2cbac9155f241418_Kvd13w1pD7A3vKjuCLPFGLf1VKDokF.jpg",
+        "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202605/568762912459e51e2cbac9155f241418_eFxPM8TvYhZVG8bcUs1lz.jpg"
+      },
+      "updated_at": "2026-12-07 16:01:29",
+      "revenue": 30000
+    },
+    {
+      "idx": 1460,
+      "campaign_id": "paranfair01",
+      "gather_name": "창원 웨딩박람회",
+      "organizer_name": "파란애드컴퍼니",
+      "seo_metadata": {
+        "title": "창원 웨딩박람회 | 12월 LG전자 상남본점 특별 할인 및 스드메 혜택",
+        "meta_description": "12월 19일~20일 개최! 창원 최대 규모 웨딩박람회 LG전자 상남본점 진행. 스드메 최대 34% 할인, 혼수·예물 계약 혜택 및 선착순 사은품까지. 지금 바로 무료 초대권을 신청하고 결혼 준비를 완벽하게 시작하세요.",
+        "keywords": [
+          "창원웨딩박람회",
+          "창원결혼준비",
+          "창원스드메",
+          "창원웨딩홀",
+          "LG전자상남본점웨딩박람회",
+          "창원신혼가전",
+          "창원예물",
+          "경남웨딩박람회",
+          "결혼준비박람회",
+          "웨딩패키지할인"
+        ]
+      },
+      "detailed_content": {
+        "intro_text": "결혼 준비의 시작, 어디서부터 어떻게 해야 할지 막막하신가요? 창원 최대 규모로 열리는 이번 웨딩박람회는 복잡한 결혼 과정을 한 번에 해결해 드립니다. 예비 부부들의 고민을 덜어드리기 위해 엄선된 업체들과 함께 특별한 혜택을 준비했으니 놓치지 마세요.",
+        "benefits_description": "이번 창원 웨딩박람회에서는 스드메 패키지 최대 34% 파격 할인부터 웨딩홀 대관료 할인까지 예비 부부의 경제적 부담을 대폭 낮춰드립니다. 현장 계약 시 제공되는 축하금과 혼수 가전 추가 할인, 14K 커플링 증정 등 오직 박람회 현장에서만 누릴 수 있는 풍성한 혜택을 지금 바로 확인하세요. 단순히 상담만 받아도 제공되는 알찬 구성과 1:1 맞춤 웨딩 컨설팅으로 나만의 완벽한 결혼식을 설계할 수 있습니다.",
+        "summary_for_search": "12월 19일~20일, 창원 LG전자 상남본점에서 창원 최대 규모 웨딩박람회가 열립니다. 스드메 34% 할인, 혼수 특별 혜택 등 놓칠 수 없는 기회를 무료로 상담받아 보세요."
+      },
+      "marketing_hooks": {
+        "primary_headline": "창원 최대 규모 웨딩박람회, 지금 신청하면 34% 할인!",
+        "secondary_headline": "복잡한 결혼준비, 스드메부터 혼수까지 한 번에 끝내는 특별한 기회",
+        "urgency_text": "선착순 조기 마감 예정, 사전 신청 후 방문 필수",
+        "call_to_action_text": "지금 무료 상담 신청하기"
+      },
+      "benefits": {
+        "visit_gifts": [
+          "방문객 대상 상담 및 사은품 증정(현장 확인)",
+          "웨딩 다이어리 및 정보 책자 제공"
+        ],
+        "contract_benefits": [
+          "스드메 패키지 최대 34% 할인",
+          "웨딩홀 대관료 할인",
+          "혼수 가전 추가 할인 및 혜택",
+          "예물 계약 시 14K 커플링 증정",
+          "한복/예복/허니문 계약 혜택 제공"
+        ],
+        "special_events": [
+          "웨딩 드레스 피팅 체험",
+          "1:1 맞춤 웨딩 컨설팅",
+          "웨딩홀 실시간 비교 투어",
+          "결혼 준비 비용 절감 노하우 강연"
+        ]
+      },
+      "event_details": {
+        "event": {
+          "start_date": "2026-12-19",
+          "end_date": "2026-12-20",
+          "display_date": "12월 19일(토) ~ 12월 20일(일)",
+          "original_display_date": "12월 19일(토) ~ 12월 20일(일)"
+        },
+        "location": {
+          "sido": "경남",
+          "sido_en": "gyeongnam",
+          "sigungu": "창원시",
+          "sigungu_en": "changwon",
+          "address": "경남 창원시 성산구 중앙대로100번길 13 1층",
+          "venue": "LG전자베스트샵 상남본점",
+          "parking_info": "매장 전용 주차장 완비(상세 문의 필요)",
+          "region_code": "gyeongsang"
+        }
+      },
+      "conversion_and_trust": {
+        "required_form_fields": [
+          "이름",
+          "연락처",
+          "예식 예정일"
+        ],
+        "gift_conditions": "박람회 현장 상담 완료 및 계약 체결 시 지급(사은품은 선착순 증정)",
+        "trust_indicators": [
+          "창원 최대 규모 박람회",
+          "전문 웨딩 플래너 1:1 맞춤 상담",
+          "검증된 우수 업체 입점",
+          "투명한 웨딩 비용 견적 제공"
+        ]
+      },
+      "structured_data": {
+        "event_schema": {
+          "@context": "https://schema.org",
+          "@type": "Event",
+          "name": "창원 웨딩박람회",
+          "startDate": "2026-12-19",
+          "endDate": "2026-12-20",
+          "location": {
+            "@type": "Place",
+            "name": "LG전자베스트샵 상남본점",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "창원시",
+              "addressCountry": "KR"
+            }
+          },
+          "eventStatus": "https://schema.org/EventScheduled",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "KRW"
+          },
+          "organizer": {
+            "@type": "Organization",
+            "name": "파란애드컴퍼니",
+            "url": "https://ad.cpaad.co.kr/paranfair01/"
+          }
+        },
+        "faq_schema": [
+          {
+            "question": "웨딩박람회 방문 예약은 필수인가요?",
+            "answer": "원활한 상담과 전용 혜택을 위해 사전 예약을 권장합니다. 예약 시 기다림 없이 1:1 전문 상담이 가능합니다."
+          },
+          {
+            "question": "박람회 참여 업체는 어떤 곳들이 있나요?",
+            "answer": "스드메, 웨딩홀, 허니문, 예물, 혼수가전, 한복, 스킨케어 등 결혼 준비의 모든 카테고리 업체가 참여합니다."
+          },
+          {
+            "question": "무료입장 방법은 어떻게 되나요?",
+            "answer": "온라인을 통해 사전 상담 신청을 하시면 무료 초대권이 발송되며, 방문 시 혜택과 상담을 모두 무상으로 이용하실 수 있습니다."
+          },
+          {
+            "question": "주차는 가능한가요?",
+            "answer": "행사 장소인 LG전자 베스트샵 상남본점 내 주차장을 이용하실 수 있습니다."
+          },
+          {
+            "question": "계약 혜택은 어떤 것들이 있나요?",
+            "answer": "스드메 최대 34% 할인, 웨딩홀 대관료 할인, 혼수가전 특별 혜택 및 예물 증정 등 업체별 다양한 추가 혜택이 준비되어 있습니다."
+          }
+        ]
+      },
+      "content_depth": {
+        "target_audience_description": "결혼 날짜를 잡고 본격적인 준비를 시작하려는 예비 신랑 신부님, 결혼 준비 비용이 부담스러워 실속 있는 견적을 찾고 있는 커플, 바쁜 직장 생활로 인해 시간 효율적으로 업체를 비교하고 싶은 신혼부부님들을 대상으로 합니다. 스드메(스튜디오·드레스·메이크업), 혼수 가전, 예식장 등 항목별 정보가 필요한 모든 예비 부부에게 최적화된 맞춤형 솔루션을 제공합니다.",
+        "exhibitor_highlights": [
+          "웨딩 스튜디오 및 드레스샵",
+          "메이크업 전문 스튜디오",
+          "웨딩홀 및 예식 장소 추천",
+          "허니문 여행사",
+          "맞춤 예복 브랜드",
+          "결혼 예물 및 커플링",
+          "신혼 가전 전문 업체"
+        ],
+        "comparison_hooks": [
+          "현장 즉시 계약 시 추가 할인 및 상품권 증정",
+          "창원 지역 최다 업체 입점 및 최저가 보장제",
+          "전문 플래너와 1:1 동행 상담으로 맞춤형 웨딩 설계"
+        ]
+      },
+      "search_cluster": {
+        "related_queries": [
+          "결혼 준비 체크리스트",
+          "창원 웨딩홀 추천",
+          "스드메 평균 비용",
+          "웨딩박람회 필수 준비물",
+          "결혼 가전 졸업 혜택",
+          "웨딩박람회 현장 계약 장점",
+          "경남 스드메 박람회 일정",
+          "신혼여행지 추천",
+          "창원 예복 예물 전문",
+          "웨딩박람회 예약 혜택"
+        ],
+        "internal_link_anchors": [
+          {
+            "anchor": "창원 웨딩홀 정보 확인",
+            "category": "wedding_venue"
+          },
+          {
+            "anchor": "최신 스드메 패키지 할인",
+            "category": "studio_dress_makeup"
+          }
+        ],
+        "semantic_keywords": [
+          "스드메",
+          "혼수",
+          "예식장",
+          "웨딩홀",
+          "신혼가전",
+          "결혼예물",
+          "허니문",
+          "맞춤정장",
+          "한복",
+          "웨딩플래너"
+        ]
+      },
+      "social_meta": {
+        "og_title": "창원 최대 규모 웨딩박람회 12월 19일 개최!",
+        "og_description": "스드메 34% 할인! 결혼 준비, 여기서 해결하세요. 지금 바로 무료 상담 신청하고 경품 혜택까지 받아보세요.",
+        "hashtags": [
+          "#창원웨딩박람회",
+          "#창원결혼준비",
+          "#창원웨딩",
+          "#경남웨딩박람회",
+          "#스드메",
+          "#예비부부",
+          "#결혼준비",
+          "#웨딩홀투어",
+          "#신혼가전",
+          "#창원맘"
+        ]
+      },
+      "campaign_assets": {
+        "target_url": "https://ad.cpaad.co.kr/paranfair01/",
+        "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_zhLrZDi5Lrtk6.jpg",
+        "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_zRImtSVspbgih6y1JG.jpg",
+        "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_QhECTF6az.jpg"
+      },
+      "updated_at": "2026-12-07 16:01:46",
       "revenue": 30000
     }
   ]
