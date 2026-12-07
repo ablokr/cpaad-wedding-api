@@ -1,0 +1,210 @@
+{
+  "idx": 1537,
+  "campaign_id": "wncowedding02",
+  "gather_name": "동탄웨딩박람회",
+  "organizer_name": "더블유앤코",
+  "seo_metadata": {
+    "title": "동탄웨딩박람회 | 롯데백화점 동탄점 웨딩 상담 및 스드메 혜택",
+    "meta_description": "12월 26일~27일, 롯데백화점 동탄점에서 열리는 동탄웨딩박람회. 스드메 패키지, 웨딩홀, 예물, 한복 등 결혼 준비 필수 항목을 비교하고 상담 완료 시 특별한 증정품을 받아보세요.",
+    "keywords": [
+      "동탄웨딩박람회",
+      "화성웨딩박람회",
+      "롯데백화점동탄점웨딩",
+      "스드메상담",
+      "결혼준비박람회",
+      "동탄웨딩홀",
+      "동탄혼수",
+      "예비부부결혼준비",
+      "웨딩박람회사전등록",
+      "2026결혼준비"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비를 시작하며 막막함을 느끼는 예비부부를 위해 롯데백화점 동탄점에서 특별한 웨딩박람회를 개최합니다. 복잡한 스드메 구성부터 혼수, 예물까지 한자리에서 전문가와 상담하며 두 분만의 로맨틱한 웨딩을 계획해 보세요.",
+    "benefits_description": "이번 박람회에서는 현장 방문 및 상담 완료 시 실질적인 도움을 드리는 풍성한 선물을 준비했습니다. 실시간 데일리 토스터기부터 100% 증정되는 웨딩다이어리, 청첩장 샘플 등 알찬 혜택을 놓치지 마세요. 계약 시에는 허니문 여행권 및 다양한 가전제품 혜택이 기다리고 있으며, 스드메 패키지 구성 시 본식 사진 원본 무료 및 드레스 피팅 등 실속 있는 추가 서비스가 제공됩니다. 상담 단계에서 추가 비용 항목을 꼼꼼히 체크하고 두 분의 예산에 맞춘 최적의 선택을 하시길 바랍니다.",
+    "summary_for_search": "12월 26일~27일, 롯데백화점 동탄점에서 열리는 동탄웨딩박람회. 상담 및 계약 시 증정품과 특별 혜택을 제공하며 스드메, 혼수, 예식장 정보를 한눈에 비교할 수 있습니다."
+  },
+  "marketing_hooks": {
+    "primary_headline": "결혼 준비의 시작, 롯데백화점 동탄점 웨딩 페스티벌",
+    "secondary_headline": "상담만 받아도 선물 증정! 2026 웨딩 시즌을 위한 스드메부터 혼수까지 완벽 대비",
+    "urgency_text": "12월 26일~27일, 단 이틀간 진행되는 특별한 웨딩 혜택",
+    "call_to_action_text": "무료 상담 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "실시간 데일리 토스터기",
+      "웨딩다이어리 100% 증정",
+      "청첩장 샘플 100% 증정"
+    ],
+    "contract_benefits": [
+      "허니문 여행권 증정",
+      "본식 사진 원본 무료",
+      "드레스 무료 피팅",
+      "가전제품 등 계약 축하 혜택 제공"
+    ],
+    "special_events": [
+      "스몰/하우스 웨딩 상담",
+      "웨딩홀 큐레이션",
+      "1:1 전문가 맞춤 상담"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27",
+      "display_date": "12월 26일(토) ~ 12월 27일(일)",
+      "original_display_date": "12월 26일(토) ~ 12월 27일(일)"
+    },
+    "location": {
+      "sido": "경기",
+      "sido_en": "gyeonggi",
+      "sigungu": "화성시",
+      "sigungu_en": "hwaseong",
+      "address": "경기 화성시 동탄역로 160",
+      "venue": "롯데백화점 동탄점 6층 특별행사장",
+      "parking_info": "대중교통 이용 권장 또는 현장 문의",
+      "region_code": "gyeonggi"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "신랑 성함",
+      "신부 성함",
+      "연락처",
+      "예식 예정일"
+    ],
+    "gift_conditions": "현장 상담 완료 시 혜택이 제공되며, 증정품은 수량 소진 시 조기 마감될 수 있습니다.",
+    "trust_indicators": [
+      "롯데백화점 동탄점 개최",
+      "1:1 전문 웨딩 플래너 상담",
+      "검증된 우수 웨딩 업체 참여"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "동탄웨딩박람회",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-27",
+      "location": {
+        "@type": "Place",
+        "name": "롯데백화점 동탄점",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "6층 특별행사장",
+          "addressLocality": "화성시",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "더블유앤코",
+        "url": "https://ad.cpaad.co.kr/wncowedding02/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 무료입장 가능한가요?",
+        "answer": "사전 신청을 통해 무료로 입장이 가능하며 상담 혜택을 받으실 수 있습니다."
+      },
+      {
+        "question": "방문 상담만 받아도 선물을 주나요?",
+        "answer": "네, 현장에서 상담을 완료하시는 분들께는 실시간 토스터기, 웨딩다이어리 등 다양한 선물을 증정합니다."
+      },
+      {
+        "question": "스드메 비용은 어떻게 구성되나요?",
+        "answer": "개별 업체의 구성에 따라 다르며, 박람회 현장에서 전문가와 상담 시 포함 항목과 추가 비용 여부를 정확히 확인하실 수 있습니다."
+      },
+      {
+        "question": "어떤 업체들이 참여하나요?",
+        "answer": "웨딩홀, 스드메 패키지, 예물, 예복, 한복, 혼수 가전 등 결혼 준비 전반에 걸친 엄선된 업체가 참여합니다."
+      },
+      {
+        "question": "계약 시 혜택은 무엇인가요?",
+        "answer": "계약 내용에 따라 허니문 여행권, 본식 원본 사진 무료, 드레스 피팅 서비스 등 업체별 특전이 제공됩니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼 날짜를 확정하고 본격적인 준비를 시작하려는 예비부부, 스드메 예산과 스타일을 비교 중인 커플, 일대일 전문가 상담을 통해 효율적인 웨딩 플랜을 세우고 싶은 분들에게 적합합니다. 결혼 준비를 어디서부터 시작할지 막막한 초보 예비부부에게 체계적인 정보를 제공하며, 동탄 지역에서 접근성 좋은 결혼 준비처를 찾는 분들께 추천합니다.",
+    "exhibitor_highlights": [
+      "웨딩홀 제휴 업체",
+      "스드메 토탈 패키지",
+      "예물 및 예복 브랜드",
+      "허니문 전문 여행사",
+      "한복 및 혼수 전문 브랜드"
+    ],
+    "comparison_hooks": [
+      "롯데백화점 동탄점 내 개최로 신뢰도 높은 업체만 엄선",
+      "현장 상담 시 제공되는 100% 실물 증정 혜택",
+      "스몰웨딩부터 토탈 패키지까지 폭넓은 결혼 준비 카테고리 확보"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "웨딩박람회 준비물",
+      "스드메 비용 견적 비교",
+      "결혼 준비 체크리스트",
+      "웨딩박람회 상담 시 질문 리스트",
+      "롯데백화점 동탄점 웨딩",
+      "동탄 웨딩홀 추천",
+      "스몰웨딩 비용",
+      "예물 예복 박람회",
+      "허니문 박람회 혜택",
+      "신혼부부 가전 상담"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "웨딩홀 추천 목록",
+        "category": "wedding_venue"
+      },
+      {
+        "anchor": "스드메 패키지 알아보기",
+        "category": "sdm_guide"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "웨딩홀",
+      "결혼준비",
+      "혼수가전",
+      "신혼여행",
+      "한복",
+      "예물",
+      "예복",
+      "웨딩박람회",
+      "스몰웨딩"
+    ]
+  },
+  "social_meta": {
+    "og_title": "동탄웨딩박람회 12월 특별 초대전",
+    "og_description": "상담만 받아도 선물 증정! 롯데백화점 동탄점에서 만나는 2026 결혼 준비의 모든 것.",
+    "hashtags": [
+      "#동탄웨딩박람회",
+      "#화성웨딩박람회",
+      "#동탄결혼준비",
+      "#스드메상담",
+      "#예비부부",
+      "#결혼준비",
+      "#롯데백화점동탄점",
+      "#웨딩박람회혜택",
+      "#신혼부부",
+      "#동탄웨딩홀"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/wncowedding02/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_wkoIHrzPGHkncQZyx9ju3hjN9URA4.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_Zx6ce3PrGLegmrhF.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_Bq2KGeWx.jpg"
+  },
+  "updated_at": "2026-12-07 20:00:46",
+  "revenue": 30000
+}
