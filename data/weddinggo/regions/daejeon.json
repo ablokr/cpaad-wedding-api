@@ -1251,5 +1251,1035 @@
     },
     "updated_at": "2026-12-04 13:00:35",
     "revenue": 30000
+  },
+  {
+    "idx": 1805,
+    "campaign_id": "emywedding02",
+    "gather_name": "e마이웨딩 대전 웨딩박람회",
+    "organizer_name": "e마이웨딩",
+    "seo_metadata": {
+      "title": "e마이웨딩 대전 웨딩박람회 | 12월 최대 혼수·스드메 혜택 상담",
+      "meta_description": "12월 26일~27일, e마이웨딩 대전 박람회 개최! 최대 110만 포인트 혜택과 스드메 패키지 실시간 할인, 예물·허니문 특별 프로모션을 지금 확인하세요. 선착순 무료 초대권 신청!",
+      "keywords": [
+        "대전웨딩박람회",
+        "대전결혼준비",
+        "e마이웨딩",
+        "대전스드메",
+        "대전웨딩홀",
+        "신혼부부혼수혜택",
+        "대전예물",
+        "대전허니문",
+        "결혼준비체크리스트",
+        "대전웨딩박람회일정"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 시작, 어디서부터 해야 할지 막막한 예비부부를 위해 e마이웨딩이 대전 웨딩박람회를 개최합니다. 검증된 업체와의 1:1 맞춤 상담을 통해 복잡한 결혼 준비를 합리적이고 알뜰하게 해결해보세요.",
+      "benefits_description": "이번 대전 웨딩박람회는 삼성전자와의 제휴를 통해 최대 110만 포인트 혜택을 제공하며, 스드메 패키지 계약 시 계약 축하금 및 다양한 사은품을 증정합니다. 방문객 전원에게는 웨딩 포토 프레임 혜택이 주어지며, 예물·한복·허니문 등 각 분야 전문가의 실시간 할인 혜택까지 한자리에서 만나보실 수 있습니다. 지금 바로 무료 초대권을 신청하고 결혼 준비의 고민을 모두 날려버리세요.",
+      "summary_for_search": "12월 26일~27일 대전 e마이웨딩 1층 전관에서 열리는 대전 웨딩박람회! 최대 110만 포인트 혜택 및 스드메, 예물, 허니문 특별 프로모션을 상담받고 알뜰한 결혼 준비를 시작하세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "2026 대전 웨딩박람회, 최대 110만 포인트 혜택 증정!",
+      "secondary_headline": "스드메부터 혼수까지, 예비부부를 위한 대전 최대 웨딩 이벤트",
+      "urgency_text": "선착순 무료 초대권 신청 중! 12월 26일~27일 딱 이틀간",
+      "call_to_action_text": "지금 무료 상담 신청하기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "웨딩&혼수 혜택 및 웨딩 포토 프레임(20x16 inch) 증정"
+      ],
+      "contract_benefits": [
+        "삼성전자 제휴 최대 110만 포인트 혜택",
+        "스드메 계약 축하금 지원",
+        "예물 및 한복 대여·맞춤 할인 이벤트"
+      ],
+      "special_events": [
+        "1:1 맞춤 스드메 스타일링",
+        "웨딩홀 실시간 견적 비교 서비스",
+        "전문가와 함께하는 허니문 맞춤 상담"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-26",
+        "end_date": "2026-12-27",
+        "display_date": "12월 26일(토) ~ 12월 27일(일)",
+        "original_display_date": "12월 26일(토) ~ 12월 27일(일)"
+      },
+      "location": {
+        "sido": "대전",
+        "sido_en": "daejeon",
+        "sigungu": "중구",
+        "sigungu_en": "jung",
+        "address": "대전 중구 대종로 523",
+        "venue": "e마이웨딩 1층 전관",
+        "parking_info": "매장 건물 주차장 이용 가능",
+        "region_code": "chungcheong"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "예식 예정일"
+      ],
+      "gift_conditions": "현장 방문 및 상담 완료 시 혜택 제공",
+      "trust_indicators": [
+        "수십 개의 프리미엄 웨딩 업체 입점",
+        "삼성전자 등 대형 브랜드 제휴",
+        "1:1 맞춤 전문가 컨설팅"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "e마이웨딩 대전 웨딩박람회",
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-27",
+        "location": {
+          "@type": "Place",
+          "name": "e마이웨딩",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "대전 중구",
+            "addressLocality": "대전",
+            "addressCountry": "KR"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "e마이웨딩",
+          "url": "https://ad.cpaad.co.kr/emywedding02/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "웨딩박람회 방문 예약은 필수인가요?",
+          "answer": "원활한 상담과 혜택 적용을 위해 사전 신청 후 방문하시는 것을 권장합니다."
+        },
+        {
+          "question": "주차는 가능한가요?",
+          "answer": "네, 행사장 건물 내 주차장을 이용하실 수 있습니다."
+        },
+        {
+          "question": "방문하면 무엇을 받을 수 있나요?",
+          "answer": "방문 고객 대상 웨딩 포토 프레임 등 현장 사은품을 증정합니다."
+        },
+        {
+          "question": "스드메 패키지 가격대는 어떻게 되나요?",
+          "answer": "박람회 현장에서 1:1 맞춤 상담을 통해 예산에 맞는 실시간 견적 비교가 가능합니다."
+        },
+        {
+          "question": "결혼 준비가 처음인데 상담이 가능할까요?",
+          "answer": "물론입니다. 웨딩 전문가가 결혼 준비 순서와 예산 설정 등 전 과정을 상세히 안내해 드립니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "결혼을 앞두고 막연한 불안감을 느끼는 예비부부, 효율적인 비용으로 고품질의 스드메 업체를 찾는 커플, 바쁜 직장 생활로 인해 짧은 시간 내에 혼수부터 신혼여행까지 한 번에 준비하고자 하는 커플들을 위한 맞춤형 박람회입니다. 결혼 준비의 전체적인 로드맵을 잡고 싶은 분부터 구체적인 브랜드 견적을 비교하고 싶은 분까지 모두 만족할 수 있는 전문적인 컨설팅을 제공합니다.",
+      "exhibitor_highlights": [
+        "드레스샵 및 웨딩 스튜디오",
+        "웨딩홀 예약 및 견적 비교 업체",
+        "혼수가전(삼성전자 제휴)",
+        "예물 및 커플링 전문점",
+        "한복 대여 및 맞춤 브랜드",
+        "허니문 여행사"
+      ],
+      "comparison_hooks": [
+        "삼성전자 제휴를 통한 최대 110만 포인트 혜택",
+        "웨딩 전문가 1:1 실시간 맞춤 컨설팅",
+        "웨딩홀부터 허니문까지 한자리에서 끝내는 올인원 박람회"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "대전 웨딩박람회 일정",
+        "스드메 패키지 가격",
+        "결혼 준비 비용 절약",
+        "대전 웨딩홀 추천",
+        "예물 예복 준비",
+        "신혼여행 패키지 추천",
+        "박람회 방문 혜택",
+        "결혼 준비 체크리스트",
+        "대전 혼수 가전",
+        "웨딩박람회 주의사항"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "대전 웨딩홀 정보 더보기",
+          "category": "wedding_halls"
+        },
+        {
+          "anchor": "스드메 패키지 견적 확인",
+          "category": "studiomakeupdress"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "예식장",
+        "웨딩홀",
+        "신혼여행",
+        "한복",
+        "예물",
+        "결혼반지",
+        "가전",
+        "결혼준비"
+      ]
+    },
+    "social_meta": {
+      "og_title": "e마이웨딩 대전 웨딩박람회, 특별 혜택!",
+      "og_description": "최대 110만 포인트 혜택과 스드메 특별 할인까지! 대전 예비부부라면 지금 바로 신청하세요.",
+      "hashtags": [
+        "#대전웨딩박람회",
+        "#e마이웨딩",
+        "#대전결혼준비",
+        "#대전스드메",
+        "#결혼준비",
+        "#예비부부",
+        "#대전웨딩홀",
+        "#신혼부부혜택",
+        "#대전예물",
+        "#대전허니문"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/emywedding02/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_P6vRSvHGVLxM9Xc6sVNYlHd.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_Rmj79XJHbeXsRPMcQQL5lPuWptWYEhor.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_DXzzrEOmMa4eOPoKOXrsQlqawN.jpg"
+    },
+    "updated_at": "2026-12-07 13:03:28",
+    "revenue": 30000
+  },
+  {
+    "idx": 583,
+    "campaign_id": "palmfair03",
+    "gather_name": "대전 팜투어 허니문박람회",
+    "organizer_name": "제이씨커뮤니케이션",
+    "seo_metadata": {
+      "title": "대전 팜투어 허니문 박람회 | 2026 예비부부 신혼여행 단독 특가",
+      "meta_description": "12월 12일~13일 대전 대자빌딩에서 열리는 팜투어 허니문 박람회! 신혼여행 단독 프로모션과 방문 사은품, 최대 10% 저렴한 직거래 혜택까지. 지금 사전 신청하고 결혼 준비의 고민을 해결하세요.",
+      "keywords": [
+        "대전웨딩박람회",
+        "대전허니문박람회",
+        "팜투어대전",
+        "신혼여행준비",
+        "대전결혼준비",
+        "신혼여행박람회",
+        "허니문특가",
+        "웨딩박람회일정",
+        "2026결혼준비",
+        "대전예식준비"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼을 앞둔 예비부부님들을 위해 2026-27 시즌 허니문 여행의 모든 것을 담은 대전 팜투어 박람회가 개최됩니다. 복잡한 결혼 준비 과정에서 가장 설레는 시간인 신혼여행, 전문가의 1:1 컨설팅으로 가장 합리적이고 완벽한 여행지를 선택해 보세요.",
+      "benefits_description": "이번 박람회는 단순한 상담을 넘어 실질적인 혜택을 제공합니다. 방문만 해도 라면포트, 여행용 캐리어, 고급 다구 세트 등 푸짐한 사은품을 증정하며, 상담 및 계약 시 여행비 절감 프로모션과 신라면세점 선불카드 등 다양한 추가 혜택이 기다리고 있습니다. 허니문 직거래 시스템을 통해 평균 10% 이상의 비용을 절감하며, 안심 보증 보험으로 더욱 신뢰할 수 있는 완벽한 신혼여행을 준비할 수 있습니다.",
+      "summary_for_search": "12월 12일부터 13일까지 대전 대자빌딩에서 열리는 대전 팜투어 허니문 박람회! 신혼여행 단독 특가, 방문 사은품 증정, 허니문 직거래를 통한 10% 비용 절감 혜택을 지금 확인하세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "2026-27 허니문 사전 예약 특가! 팜투어 대전 직거래 박람회",
+      "secondary_headline": "허니문 1등 여행사 팜투어가 제안하는 완벽한 신혼여행, 지금 박람회 혜택으로 준비하세요.",
+      "urgency_text": "단 이틀간 진행되는 특별 프로모션, 선착순 마감 주의!",
+      "call_to_action_text": "무료 초대권 신청하고 혜택받기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "방문 상담 시 라면포트 증정",
+        "방문 상담 시 여행용 캐리어 증정",
+        "오후 1시~3시 타임 방문 시 고급 다구 세트 증정"
+      ],
+      "contract_benefits": [
+        "몽크로스 클래식 하드케이스 캐리어 증정",
+        "포인트 쇼핑몰 상품권",
+        "허니문 직거래 평균 10% 비용 절감"
+      ],
+      "special_events": [
+        "신라면세점 선불카드 혜택",
+        "허니문 안심 보증 보험 가입",
+        "지역별(발리, 몰디브, 하와이, 유럽 등) 단독 프로모션"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-12",
+        "end_date": "2026-12-13",
+        "display_date": "12월 12일(토) ~ 12월 13일(일)",
+        "original_display_date": "12월 12일(토) ~ 12월 13일(일)"
+      },
+      "location": {
+        "sido": "대전",
+        "sido_en": "daejeon",
+        "sigungu": "서구",
+        "sigungu_en": "seo",
+        "address": "대전 서구 둔산로 63",
+        "venue": "대자빌딩 4층",
+        "parking_info": "이미지상 별도 명시 없음(대중교통 권장)",
+        "region_code": "chungcheong"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "전화번호",
+        "결혼 예정일",
+        "방문 일자",
+        "관심 지역"
+      ],
+      "gift_conditions": "박람회 현장 방문 및 전문 상담 완료 시 증정",
+      "trust_indicators": [
+        "2014~2024 허니문 여행사 부문 최고 브랜드 대상 수상",
+        "허니문 1등 여행사 팜투어 주최",
+        "허니문 안심 보증 보험 21.5억 가입"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "대전 팜투어 허니문박람회",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-13",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "대자빌딩",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "대전 서구",
+            "addressLocality": "대전",
+            "addressCountry": "KR"
+          }
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "제이씨커뮤니케이션",
+          "url": "https://ad.cpaad.co.kr/palmfair03/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 방문 시 사은품을 바로 받을 수 있나요?",
+          "answer": "네, 박람회 현장에 방문하여 전문 상담을 완료하시면 사은품 증정 조건을 충족하게 됩니다."
+        },
+        {
+          "question": "허니문 박람회에서는 어떤 상담을 받을 수 있나요?",
+          "answer": "신혼여행지 추천, 항공권 예약, 리조트 비교, 허니문 안심 보험 등 신혼여행에 특화된 1:1 맞춤 상담이 가능합니다."
+        },
+        {
+          "question": "직거래 박람회란 무엇인가요?",
+          "answer": "중간 마진을 최소화하여 허니문 여행사 팜투어가 고객과 직접 거래함으로써 평균 10% 이상의 비용 절감 효과를 드리는 시스템입니다."
+        },
+        {
+          "question": "결혼 준비가 처음인데 무엇부터 해야 하나요?",
+          "answer": "박람회에 방문하시면 베테랑 컨설턴트가 결혼 준비 과정과 허니문 계획을 체계적으로 가이드해 드립니다."
+        },
+        {
+          "question": "박람회 참가비가 있나요?",
+          "answer": "아니요, 사전 신청 시 무료로 입장 및 상담이 가능합니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "결혼을 앞둔 예비 신랑·신부님, 특히 신혼여행지를 고민 중인 커플에게 최적화된 박람회입니다. 어떻게 결혼 준비를 시작해야 할지 막막한 초보 예비부부부터, 스드메와 함께 합리적인 가격의 허니문을 찾는 분들까지 모두 환영합니다. 2026-27년 예식 예정인 분들이라면 이번 박람회를 통해 예산 절감 노하우와 맞춤형 신혼여행 플랜을 얻어가실 수 있습니다.",
+      "exhibitor_highlights": [
+        "허니문 전문 여행사 팜투어",
+        "글로벌 리조트 및 호텔 브랜드",
+        "면세점 제휴 파트너"
+      ],
+      "comparison_hooks": [
+        "중간 과정 없는 정직한 직거래 시스템으로 비용 10% 절감",
+        "21.5억 원의 허니문 안심 보증 보험 가입으로 신뢰도 최상",
+        "단 이틀만 열리는 지역별 단독 프로모션과 파격 특전 제공"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "신혼여행지 추천",
+        "결혼 준비 체크리스트",
+        "허니문 비용 절감 팁",
+        "대전 웨딩박람회 일정",
+        "팜투어 후기",
+        "신혼여행 준비물",
+        "결혼 박람회 방문 후기",
+        "스드메 허니문 패키지",
+        "신혼여행 안심 보험",
+        "대전 여행사 추천"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "허니문 박람회 전체 일정",
+          "category": "honeymoon_events"
+        },
+        {
+          "anchor": "결혼 준비 가이드",
+          "category": "wedding_prep"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "신혼여행",
+        "예식장",
+        "웨딩홀",
+        "혼수",
+        "허니문",
+        "예비부부",
+        "결혼준비",
+        "여행상담"
+      ]
+    },
+    "social_meta": {
+      "og_title": "대전 팜투어 허니문박람회 | 신혼여행 특가",
+      "og_description": "12월 12일-13일 대전 대자빌딩! 선착순 사은품과 10% 할인 혜택으로 완벽한 신혼여행을 준비하세요.",
+      "hashtags": [
+        "#대전웨딩박람회",
+        "#대전허니문박람회",
+        "#팜투어",
+        "#신혼여행지추천",
+        "#결혼준비",
+        "#대전예비부부",
+        "#허니문특가",
+        "#2026결혼",
+        "#신혼여행패키지",
+        "#대전데이트"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/palmfair03/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_V1s1t3oQxBsvkL1pcx1Ki5AkpGos.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_76sq7XDD2qnTtTOIFoDwpniUqPVe8HO.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_dKR6PewY4LYP7JZqGUxQF7SR.jpg"
+    },
+    "updated_at": "2026-12-07 13:03:42",
+    "revenue": 35000
+  },
+  {
+    "idx": 1555,
+    "campaign_id": "wedingcrowd66",
+    "gather_name": "대전 컨벤션센터 대형 웨딩박람회",
+    "organizer_name": "웨딩크라우드",
+    "seo_metadata": {
+      "title": "대전 웨딩박람회 | DCC 12월 특별 행사 스드메 최저가 혜택",
+      "meta_description": "12월 26일-27일 대전 컨벤션센터(DCC) 대형 웨딩박람회 개최! 스드메 최저가 보장, 계약 축하금 3만원, 허니문 최대 150만원 할인 등 예비부부를 위한 파격 혜택을 지금 확인하고 무료 초대권을 신청하세요.",
+      "keywords": [
+        "대전웨딩박람회",
+        "대전결혼준비",
+        "대전스드메",
+        "대전웨딩홀",
+        "대전예물",
+        "대전허니문",
+        "DCC웨딩박람회",
+        "대전컨벤션센터웨딩",
+        "결혼준비박람회",
+        "신혼부부혜택"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비를 앞둔 예비 부부라면 주목하세요! 12월 26일부터 27일까지 대전 컨벤션센터(DCC)에서 열리는 대형 웨딩박람회는 복잡한 결혼 준비를 한 번에 해결할 수 있는 최적의 기회입니다. 스드메부터 예물, 허니문까지 전문가의 1:1 맞춤 상담을 통해 효율적인 예산 계획을 세워보세요.",
+      "benefits_description": "이번 대전 웨딩박람회는 참가자들을 위한 풍성한 혜택으로 가득합니다. 현장 방문 시 스타벅스 쿠폰 증정은 물론, 계약 시 최대 3만원의 축하금을 제공합니다. 특히 '스드메 최저가 보장제'를 통해 웨딩 패키지를 110만 원대의 합리적인 가격으로 구성할 수 있으며, 웨딩드레스 업그레이드 혜택까지 더해져 예비 신부님들의 만족도를 높였습니다. 또한 예물, 한복, 가전 등 각 분야별 전문 브랜드의 특별 프로모션이 준비되어 있어 알뜰하고 스마트한 결혼 준비를 도와드립니다.",
+      "summary_for_search": "12월 26일-27일 DCC 대전 컨벤션센터에서 열리는 대형 웨딩박람회! 스드메 최저가 패키지, 계약 축하금, 허니문 할인 혜택을 놓치지 마세요. 지금 무료 신청하고 특별 선물을 받아가세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "스드메 최저가 보장! 대전 대형 웨딩박람회 특별 혜택",
+      "secondary_headline": "결혼 준비의 모든 것, DCC에서 합리적인 가격으로 완성하세요",
+      "urgency_text": "선착순 방문객 대상 특별 경품 제공, 지금 바로 신청하세요!",
+      "call_to_action_text": "무료 참가 신청하기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "방문객 전원 스타벅스 쿠폰 증정",
+        "청첩장 10% 할인권"
+      ],
+      "contract_benefits": [
+        "계약 축하금 3만원 지원",
+        "웨딩드레스 100만원 상당 업그레이드",
+        "허니문 최대 150만원 할인",
+        "가전 및 예물 브랜드 특별 프로모션"
+      ],
+      "special_events": [
+        "스드메 패키지 110만원대 최저가 보장",
+        "웨딩홀 전문 상담 및 견적 비교",
+        "피부관리 케어 서비스"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-26",
+        "end_date": "2026-12-27",
+        "display_date": "12월 26일(토) ~ 12월 27일(일)",
+        "original_display_date": "12월 26일(토) ~ 12월 27일(일)"
+      },
+      "location": {
+        "sido": "대전",
+        "sido_en": "daejeon",
+        "sigungu": "유성구",
+        "sigungu_en": "yuseong",
+        "address": "대전 유성구 엑스포로 107",
+        "venue": "DCC 대전 컨벤션센터 1층 특별행사장",
+        "parking_info": "DCC 주차장 이용 가능 (방문객 주차 지원 관련 현장 확인 필요)",
+        "region_code": "chungcheong"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "예식 예정일"
+      ],
+      "gift_conditions": "현장 상담 완료 후 QR코드 스캔 시 증정",
+      "trust_indicators": [
+        "스드메 최저가 보장제 실시",
+        "검증된 전문 브랜드 입점",
+        "1:1 맞춤 웨딩 컨설팅 보장"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "대전 컨벤션센터 대형 웨딩박람회",
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-27",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "DCC 대전 컨벤션센터",
+          "address": "대전광역시 유성구 엑스포로 87"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "웨딩크라우드",
+          "url": "https://ad.cpaad.co.kr/wedingcrowd66/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 참가비가 있나요?",
+          "answer": "아니요, 온라인 사전 신청 시 무료로 입장하실 수 있습니다."
+        },
+        {
+          "question": "주차는 무료인가요?",
+          "answer": "DCC 내 주차장을 이용할 수 있으며, 박람회 방문객 주차 지원 여부는 안내 데스크에 문의 부탁드립니다."
+        },
+        {
+          "question": "상담만 받아도 사은품을 주나요?",
+          "answer": "네, 현장 방문 및 상담 완료 시 스타벅스 쿠폰 등 소정의 사은품을 증정해 드립니다."
+        },
+        {
+          "question": "예식장 예약도 가능한가요?",
+          "answer": "네, 다양한 웨딩홀 업체가 입점하여 실시간 견적 비교 및 상담이 가능합니다."
+        },
+        {
+          "question": "사전 신청은 어떻게 하나요?",
+          "answer": "웹사이트 내 신청 폼에 이름, 연락처, 예식 예정일을 입력하시면 무료 참가 신청이 완료됩니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "본 박람회는 결혼을 앞두고 막막함을 느끼는 대전 및 인근 지역의 예비 신랑 신부를 위한 행사입니다. 특히 스드메(스튜디오, 드레스, 메이크업) 업체 선정에 고민이 많거나, 합리적인 예산으로 결혼을 준비하고 싶은 커플, 웨딩홀 위치와 가격 정보를 한눈에 비교하고 싶은 분들에게 최적화되어 있습니다. 결혼 준비가 처음인 커플부터 바쁜 일정으로 효율적인 원스톱 서비스를 원하는 예비 부부까지 모두 만족할 수 있는 전문적인 컨설팅을 제공합니다.",
+      "exhibitor_highlights": [
+        "웨딩 스튜디오 및 드레스샵",
+        "메이크업 전문 업체",
+        "허니문 여행사",
+        "웨딩홀 제휴처",
+        "예물 및 예복 브랜드",
+        "가전 및 혼수 가전 업체",
+        "피부관리 및 에스테틱"
+      ],
+      "comparison_hooks": [
+        "스드메 최저가 110만원대 보장제로 가격 거품 제거",
+        "현장 계약 시 즉시 할인 및 축하금 추가 제공",
+        "대전 지역 최다 웨딩 전문 브랜드 동시 입점"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "대전 웨딩홀 추천",
+        "대전 스드메 비용",
+        "결혼 준비 체크리스트",
+        "웨딩 박람회 방문 후기",
+        "신혼여행 패키지 추천",
+        "대전 예물 브랜드",
+        "한복 대여 가격",
+        "DCC 주변 주차 정보",
+        "2026년 웨딩 트렌드",
+        "혼수 가전 준비 팁"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "대전 웨딩홀 최저가 견적 확인",
+          "category": "wedding_hall"
+        },
+        {
+          "anchor": "스드메 비용 비교 가이드",
+          "category": "sdeume"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "예식장",
+        "웨딩홀",
+        "부케",
+        "혼수가전",
+        "신혼여행",
+        "폐백",
+        "예물",
+        "한복"
+      ]
+    },
+    "social_meta": {
+      "og_title": "대전 웨딩박람회 | 스드메 최저가 혜택",
+      "og_description": "12월 26-27일, 대전 DCC에서 열리는 웨딩박람회! 지금 신청하고 계약 축하금과 허니문 할인 혜택을 챙기세요.",
+      "hashtags": [
+        "#대전웨딩박람회",
+        "#대전결혼준비",
+        "#대전스드메",
+        "#DCC웨딩박람회",
+        "#대전웨딩홀",
+        "#예비부부",
+        "#결혼준비",
+        "#신혼부부혜택",
+        "#대전예물",
+        "#대전허니문"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/wedingcrowd66/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202412/2337ea9ac0ebeb271ae4fe609b8d7149_CdZLKF62DCm8tllxKypetEjoOpDnwa.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202412/2337ea9ac0ebeb271ae4fe609b8d7149_1H4HESCxmpuV5uNBO84QDDPnk.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202412/2337ea9ac0ebeb271ae4fe609b8d7149_J9k4gZFI8rh55X9CNy.jpg"
+    },
+    "updated_at": "2026-12-07 13:03:57",
+    "revenue": 30000
+  },
+  {
+    "idx": 1682,
+    "campaign_id": "wedcompanyL01",
+    "gather_name": "대전 웨딩컴퍼니엘 웨딩혼수박람회",
+    "organizer_name": "웨딩컴퍼니엘",
+    "seo_metadata": {
+      "title": "대전 웨딩컴퍼니엘 웨딩혼수박람회 | 방문 시 100% 선물 & 스드메 파격 할인",
+      "meta_description": "2026년 12월 19일~20일, 대전 웨딩컴퍼니엘 웨딩혼수박람회 개최! 스드메 패키지 최대 230만원부터, 계약 시 현금 지원 및 혼수 가전 등 풍성한 혜택을 지금 확인하고 무료 초대장을 신청하세요.",
+      "keywords": [
+        "대전웨딩박람회",
+        "대전결혼준비",
+        "웨딩컴퍼니엘",
+        "대전스드메",
+        "신혼부부혼수",
+        "대전웨딩홀",
+        "대전예물",
+        "대전맞춤정장",
+        "2026결혼준비",
+        "웨딩박람회혜택"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 시작, 어디서부터 어떻게 해야 할지 막막하신가요? 대전 대표 웨딩컴퍼니엘에서 개최하는 이번 웨딩혼수박람회는 예비부부님들의 고민을 한 번에 해결해 드리는 최적의 솔루션을 제공합니다. 검증된 업체와의 1:1 맞춤 상담을 통해 가장 합리적이고 완벽한 결혼식을 계획해 보세요.",
+      "benefits_description": "이번 박람회에서는 방문만 해도 쏟아지는 100% 증정 이벤트와 계약 고객을 위한 파격적인 축하 혜택이 준비되어 있습니다. 스드메 패키지 최대 230만원이라는 합리적인 가격 구성부터, 당일 계약 고객을 위한 가전제품 증정 및 현금 축하금 지원까지, 예비부부의 예산 부담을 확실히 덜어드립니다. 신혼여행부터 예물, 예복, 혼수까지 한자리에서 비교하고 실속 있는 혜택을 누릴 수 있는 최고의 기회를 놓치지 마세요.",
+      "summary_for_search": "12월 19일~20일, 웨딩컴퍼니엘에서 대전 웨딩혼수박람회가 열립니다. 방문객 100% 선물 증정 및 스드메 패키지 230만원부터 제공! 지금 무료 초대장을 신청하고 결혼 준비의 혜택을 모두 받아가세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "지금 신청하면 최대 100만원 현금 환급 & 스드메 패키지 230만원부터!",
+      "secondary_headline": "대전 예비부부를 위한 프리미엄 웨딩 & 혼수 초대전, 단 이틀간의 특별한 기회",
+      "urgency_text": "선착순 조기 마감 예정, 이번 주말 단 이틀간만 진행되는 파격 혜택!",
+      "call_to_action_text": "지금 무료 초대장 신청하기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "방문 상담 시 100% 사은품 증정",
+        "선착순 혜택 및 경품 추첨 기회"
+      ],
+      "contract_benefits": [
+        "스드메 패키지 230만원부터",
+        "계약 축하금 최대 100만원 지원",
+        "계약 고객 혼수 가전(밥솥 등) 증정",
+        "업체별 상담 계약 시 추가 할인 및 서비스"
+      ],
+      "special_events": [
+        "클라라 신상 드레스 전시 및 피팅",
+        "1:1 웨딩 전문가 맞춤 컨설팅",
+        "웨딩홀 실시간 견적 비교 서비스"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-19",
+        "end_date": "2026-12-20",
+        "display_date": "12월 19일(토) ~ 12월 20일(일)",
+        "original_display_date": "12월 19일(토) ~ 12월 20일(일)"
+      },
+      "location": {
+        "sido": "대전",
+        "sido_en": "daejeon",
+        "sigungu": "유성구",
+        "sigungu_en": "yuseong",
+        "address": "대전 유성구 문화원로 156",
+        "venue": "웨딩컴퍼니엘",
+        "parking_info": "현장 주차 가능 (상세 안내는 신청 후 발송되는 안내문 참조)",
+        "region_code": "chungcheong"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "신랑/신부 이름",
+        "연락처",
+        "예식 예정일"
+      ],
+      "gift_conditions": "박람회 현장 방문 및 상담 완료 고객 대상 (지점별 상이, 상담 시 상세 안내)",
+      "trust_indicators": [
+        "대전 대표 웨딩 전문 브랜드",
+        "박람회 전문 1:1 맞춤 상담",
+        "입점 업체 검증 프로세스",
+        "누적 방문 커플 및 만족도 보장"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "대전 웨딩컴퍼니엘 웨딩혼수박람회",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-20",
+        "location": {
+          "@type": "Place",
+          "name": "웨딩컴퍼니엘",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "대전 유성구",
+            "addressCountry": "KR"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "웨딩컴퍼니엘",
+          "url": "https://ad.cpaad.co.kr/wedcompanyL01/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "웨딩박람회 방문 예약은 필수인가요?",
+          "answer": "원활한 상담과 혜택 적용을 위해 사전 예약을 권장합니다. 예약 시 기다림 없이 1:1 맞춤 상담이 가능합니다."
+        },
+        {
+          "question": "주차장이 마련되어 있나요?",
+          "answer": "네, 행사 장소인 웨딩컴퍼니엘 내 전용 주차장을 이용하실 수 있습니다."
+        },
+        {
+          "question": "방문하면 구체적으로 어떤 혜택을 받나요?",
+          "answer": "방문만 하셔도 100% 증정 사은품을 받으실 수 있으며, 상담을 통해 스드메 패키지 할인과 계약 축하금 혜택을 상담받으실 수 있습니다."
+        },
+        {
+          "question": "스드메 패키지 가격은 얼마인가요?",
+          "answer": "이번 박람회에서는 구성에 따라 230만원부터 시작하는 합리적인 가격대의 패키지를 만나보실 수 있습니다."
+        },
+        {
+          "question": "혼수 업체도 한곳에서 볼 수 있나요?",
+          "answer": "네, 드레스, 스튜디오, 예물, 예복, 가전 등 결혼 준비에 필요한 모든 혼수 브랜드가 입점하여 한곳에서 비교 상담이 가능합니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "본 박람회는 결혼을 앞둔 예비부부님들을 대상으로 합니다. 특히 결혼 준비를 어디서부터 시작해야 할지 고민인 '결혼 준비 초보 커플', 합리적인 가격으로 '스드메' 패키지를 완성하고 싶은 분들, 웨딩홀 투어부터 가전 혼수까지 한자리에서 해결하며 시간을 효율적으로 관리하고자 하는 분들께 최적화되어 있습니다. 예산별 맞춤 컨설팅과 업계 전문가의 도움을 통해 생애 가장 아름다운 순간을 완벽하게 설계하고 싶은 모든 신랑 신부님을 환영합니다.",
+      "exhibitor_highlights": [
+        "프리미엄 드레스샵",
+        "웨딩 스튜디오 및 본식 스냅",
+        "맞춤 정장 및 예복 브랜드",
+        "프리미엄 주얼리 및 예물",
+        "혼수 가전 및 가구"
+      ],
+      "comparison_hooks": [
+        "대전 최대 규모 및 프리미엄 브랜드 입점",
+        "현장 즉시 계약 시 파격 할인 및 축하금 지원",
+        "1:1 전문가 전담 맞춤 컨설팅 시스템"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "대전 웨딩박람회 일정",
+        "웨딩컴퍼니엘 후기",
+        "대전 스드메 비용",
+        "결혼 준비 체크리스트",
+        "신혼부부 가전 혜택",
+        "대전 웨딩홀 추천",
+        "예물 예복 브랜드 추천",
+        "웨딩 박람회 방문 후기",
+        "2026년 웨딩 트렌드",
+        "대전 예식장 가격 비교"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "대전 웨딩홀 실시간 견적 확인",
+          "category": "대전웨딩홀"
+        },
+        {
+          "anchor": "스드메 패키지 가격 상담",
+          "category": "스드메패키지"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "웨딩홀",
+        "신혼여행",
+        "예복",
+        "예물",
+        "본식스냅",
+        "결혼준비",
+        "웨딩컨설팅",
+        "부케"
+      ]
+    },
+    "social_meta": {
+      "og_title": "대전 웨딩혼수박람회 | 방문 시 선물 증정",
+      "og_description": "12월 19-20일 웨딩컴퍼니엘! 스드메 230만원부터, 계약 시 현금 혜택까지. 지금 초대장 신청하세요!",
+      "hashtags": [
+        "#대전웨딩박람회",
+        "#대전결혼준비",
+        "#웨딩컴퍼니엘",
+        "#대전스드메",
+        "#예비부부",
+        "#신혼부부혜택",
+        "#대전예물",
+        "#대전웨딩홀",
+        "#결혼준비시작",
+        "#웨딩박람회추천"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/wedcompanyL01/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_IIwtEVvcC.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_PpYEdVX513F.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_poW7kqJgLgY1yDhcToHTjZUFWi.jpg"
+    },
+    "updated_at": "2026-12-07 13:04:12",
+    "revenue": 30000
+  },
+  {
+    "idx": 1772,
+    "campaign_id": "planittour01",
+    "gather_name": "대전 플래닛투어 신혼여행박람회",
+    "organizer_name": "플래닛투어",
+    "seo_metadata": {
+      "title": "대전 플래닛투어 신혼여행박람회 | 최대 60만원 할인 및 호텔 숙박권 증정",
+      "meta_description": "12월 12일~13일 개최! 대전 플래닛투어 신혼여행박람회. 최대 60만원 할인, 5성급 호텔 숙박권, 26인치 캐리어 등 예비부부를 위한 파격적인 신혼여행 혜택을 지금 확인하세요.",
+      "keywords": [
+        "대전신혼여행박람회",
+        "대전허니문박람회",
+        "플래닛투어",
+        "대전결혼준비",
+        "대전웨딩박람회",
+        "신혼여행패키지",
+        "대전여행사추천",
+        "허니문할인",
+        "신혼여행준비",
+        "대전예비부부"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "평생 기억될 소중한 신혼여행, 어디서부터 준비해야 할지 막막하신가요? 대전·충청지역 허니문 전문 플래닛투어 본사에서 개최하는 이번 박람회는 예비부부의 고민을 한 번에 해결해 드립니다. 전문가의 1:1 맞춤 상담을 통해 세상에 단 하나뿐인 완벽한 허니문을 설계해보세요.",
+      "benefits_description": "이번 대전 플래닛투어 박람회는 방문만 해도 쏟아지는 풍성한 선물과 강력한 계약 혜택을 준비했습니다. 현장 계약 시 최대 60만원 추가 할인 혜택은 물론, 16만원 상당의 26인치 고급 캐리어를 즉시 증정합니다. 또한, 상담 완료 고객에게는 인천 5성급 호텔 1박 숙박권을 제공하여 신혼여행의 품격을 한 단계 높여드립니다. 복잡한 결혼 준비 속에서 허니문만큼은 합리적인 가격과 신뢰할 수 있는 업체와 함께 준비하세요.",
+      "summary_for_search": "12월 12일~13일, 대전 플래닛투어 본사에서 열리는 신혼여행박람회! 최대 60만원 할인, 5성급 호텔 숙박권 및 캐리어 증정 혜택을 놓치지 마세요. 지금 온라인 사전 예약으로 특별한 혜택을 선점하세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "대전 신혼여행 박람회, 최대 60만원 할인받고 5성급 호텔 숙박권까지!",
+      "secondary_headline": "허니문 전문 플래닛투어 본사 특별 초대전, 12월 12일~13일 단 이틀간 개최",
+      "urgency_text": "선착순 상담 마감 임박! 지금 바로 사전 등록하고 혜택을 챙기세요.",
+      "call_to_action_text": "지금 무료 상담 신청하고 혜택받기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "사전 예약 방문 시 허니문 파우치 또는 미니티 세트 증정",
+        "현장 상담 완료 시 인천 5성급 호텔 1박 숙박권"
+      ],
+      "contract_benefits": [
+        "허니문 현장 계약 시 최대 60만원 추가 할인",
+        "26인치 고급 캐리어 1개 증정 (16만원 상당)"
+      ],
+      "special_events": [
+        "SNS 및 블로그 리뷰 작성 시 신세계 상품권 또는 스타벅스 기프티콘 증정"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-12",
+        "end_date": "2026-12-13",
+        "display_date": "12월 12일(토) ~ 12월 13일(일)",
+        "original_display_date": "12월 12일(토) ~ 12월 13일(일)"
+      },
+      "location": {
+        "sido": "대전",
+        "sido_en": "daejeon",
+        "sigungu": "서구",
+        "sigungu_en": "seo",
+        "address": "대전 서구 계룡로 639",
+        "venue": "플래닛투어 본사",
+        "parking_info": "무료 주차장 운영",
+        "region_code": "chungcheong"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "예식 예정일",
+        "방문 예정일"
+      ],
+      "gift_conditions": "사전 예약 후 현장 방문 및 상담 완료 시 혜택 제공",
+      "trust_indicators": [
+        "20년 전통 허니문 전문 여행사",
+        "대전·충청지역 허니문 송출 1위",
+        "전 일정 안전보장 및 1:1 맞춤형 상담 서비스"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "대전 플래닛투어 신혼여행박람회",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-13",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "플래닛투어 본사",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "대전 서구 계룡로 639",
+            "addressLocality": "대전 서구",
+            "addressCountry": "KR"
+          }
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "플래닛투어",
+          "url": "https://ad.cpaad.co.kr/planittour01/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 참가 비용이 있나요?",
+          "answer": "아니오, 사전 등록 시 무료로 입장 및 상담이 가능합니다."
+        },
+        {
+          "question": "주차는 가능한가요?",
+          "answer": "네, 플래닛투어 본사에 무료 주차가 가능합니다."
+        },
+        {
+          "question": "상담 시간은 얼마나 걸리나요?",
+          "answer": "커플별 맞춤 상담으로 대략 1시간~1시간 30분 정도 소요됩니다."
+        },
+        {
+          "question": "박람회 방문 혜택은 누구나 받을 수 있나요?",
+          "answer": "온라인 사전 등록 후 현장을 방문하여 상담을 완료하신 분들께 제공됩니다."
+        },
+        {
+          "question": "상담 시 무엇을 준비해야 하나요?",
+          "answer": "특별한 준비물은 없으며, 예식일과 희망하는 여행지 정도만 생각하고 오시면 됩니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "결혼을 앞두고 안전하고 만족스러운 신혼여행을 고민 중인 예비부부들을 위한 박람회입니다. 여행지 선정부터 항공, 호텔 예약까지 복잡한 과정을 전문가의 1:1 상담으로 해결하고 싶거나, 패키지 여행의 안전성과 자유여행의 만족도를 동시에 추구하는 분들에게 최적화되어 있습니다. 특히 비용 절감 혜택과 더불어 신뢰할 수 있는 여행사를 찾고 있는 대전·충청권 예비부부라면 반드시 방문해야 할 필수 코스입니다.",
+      "exhibitor_highlights": [
+        "신혼여행 전문 여행사",
+        "허니문 맞춤형 가이드",
+        "항공권 전문 컨설팅",
+        "숙박 및 렌터카 예약 대행"
+      ],
+      "comparison_hooks": [
+        "단순 박람회가 아닌 20년 경력의 허니문 전문 여행사 본사 직접 개최",
+        "인천 5성급 호텔 1박 숙박권 제공 등 업계 최고 수준의 방문 혜택",
+        "현장 즉시 할인 및 캐리어 증정으로 실질적인 비용 절감 보장"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "대전 웨딩박람회 일정",
+        "허니문 박람회 혜택",
+        "신혼여행지 추천",
+        "대전 여행사 추천",
+        "결혼 준비 체크리스트",
+        "신혼여행 비용 절약",
+        "허니문 자유여행 패키지 차이",
+        "대전 예식장 상담",
+        "플래닛투어 신혼여행 후기",
+        "2026년 신혼여행 트렌드"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "대전 웨딩 정보 더보기",
+          "category": "daejeon_wedding"
+        }
+      ],
+      "semantic_keywords": [
+        "신혼여행",
+        "허니문",
+        "스드메",
+        "결혼준비",
+        "웨딩박람회",
+        "항공권",
+        "호텔예약",
+        "패키지여행",
+        "맞춤여행",
+        "여행사"
+      ]
+    },
+    "social_meta": {
+      "og_title": "대전 플래닛투어 신혼여행박람회 초대",
+      "og_description": "최대 60만원 할인+5성급 숙박권! 이번 주말 대전 본사에서 열리는 허니문 박람회 혜택을 확인하세요.",
+      "hashtags": [
+        "#대전웨딩박람회",
+        "#대전신혼여행",
+        "#허니문박람회",
+        "#결혼준비",
+        "#대전결혼준비",
+        "#플래닛투어",
+        "#신혼여행혜택",
+        "#예비부부",
+        "#대전여행사",
+        "#신혼여행할인"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/planittour01/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202607/568762912459e51e2cbac9155f241418_56YONPwXTjXZMNdz7Cmf3g.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202607/568762912459e51e2cbac9155f241418_SNxDTUUCnRgIGUwWEN6vSLsf4nfq.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202607/568762912459e51e2cbac9155f241418_iLh9tRUC.jpg"
+    },
+    "updated_at": "2026-12-07 13:04:30",
+    "revenue": 30000
   }
 ]
