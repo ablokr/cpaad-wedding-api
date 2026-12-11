@@ -1,0 +1,208 @@
+{
+  "idx": 1065,
+  "campaign_id": "howto05",
+  "gather_name": "청주 OCC 웨딩박람회",
+  "organizer_name": "하우투웨딩",
+  "seo_metadata": {
+    "title": "청주 OCC 웨딩박람회 | 12월 오송 컨벤션센터 결혼 준비 혜택",
+    "meta_description": "12월 26일~27일, 청주 OCC오송컨벤션센터에서 열리는 청주 웨딩박람회. 스드메 패키지, 혼수, 예물 혜택을 확인하고 무료 상담 신청하세요.",
+    "keywords": [
+      "청주웨딩박람회",
+      "청주결혼준비",
+      "오송웨딩박람회",
+      "청주스드메",
+      "청주예식장",
+      "청주혼수",
+      "결혼박람회혜택",
+      "충북결혼준비",
+      "청주예물",
+      "청주한복"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 시작을 앞둔 예비부부라면 청주 OCC 웨딩박람회에서 효율적인 해답을 찾아보세요. 12월 26일부터 27일까지 오송컨벤션센터에서 열리는 이번 행사는 예식장부터 스드메, 혼수까지 한자리에서 비교하고 합리적인 조건으로 준비할 수 있는 기회입니다.",
+    "benefits_description": "이번 박람회는 방문만 해도 스타벅스 에코백과 미니 캐리어 등 풍성한 선물을 준비했습니다. 상담과 계약 시에는 스튜디오 무료 촬영, 드레스 피팅, 혼수 할인 등 브랜드별 특별 프로모션을 제공합니다. 예산 절감을 고민하는 두 분을 위해 실질적인 추가 혜택을 구성하였으니, 현장 전문가와 함께 나만의 맞춤 웨딩 플랜을 세워보시길 바랍니다. 구체적인 할인 적용 대상과 조건은 상담 시 상세히 안내받을 수 있습니다.",
+    "summary_for_search": "12월 26일~27일, 청주 OCC오송컨벤션센터에서 진행하는 청주 웨딩박람회입니다. 스드메 패키지, 혼수 할인, 방문 및 계약 사은품 등 다양한 혜택을 확인하고 전문가와 결혼 준비 상담을 시작해 보세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "결혼 준비, 지금이 기회! 청주 OCC 웨딩박람회",
+    "secondary_headline": "스드메부터 혼수까지, 10년 경력 플래너와 함께하는 합리적인 웨딩 준비",
+    "urgency_text": "12월 26일~27일, 양일간 진행되는 특별 전시",
+    "call_to_action_text": "무료 참가 신청하고 혜택 확인하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "선착순 방문객 스타벅스 에코백 증정",
+      "혼수 업체 4곳 상담 시 미니 캐리어 증정"
+    ],
+    "contract_benefits": [
+      "스튜디오 무료 촬영(10커플)",
+      "드레스 무료 피팅(30커플)",
+      "가봉 스냅 촬영(20커플)",
+      "메이크업 서비스(30커플)",
+      "VIP 고객 혼수(예물, 한복 등) 최대 30% 할인"
+    ],
+    "special_events": [
+      "웨딩홀 특별 혜택 제공",
+      "혼수 업체 감사 이벤트",
+      "드레스 업그레이드 프로모션"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27",
+      "display_date": "12월 26일(토) ~ 12월 27일(일)",
+      "original_display_date": "12월 26일(토) ~ 12월 27일(일)"
+    },
+    "location": {
+      "sido": "충북",
+      "sido_en": "chungbuk",
+      "sigungu": "청주시",
+      "sigungu_en": "cheongju",
+      "address": "충북 청주시 흥덕구 오송읍 연제1길 24-35",
+      "venue": "OCC오송컨벤션센터 4층 특별전시장",
+      "parking_info": "무료 주차 가능",
+      "region_code": "chungcheong"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "예식 예정일"
+    ],
+    "gift_conditions": "방문 및 상담 완료 후 안내에 따라 증정하며, 상세 조건은 현장에서 확인 바랍니다.",
+    "trust_indicators": [
+      "현장 웨딩 경력 10년 이상 플래너 상주",
+      "상시 무료 주차 지원",
+      "검증된 제휴 업체 입점"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "청주 OCC 웨딩박람회",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-27",
+      "location": {
+        "@type": "Place",
+        "name": "OCC오송컨벤션센터 4층 특별전시장",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "오송컨벤션센터",
+          "addressLocality": "청주시",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "하우투웨딩",
+        "url": "https://ad.cpaad.co.kr/howto05/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 입장은 무료인가요?",
+        "answer": "네, 사전 신청을 통해 무료로 입장하실 수 있습니다."
+      },
+      {
+        "question": "주차는 가능한가요?",
+        "answer": "네, 행사장인 오송컨벤션센터 내 무료 주차가 가능합니다."
+      },
+      {
+        "question": "어떤 혜택을 받을 수 있나요?",
+        "answer": "방문객 사은품, 상담 시 미니 캐리어 증정, 계약 시 스튜디오 촬영, 드레스 피팅 등 다양한 혜택이 마련되어 있습니다."
+      },
+      {
+        "question": "결혼 준비가 처음인데 상담이 가능할까요?",
+        "answer": "네, 현장에 상주하는 10년 경력의 전문 웨딩 플래너가 1:1 상담을 도와드립니다."
+      },
+      {
+        "question": "어떤 업체들이 참여하나요?",
+        "answer": "웨딩홀, 스튜디오, 드레스, 메이크업, 예물, 한복, 예복, 가전 등 결혼 준비에 필요한 전 분야 업체가 참여합니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞두고 막막함을 느끼는 예비부부, 효율적인 시간 관리가 필요한 직장인 예비부부, 스드메와 혼수 비용을 꼼꼼히 비교하고 싶은 커플을 대상으로 합니다. 예식 장소 결정부터 신혼여행, 가전 마련까지 한곳에서 해결하고 싶은 분들에게 전문 플래너의 조언과 박람회 전용 혜택을 제공하여 합리적인 결혼 준비를 돕습니다.",
+    "exhibitor_highlights": [
+      "웨딩홀",
+      "스튜디오",
+      "드레스샵",
+      "메이크업",
+      "허니문 여행사",
+      "예물·예복 브랜드",
+      "한복",
+      "혼수가전"
+    ],
+    "comparison_hooks": [
+      "10년 경력 플래너의 1:1 맞춤 상담 보장",
+      "현장 계약 시 즉시 적용되는 파격적인 할인 혜택",
+      "스튜디오·드레스·메이크업 무료 체험 기회 제공"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "청주 웨딩박람회 일정",
+      "결혼 준비 순서",
+      "스드메 비용 비교",
+      "웨딩홀 투어 팁",
+      "오송 결혼 박람회",
+      "청주 웨딩 플래너 추천",
+      "예물 예복 준비",
+      "허니문 여행사 추천",
+      "결혼 가전 혼수 목록",
+      "박람회 무료 초대권"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "청주 웨딩 준비 가이드",
+        "category": "guide"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "신혼여행",
+      "결혼준비",
+      "가봉스냅",
+      "예복",
+      "웨딩플래너"
+    ]
+  },
+  "social_meta": {
+    "og_title": "청주 OCC 웨딩박람회 12월 특별전시",
+    "og_description": "예비부부 필수 코스! 12월 26~27일, 청주 OCC에서 스드메, 혼수 파격 혜택을 확인하세요.",
+    "hashtags": [
+      "#청주웨딩박람회",
+      "#청주결혼준비",
+      "#오송웨딩박람회",
+      "#청주스드메",
+      "#예비부부",
+      "#결혼준비",
+      "#웨딩혜택",
+      "#청주예식장",
+      "#혼수준비",
+      "#웨딩플래너"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/howto05/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_nhKreHywCn941EQ7rqPkFyWEwMhL5.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_QyGPIkrCk1jAZEUnZXVDz6.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_XNNBkIw4qFhd.jpg"
+  },
+  "updated_at": "2026-12-11 14:02:22",
+  "revenue": 35000
+}
