@@ -199,5 +199,207 @@
     },
     "updated_at": "2026-11-30 14:04:15",
     "revenue": 30000
+  },
+  {
+    "idx": 1274,
+    "campaign_id": "banhanaH04",
+    "gather_name": "포항 반하나 허니문 박람회",
+    "organizer_name": "반하나웨딩 컨설팅",
+    "seo_metadata": {
+      "title": "포항 반하나 허니문 박람회 | 12월 롯데백화점 포항점 상담 혜택",
+      "meta_description": "12월 19일~20일, 포항 롯데백화점 8층에서 열리는 반하나 허니문 박람회. 신혼여행지 비교부터 견적 할인까지, 예비부부를 위한 맞춤 상담을 제공합니다. 지금 무료 사전등록하세요.",
+      "keywords": [
+        "포항웨딩박람회",
+        "포항허니문박람회",
+        "신혼여행준비",
+        "반하나투어",
+        "허니문특전",
+        "포항결혼준비",
+        "롯데백화점포항점웨딩",
+        "신혼여행지추천",
+        "예비부부상담",
+        "결혼준비박람회"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 설렘과 함께 고민되는 신혼여행, 어디서부터 시작해야 할지 막막하신가요? 12월 19일부터 20일까지 롯데백화점 포항점에서 열리는 '반하나 허니문 박람회'에서 예비부부 두 분만의 특별한 여행을 설계해보세요.",
+      "benefits_description": "이번 박람회는 단순한 정보 제공을 넘어, 여행업자배상책임 10억 보험에 가입된 신뢰할 수 있는 여행사의 맞춤 상담을 받을 수 있는 자리입니다. 발리, 몰디브, 유럽 등 인기 허니문 지역의 단독 특전 프로모션이 준비되어 있으며, 타 업체 대비 평균 10% 견적 할인 혜택을 비교해 보실 수 있습니다. 상담을 통해 두 분의 예산과 취향에 딱 맞는 최적의 경로를 제안받고, 안심하고 떠날 수 있는 전문적인 컨설팅을 경험해 보세요.",
+      "summary_for_search": "포항 반하나 허니문 박람회가 12월 19일~20일 롯데백화점 포항점에서 개최됩니다. 안전한 신혼여행 상담과 단독 특전, 타사 대비 평균 10% 견적 할인 혜택을 확인하세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "이제는 가세요, 자신 있게 떠나세요!",
+      "secondary_headline": "평균 10% 견적 할인, 10년 경력의 신뢰를 바탕으로 한 포항 허니문 박람회",
+      "urgency_text": "사전 등록 시 무료 참가 가능",
+      "call_to_action_text": "무료 참가 신청하기"
+    },
+    "benefits": {
+      "visit_gifts": [],
+      "contract_benefits": [
+        "타사 대비 평균 10% 견적 할인",
+        "허니문 지역별 단독 특전 프로모션 제공",
+        "여행업자배상책임 10억 보험 가입"
+      ],
+      "special_events": [
+        "1:1 맞춤 신혼여행 전문 상담",
+        "고객 만족도 기반 허니문 여행지 추천"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-19",
+        "end_date": "2026-12-20",
+        "display_date": "12월 19일(토) ~ 12월 20일(일)",
+        "original_display_date": "12월 19일(토) ~ 12월 20일(일)"
+      },
+      "location": {
+        "sido": "경북",
+        "sido_en": "gyeongbuk",
+        "sigungu": "포항시",
+        "sigungu_en": "pohang",
+        "address": "경북 포항시 북구 학산로 62",
+        "venue": "롯데백화점 포항점 8층 LG전자베스트",
+        "parking_info": "대중교통 이용 권장 또는 현장 문의",
+        "region_code": "gyeongsang"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "방문 예정일"
+      ],
+      "gift_conditions": "상담 시 제공되는 혜택은 현장 상담을 통해 확인할 수 있습니다.",
+      "trust_indicators": [
+        "여행업자배상책임 10억 보험 가입",
+        "10년 경력의 여행사",
+        "10년 무사고 경력",
+        "고객 만족도 1위(자체 평가 기준)"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "포항 반하나 허니문 박람회",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-20",
+        "location": {
+          "@type": "Place",
+          "name": "롯데백화점 포항점 8층 LG전자베스트",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "8층 LG전자베스트",
+            "addressLocality": "포항시",
+            "addressCountry": "KR"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "반하나웨딩 컨설팅",
+          "url": "https://ad.cpaad.co.kr/banhanaH04/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 참가비가 있나요?",
+          "answer": "사전 등록 시 무료로 참가하실 수 있습니다."
+        },
+        {
+          "question": "어떤 업체들이 참여하나요?",
+          "answer": "허니문 전문 여행사인 반하나투어가 참여하여 신혼여행지 상담을 진행합니다."
+        },
+        {
+          "question": "상담 예약은 어떻게 하나요?",
+          "answer": "본 페이지의 사전 참가 신청 폼을 통해 이름과 연락처, 방문 예정일을 기재해주시면 됩니다."
+        },
+        {
+          "question": "여행사의 신뢰도는 어떻게 확인할 수 있나요?",
+          "answer": "해당 여행사는 10년 경력 및 10년 무사고를 기록하고 있으며, 여행업자배상책임 10억 보험에 가입되어 있어 안심하고 상담받으실 수 있습니다."
+        },
+        {
+          "question": "박람회만의 혜택은 무엇인가요?",
+          "answer": "타사 대비 평균 10%의 견적 할인과 허니문 단독 특전 프로모션을 제공받으실 수 있습니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "결혼을 앞두고 신혼여행지 선정과 합리적인 비용 고민을 시작하신 예비부부를 대상으로 합니다. 특히 발리, 몰디브, 유럽 등 다양한 해외 여행지를 두고 실제 견적 비교를 원하는 커플, 결혼 준비 과정에서 신뢰할 수 있는 여행사를 찾고 있는 신혼부부에게 적합합니다. 여행 전문가의 1:1 상담을 통해 두 사람만의 라이프스타일에 맞는 최적의 신혼여행 계획을 세우고, 예산 절감 팁을 얻고자 하는 분들께 추천합니다.",
+      "exhibitor_highlights": [
+        "허니문 전문 여행사(반하나투어)",
+        "신혼여행지별 리조트 및 항공권 상담",
+        "혼수 가전(LG전자 베스트)"
+      ],
+      "comparison_hooks": [
+        "타사 대비 평균 10% 확실한 견적 할인 비교",
+        "여행업자배상책임 10억 보험 가입으로 안심 상담 보장",
+        "10년 경력과 무사고 이력을 통한 전문적인 맞춤 컨설팅"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "포항 웨딩박람회 일정",
+        "신혼여행 비용 절약 방법",
+        "허니문 여행사 추천",
+        "발리 신혼여행 견적 비교",
+        "몰디브 리조트 선택 팁",
+        "결혼 준비 체크리스트",
+        "여행사 보험 확인 방법",
+        "롯데백화점 포항점 웨딩 상담",
+        "예비부부 여행 준비",
+        "2026 허니문 트렌드"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "신혼여행지 추천 정보",
+          "category": "honeymoon_info"
+        },
+        {
+          "anchor": "포항 웨딩홀 리스트",
+          "category": "wedding_venue"
+        }
+      ],
+      "semantic_keywords": [
+        "허니문",
+        "신혼여행",
+        "여행사",
+        "견적비교",
+        "리조트",
+        "자유여행",
+        "패키지여행",
+        "예비부부",
+        "혼수",
+        "해외여행"
+      ]
+    },
+    "social_meta": {
+      "og_title": "포항 반하나 허니문 박람회 사전신청",
+      "og_description": "12월 19일~20일, 롯데백화점 포항점! 신혼여행 단독 특전과 평균 10% 할인 혜택을 지금 확인하세요.",
+      "hashtags": [
+        "#포항웨딩박람회",
+        "#포항결혼준비",
+        "#신혼여행지추천",
+        "#반하나투어",
+        "#허니문박람회",
+        "#예비부부",
+        "#결혼준비",
+        "#포항데이트",
+        "#허니문준비",
+        "#롯데백화점포항점"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/banhanaH04/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_FlqcbkMFC3ss5cOek6H1e729499eu8q5.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_qziXgw4cdPxAJCpIp.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_ESHMfVgBl2mVsZPzys8IBARR.jpg"
+    },
+    "updated_at": "2026-12-14 14:05:21",
+    "revenue": 30000
   }
 ]
