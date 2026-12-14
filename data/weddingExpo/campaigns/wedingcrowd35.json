@@ -1,0 +1,201 @@
+{
+  "idx": 1291,
+  "campaign_id": "wedingcrowd35",
+  "gather_name": "안양 롯데백화점 평촌점 웨딩박람회",
+  "organizer_name": "웨딩크라우드",
+  "seo_metadata": {
+    "title": "안양 롯데백화점 평촌점 웨딩박람회 | 스드메 특가 및 혼수 혜택",
+    "meta_description": "12월 26일~27일, 안양 롯데백화점 평촌점에서 열리는 웨딩박람회! 스드메 최저가 보장, 가전·가구·혼수 특별 프로모션과 다양한 방문 증정품을 지금 확인하고 무료 참가 신청하세요.",
+    "keywords": [
+      "안양웨딩박람회",
+      "평촌웨딩박람회",
+      "롯데백화점웨딩박람회",
+      "스드메최저가",
+      "결혼준비박람회",
+      "안양결혼준비",
+      "웨딩홀추천",
+      "혼수박람회",
+      "웨딩패키지할인",
+      "평촌결혼"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 시작, 어디서부터 어떻게 해야 할지 막막하신가요? 안양 롯데백화점 평촌점에서 열리는 이번 웨딩박람회는 복잡한 결혼 준비 과정을 한자리에서 효율적으로 해결할 수 있는 최적의 기회입니다. 스드메부터 혼수, 가전까지 예비부부를 위한 실질적인 혜택과 정보를 준비했습니다.",
+    "benefits_description": "이번 박람회에서는 스드메 패키지 최저가 보장과 더불어 웨딩드레스 업그레이드 등 풍성한 혜택을 제공합니다. 현장 방문 시 스타벅스 쿠폰 증정은 물론, 상담만 받아도 결혼 준비에 도움이 되는 다양한 선물과 정보를 확인하실 수 있습니다. 특히 혼수 가전과 가구 프로모션이 함께 진행되어 예산 절감의 좋은 기회가 될 것입니다. 전문가와 1:1 상담을 통해 두 분의 예산과 취향에 딱 맞는 맞춤형 구성을 완성해 보세요.",
+    "summary_for_search": "12월 26일~27일, 안양 롯데백화점 평촌점에서 열리는 웨딩박람회. 스드메 최저가 보장, 혼수·가전 프로모션, 방문 사은품 등 예비부부를 위한 혜택을 확인하세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "안양 롯데백화점 평촌점 웨딩박람회, 스드메 최저가 보장!",
+    "secondary_headline": "결혼 준비의 모든 것, 1:1 맞춤 상담으로 예산에 맞춰 똑똑하게 준비하세요.",
+    "urgency_text": "이번 주말 딱 이틀간 진행되는 특별 행사입니다.",
+    "call_to_action_text": "지금 무료 참가 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "현장 방문 시 스타벅스 쿠폰 증정"
+    ],
+    "contract_benefits": [
+      "스드메 패키지 특가(110만원)",
+      "웨딩드레스 100만원 상당 업그레이드 혜택",
+      "허니문 최대 150만원 상당 혜택",
+      "혼수·가전 특별 프로모션 및 가구 추가 혜택",
+      "계약 시 10만원 상당 상품권 증정"
+    ],
+    "special_events": [
+      "1:1 웨딩 전문가 맞춤 컨설팅"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27",
+      "display_date": "12월 26일(토) ~ 12월 27일(일)",
+      "original_display_date": "12월 26일(토) ~ 12월 27일(일)"
+    },
+    "location": {
+      "sido": "경기",
+      "sido_en": "gyeonggi",
+      "sigungu": "안양시",
+      "sigungu_en": "anyang",
+      "address": "경기 안양시 동안구 시민대로 180",
+      "venue": "롯데백화점 평촌점 특별행사장",
+      "parking_info": "백화점 주차장 이용 가능 (상담 시 주차권 확인 필요)",
+      "region_code": "gyeonggi"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "예식 예정일"
+    ],
+    "gift_conditions": "현장 상담 완료 후 증정",
+    "trust_indicators": [
+      "롯데백화점 평촌점 개최",
+      "웨딩크라우드 주관",
+      "1:1 전문가 맞춤 상담 제공"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "안양 롯데백화점 평촌점 웨딩박람회",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-27",
+      "location": {
+        "@type": "Place",
+        "name": "롯데백화점 평촌점 특별행사장",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "안양시",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "웨딩크라우드",
+        "url": "https://ad.cpaad.co.kr/wedingcrowd35/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 입장은 무료인가요?",
+        "answer": "네, 사전 신청을 통해 무료로 참가하실 수 있습니다."
+      },
+      {
+        "question": "상담 시 선물이 제공되나요?",
+        "answer": "현장 방문 및 상담 완료 시 스타벅스 쿠폰 등 다양한 증정품이 제공됩니다."
+      },
+      {
+        "question": "스드메 패키지는 어떻게 구성되나요?",
+        "answer": "박람회 현장에서 1:1 상담을 통해 예산과 취향에 맞는 스드메 패키지를 구성할 수 있습니다."
+      },
+      {
+        "question": "주차는 가능한가요?",
+        "answer": "롯데백화점 평촌점 주차장을 이용할 수 있으며, 상담 시 주차 지원 여부를 확인받으시길 권장합니다."
+      },
+      {
+        "question": "계약 혜택은 어떤 것이 있나요?",
+        "answer": "스드메 패키지 할인, 웨딩드레스 업그레이드, 허니문 혜택 및 백화점 상품권 등 계약 항목에 따라 다양한 혜택이 제공됩니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞두고 막막함을 느끼는 안양 및 경기 지역 예비부부를 대상으로 합니다. 특히 스드메 비용과 혼수 준비를 효율적으로 비교하고 싶은 분, 합리적인 예산으로 결혼 준비를 시작하고자 하는 커플에게 적합합니다. 전문가의 조언이 필요한 분부터 구체적인 웨딩 상품을 비교 중인 예비부부까지 모두 환영합니다.",
+    "exhibitor_highlights": [
+      "스드메 패키지 업체",
+      "웨딩홀 섭외 전문",
+      "허니문 여행사",
+      "예물 및 예복 브랜드",
+      "혼수 가전 및 가구 업체"
+    ],
+    "comparison_hooks": [
+      "스드메 최저가 보장제 실시",
+      "백화점 내 위치하여 신뢰도 높은 상담 환경",
+      "가전·가구 혼수 통합 프로모션 제공"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "웨딩박람회 준비물",
+      "안양 웨딩홀 추천",
+      "스드메 가격 비교",
+      "결혼 준비 체크리스트",
+      "웨딩박람회 상담 팁",
+      "혼수 가전 할인 받는 법",
+      "평촌 예식장 정보",
+      "웨딩드레스 투어 꿀팁",
+      "결혼 박람회 사은품",
+      "허니문 여행지 추천"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "웨딩 준비 체크리스트 바로가기",
+        "category": "planning"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "부케",
+      "혼수가전",
+      "신혼여행",
+      "예복",
+      "웨딩패키지",
+      "결혼준비"
+    ]
+  },
+  "social_meta": {
+    "og_title": "안양 롯데백화점 평촌점 웨딩박람회 | 스드메 특가",
+    "og_description": "12월 26-27일, 결혼 준비의 모든 것을 안양 롯데백화점에서 해결하세요! 지금 무료 사전신청하고 상담 혜택을 받으세요.",
+    "hashtags": [
+      "#안양웨딩박람회",
+      "#평촌웨딩박람회",
+      "#결혼준비",
+      "#웨딩박람회",
+      "#스드메",
+      "#신혼부부",
+      "#웨딩홀",
+      "#혼수준비",
+      "#예비부부",
+      "#롯데백화점평촌점"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/wedingcrowd35/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_HjdEU9VkgVhXd.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_FSaMBvNCnM31LJXYmuKBLndC5meLWN5.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202310/42635e34d702a842a5408bf099b3a49d_oCnCC4u6.jpg"
+  },
+  "updated_at": "2026-12-14 20:01:52",
+  "revenue": 30000
+}

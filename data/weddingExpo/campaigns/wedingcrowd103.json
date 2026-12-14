@@ -1,0 +1,206 @@
+{
+  "idx": 1755,
+  "campaign_id": "wedingcrowd103",
+  "gather_name": "서울 영등포 대형 웨딩박람회",
+  "organizer_name": "웨딩크라우드",
+  "seo_metadata": {
+    "title": "서울 영등포 웨딩박람회 | 삼성스토어 신세계타임스퀘어 혜택 안내",
+    "meta_description": "12월 26일~27일, 서울 영등포에서 열리는 대형 웨딩박람회. 스드메부터 혼수, 가전까지 한자리에서 비교하고 상담 사은품과 계약 혜택을 확인하세요.",
+    "keywords": [
+      "서울웨딩박람회",
+      "영등포웨딩박람회",
+      "삼성스토어결혼준비",
+      "스드메견적비교",
+      "웨딩홀투어",
+      "결혼준비박람회",
+      "예비부부혜택",
+      "신혼여행박람회",
+      "혼수가전할인",
+      "웨딩드레스추천"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 시작, 어디서부터 어떻게 해야 할지 고민인 예비부부라면 이번 서울 영등포 대형 웨딩박람회를 주목해 보세요. 12월 26일부터 이틀간 삼성스토어 신세계타임스퀘어에서 개최되는 이번 행사에서는 스드메 패키지부터 혼수, 가전까지 최신 웨딩 트렌드를 한눈에 확인할 수 있습니다.",
+    "benefits_description": "방문하시는 분들을 위해 다양한 현장 경품과 상담 선물이 준비되어 있습니다. 참가만 해도 스타벅스 기프트카드 등을 증정하며, 스드메 상담 시 에어프라이어 등 실용적인 사은품을 제공합니다. 계약 시에는 삼성 AI 가전 구매 혜택과 웨딩홀 섭외, 허니문 최저가 비교까지 다양한 혜택이 기다리고 있으니 상담 시 포함 항목과 추가 비용 여부를 꼼꼼히 체크해 보세요.",
+    "summary_for_search": "12월 26일~27일 삼성스토어 신세계타임스퀘어에서 열리는 서울 영등포 웨딩박람회. 스드메 패키지, 혼수, 신혼여행 상담 및 계약 혜택을 놓치지 마세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "서울 영등포 대형 웨딩박람회, 특별한 웨딩 혜택을 만나보세요",
+    "secondary_headline": "스드메부터 가전, 예물까지 한자리에서 비교하고 계약 사은품까지 챙기는 기회",
+    "urgency_text": "12월 26일(토) ~ 12월 27일(일), 단 이틀간 진행",
+    "call_to_action_text": "무료 참가 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "상담 참가 시 스타벅스 기프트카드 증정",
+      "참가자 전원 100% 사은품 제공"
+    ],
+    "contract_benefits": [
+      "스드메 상담 시 에어프라이어 증정",
+      "삼성 AI 가전 구매 혜택 및 추가 사은품",
+      "계약자 100% 증정 이벤트",
+      "허니문 최저가 혜택"
+    ],
+    "special_events": [
+      "캐스퍼 자동차 경품 추첨",
+      "삼성 AI 구독 페스티벌",
+      "신혼부부 재무 설계 상담"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27",
+      "display_date": "12월 26일(토) ~ 12월 27일(일)",
+      "original_display_date": "12월 26일(토) ~ 12월 27일(일)"
+    },
+    "location": {
+      "sido": "서울",
+      "sido_en": "seoul",
+      "sigungu": "영등포구",
+      "sigungu_en": "yeongdeungpo",
+      "address": "서울 영등포구 영중로 9 리빙관 3층",
+      "venue": "삼성스토어 신세계타임스퀘어",
+      "parking_info": "대중교통 이용 권장 또는 현장 문의",
+      "region_code": "capital"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "예식 예정일",
+      "결혼 준비 지역",
+      "스드메 선호도"
+    ],
+    "gift_conditions": "상담 완료 및 현장 방문 확인 후 증정됩니다. 자세한 수령 조건은 현장 상담 시 안내받으실 수 있습니다.",
+    "trust_indicators": [
+      "삼성스토어와 함께하는 신뢰할 수 있는 행사",
+      "1:1 맞춤형 웨딩 전문가 상담",
+      "투명한 스드메 패키지 가격 공개"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "서울 영등포 대형 웨딩박람회",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-27",
+      "location": {
+        "@type": "Place",
+        "name": "삼성스토어 신세계타임스퀘어",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "서울 영등포구",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "웨딩크라우드",
+        "url": "https://ad.cpaad.co.kr/wedingcrowd103/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "무료 참가 신청은 어떻게 하나요?",
+        "answer": "안내된 박람회 페이지에서 이름, 연락처, 예식 예정일 등을 기입하여 신청하시면 됩니다."
+      },
+      {
+        "question": "방문하면 선물을 받을 수 있나요?",
+        "answer": "네, 현장 상담에 참여하시는 분들께 스타벅스 기프트카드 및 다양한 사은품이 준비되어 있습니다."
+      },
+      {
+        "question": "스드메 패키지 구성은 어떻게 확인하나요?",
+        "answer": "행사장에서 1:1 상담을 통해 구성 항목과 추가 비용 여부를 정확하게 안내받으실 수 있습니다."
+      },
+      {
+        "question": "혼수와 가전 상담도 가능한가요?",
+        "answer": "삼성스토어에서 진행되므로 신혼 가전 상담 및 AI 구독 혜택을 함께 확인하실 수 있습니다."
+      },
+      {
+        "question": "계약 조건은 무엇인가요?",
+        "answer": "현장 계약 시 사은품 증정 및 특정 프로모션이 적용되며, 상세 조건은 계약 업체별로 상이하므로 현장에서 확인 바랍니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞두고 막막함을 느끼는 예비부부, 효율적으로 스드메와 혼수를 비교하고 싶은 커플, 신혼 가전 구매를 고민 중인 신혼부부 모두에게 추천합니다. 막연한 검색보다는 전문가의 1:1 상담을 통해 실질적인 견적을 비교하고, 현장 이벤트와 사은품을 통해 알뜰한 결혼 준비를 원하는 분들을 위한 맞춤형 행사입니다. 예식장 섭외부터 신혼여행, 재무 설계까지 결혼의 전 과정을 체계적으로 설계하고 싶은 예비부부의 많은 참여를 바랍니다.",
+    "exhibitor_highlights": [
+      "스드메 패키지 상담",
+      "신혼가전 삼성스토어",
+      "허니문 전문 여행사",
+      "웨딩 예물 및 예복 브랜드",
+      "웨딩 한복 및 스타일링"
+    ],
+    "comparison_hooks": [
+      "삼성스토어와 함께하는 검증된 브랜드 대거 참여",
+      "스드메 패키지 투명한 가격 공개 및 1:1 맞춤 상담",
+      "가전부터 허니문까지 원스톱 비교 가능한 효율적인 동선"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "웨딩박람회 방문 혜택",
+      "결혼 준비 체크리스트",
+      "스드메 패키지 가격대",
+      "신혼가전 구매 팁",
+      "허니문 여행사 비교",
+      "웨딩박람회 주의사항",
+      "서울 결혼 준비 박람회",
+      "웨딩홀 섭외 서비스",
+      "예물 예복 브랜드 추천",
+      "신혼부부 재무 설계"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "서울 웨딩박람회 일정 안내",
+        "category": "seoul_events"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "신혼여행",
+      "예물",
+      "예복",
+      "혼수가전",
+      "웨딩플래너",
+      "결혼식준비"
+    ]
+  },
+  "social_meta": {
+    "og_title": "서울 영등포 대형 웨딩박람회 초대",
+    "og_description": "12월 26~27일, 삼성스토어에서 만나는 특별한 웨딩 혜택! 지금 무료 신청하고 스드메부터 가전 사은품까지 모두 챙기세요.",
+    "hashtags": [
+      "#웨딩박람회",
+      "#서울웨딩박람회",
+      "#영등포웨딩박람회",
+      "#결혼준비",
+      "#스드메",
+      "#혼수가전",
+      "#예비부부",
+      "#웨딩박람회혜택",
+      "#신혼여행",
+      "#삼성스토어"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/wedingcrowd103/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_O8IkFYkgspKtAw9bq4afEHJdXTz.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_HaTUHmvS73pn9BDg.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_frAyn18XyqUZ1KKI8Qk1V.jpg"
+  },
+  "updated_at": "2026-12-14 20:00:53",
+  "revenue": 30000
+}

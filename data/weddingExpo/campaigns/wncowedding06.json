@@ -1,0 +1,206 @@
+{
+  "idx": 1553,
+  "campaign_id": "wncowedding06",
+  "gather_name": "평택웨딩박람회",
+  "organizer_name": "더블유앤코",
+  "seo_metadata": {
+    "title": "평택웨딩박람회 | AK플라자 특별행사 혜택 및 일정 안내",
+    "meta_description": "12월 26일~27일 AK플라자 평택점 개최! 스드메 패키지, 웨딩홀, 예물, 한복 등 최대 혜택을 확인하세요. 사전등록 시 다양한 방문 선물과 계약 특전을 드립니다.",
+    "keywords": [
+      "평택웨딩박람회",
+      "경기웨딩박람회",
+      "AK플라자평택웨딩",
+      "평택스드메",
+      "평택웨딩홀",
+      "결혼준비박람회",
+      "평택혼수",
+      "웨딩박람회일정",
+      "평택예물",
+      "평택한복"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 시작을 앞두고 막막함을 느끼고 계신 예비부부라면 평택웨딩박람회에 주목해 보세요. 오는 12월 26일부터 27일까지 AK플라자 평택점에서 열리는 이번 행사는 스드메 패키지부터 혼수, 예물까지 결혼 준비의 전 과정을 한자리에서 효율적으로 비교할 수 있도록 마련되었습니다.",
+    "benefits_description": "이번 박람회는 현장 방문만으로도 실용적인 선물(데일리 토스터기, 웨딩 다이어리 등)을 증정하며, 전문 웨딩 플래너의 1:1 상담을 통해 두 분의 예산과 취향에 딱 맞는 맞춤형 웨딩 계획을 세울 수 있습니다. 특히 스드메 계약 시 최고급 웨딩액자 증정, 수입 드레스 무료 피팅, 원본 데이터 무료 제공 등 다채로운 특전이 준비되어 있습니다. 더불어 혼수와 예물 계약 시 추가 할인 및 사은품 혜택까지 제공되니, 실질적인 비용 절감과 함께 풍성한 혜택을 누릴 좋은 기회가 될 것입니다.",
+    "summary_for_search": "12월 26~27일 AK플라자 평택점 개최! 평택웨딩박람회에서 스드메, 혼수, 예물 등 최신 웨딩 정보를 확인하고 방문·계약 혜택을 모두 받아보세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "평택에서 열리는 결혼 준비의 모든 것, 특별 웨딩 박람회",
+    "secondary_headline": "스드메부터 혼수까지, 예비부부를 위한 단 하나의 솔루션",
+    "urgency_text": "12월 26일~27일 양일간만 진행되는 특별한 기회",
+    "call_to_action_text": "무료 사전참가신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "현장 상담 시 데일리 토스터기",
+      "방문객 전원 웨딩 다이어리 증정"
+    ],
+    "contract_benefits": [
+      "스드메 계약 시 최고급 웨딩액자 증정",
+      "수입 드레스 무료 피팅권",
+      "스드메 원본 데이터 무료 제공",
+      "혼수·예물·한복 계약 시 특별 할인 및 사은품 증정"
+    ],
+    "special_events": [
+      "웨딩홀 큐레이션 및 대관료 할인",
+      "삼성 AI 구독 페스티벌 연계 혜택"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27",
+      "display_date": "12월 26일(토) ~ 12월 27일(일)",
+      "original_display_date": "12월 26일(토) ~ 12월 27일(일)"
+    },
+    "location": {
+      "sido": "경기",
+      "sido_en": "gyeonggi",
+      "sigungu": "평택시",
+      "sigungu_en": "pyeongtaek",
+      "address": "경기 평택시 평택로 51 6층",
+      "venue": "AK플라자 평택점 6층 특별행사장",
+      "parking_info": "대중교통 이용 권장 또는 현장 문의",
+      "region_code": "gyeonggi"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "예식 예정일"
+    ],
+    "gift_conditions": "박람회 현장 방문 및 상담 완료 시 증정 (선착순 수량 제한 있음)",
+    "trust_indicators": [
+      "전문 웨딩 플래너 1:1 맞춤 상담",
+      "스드메, 웨딩홀, 혼수 카테고리별 전문 업체 입점",
+      "AK플라자 공식 행사장 개최"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "평택웨딩박람회",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-27",
+      "location": {
+        "@type": "Place",
+        "name": "AK플라자 평택점 6층 특별행사장",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "평택역사",
+          "addressLocality": "평택시",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "더블유앤코",
+        "url": "https://ad.cpaad.co.kr/wncowedding06/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 사전등록은 필수인가요?",
+        "answer": "무료 입장을 위해 사전등록을 권장하며, 신청 시 다양한 방문 선물 수령 대상이 됩니다."
+      },
+      {
+        "question": "상담 시 소요 시간은 얼마나 되나요?",
+        "answer": "관심 분야(스드메, 웨딩홀 등)에 따라 다르지만 보통 1~2시간 정도 소요됩니다."
+      },
+      {
+        "question": "박람회장에서 계약을 반드시 해야 하나요?",
+        "answer": "아니요, 정보 비교 및 상담을 위한 자리이므로 부담 없이 방문하셔서 견적을 확인해 보세요."
+      },
+      {
+        "question": "이미 준비된 업체 외에 다른 업체도 있나요?",
+        "answer": "안내된 카테고리 외 추가 업체 여부는 당일 현장에서 직접 확인하시거나 주최 측에 문의하실 수 있습니다."
+      },
+      {
+        "question": "주차는 가능한가요?",
+        "answer": "백화점 주차장을 이용할 수 있으나 구체적인 주차 지원 여부는 행사 당일 안내데스크에 확인해 주시기 바랍니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼식을 앞두고 장소 선정부터 스드메, 혼수 준비로 고민이 깊은 평택 및 인근 지역 거주 예비부부를 대상으로 합니다. 막연한 인터넷 검색보다 직접 웨딩 전문가와 상담하며 합리적인 예산을 계획하고 싶은 분들에게 유용합니다. 특히 결혼 준비를 어디서부터 시작할지 막막한 초보 커플, 비교 견적을 통해 알뜰하고 꼼꼼하게 결혼식을 완성하고 싶은 분들께 최적의 정보를 제공합니다.",
+    "exhibitor_highlights": [
+      "웨딩홀 전문 큐레이션",
+      "스드메 패키지 업체",
+      "예물 및 주얼리 브랜드",
+      "결혼 한복 전문점",
+      "맞춤 정장 업체",
+      "혼수 가전(삼성 AI)",
+      "허니문 여행사"
+    ],
+    "comparison_hooks": [
+      "AK플라자 백화점 내 위치하여 접근성이 뛰어나고 신뢰할 수 있는 업체들로 구성",
+      "현장 상담 시 토스터기 등 실용적인 방문 선물을 조건 없이 증정",
+      "스드메 계약 시 원본 무료 및 드레스 무료 피팅 등 실질적 혜택 중심 제공"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "평택 웨딩박람회 일정",
+      "결혼 준비 체크리스트",
+      "스드메 비용 비교",
+      "평택 웨딩홀 추천",
+      "웨딩박람회 방문 혜택",
+      "결혼 박람회 예약 방법",
+      "평택 예물 커플링",
+      "합리적인 스드메 준비",
+      "혼수가전 준비 팁",
+      "웨딩박람회 계약 주의사항"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "경기 지역 웨딩박람회 전체 일정",
+        "category": "gyeonggi_weddings"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "예복",
+      "혼수가전",
+      "신혼여행",
+      "웨딩촬영",
+      "본식패키지",
+      "결혼식비용"
+    ]
+  },
+  "social_meta": {
+    "og_title": "평택웨딩박람회 | AK플라자 12월 특별 행사",
+    "og_description": "결혼 준비, 평택웨딩박람회에서 해결! 사전등록하고 데일리 토스터기와 스드메 특전 혜택을 모두 받아가세요.",
+    "hashtags": [
+      "#평택웨딩박람회",
+      "#평택결혼준비",
+      "#평택스드메",
+      "#평택웨딩홀",
+      "#AK플라자평택",
+      "#결혼준비시작",
+      "#예비부부",
+      "#웨딩박람회혜택",
+      "#평택데이트",
+      "#결혼식준비"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/wncowedding06/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202509/568762912459e51e2cbac9155f241418_ErCdDhvLHRjQrVlSP3LEl.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202509/568762912459e51e2cbac9155f241418_uqzfQGEYgXYeVbDBrLmDv3K5o.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202509/568762912459e51e2cbac9155f241418_MYdHq7xRwiriWE9xjPzNNApa.jpg"
+  },
+  "updated_at": "2026-12-14 20:02:50",
+  "revenue": 30000
+}
