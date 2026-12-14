@@ -209,211 +209,6 @@
     "revenue": 30000
   },
   {
-    "idx": 1536,
-    "campaign_id": "wncowedding01",
-    "gather_name": "청주웨딩박람회",
-    "organizer_name": "더블유앤코",
-    "seo_metadata": {
-      "title": "청주웨딩박람회 | 리움웨딩컨벤션 개최, 계약 및 방문 혜택 총정리",
-      "meta_description": "2026년 12월 12일~13일 개최되는 청주웨딩박람회 정보입니다. 리움웨딩컨벤션에서 진행되며, 방문 상담 시 선물 증정 및 스드메 계약 할인 등 실질적인 결혼 준비 혜택을 확인해보세요.",
-      "keywords": [
-        "청주웨딩박람회",
-        "리움웨딩컨벤션",
-        "청주결혼준비",
-        "청주스드메",
-        "충북웨딩박람회",
-        "웨딩박람회일정",
-        "결혼준비꿀팁",
-        "청주웨딩홀",
-        "스드메패키지",
-        "예물예복상담"
-      ]
-    },
-    "detailed_content": {
-      "intro_text": "이번 청주웨딩박람회 참가를 고민 중이시라면 아래 정보를 참고해보세요. 2026년 12월 12일부터 이틀간 리움웨딩컨벤션에서 진행되는 이번 박람회는 예비부부들에게 실질적인 도움을 줄 수 있는 다양한 브랜드가 참여합니다.",
-      "benefits_description": "박람회 현장 방문 시 상담만 받아도 선물을 증정하며, 계약 체결 시에는 식대 할인부터 웨딩 드레스 무료 피팅, 보정 사진 원본 제공 등 다채로운 특전이 기다리고 있습니다. 삼성 AI 가전 구독 혜택과 더불어 예물, 예복, 한복 등 혼수 준비 과정에서 누릴 수 있는 할인 혜택도 풍성합니다. 합리적인 결혼 준비를 원하신다면 이번 기회에 전문가와의 1:1 상담을 통해 나만의 웨딩 패키지를 구성해보시길 권장합니다.",
-      "summary_for_search": "2026년 12월 12일부터 13일까지 리움웨딩컨벤션에서 개최되는 청주웨딩박람회입니다. 방문 및 계약 시 드레스 피팅, 혼수 할인, 가전 구독 특전 등 예비부부를 위한 다양한 혜택을 제공합니다."
-    },
-    "marketing_hooks": {
-      "primary_headline": "청주 그랜드 웨딩페어, 최대 규모의 결혼 준비 혜택",
-      "secondary_headline": "스드메부터 혼수까지, 예비부부를 위한 합리적인 웨딩 페어",
-      "urgency_text": "이번 주말까지만 진행되는 특별 한정 혜택을 놓치지 마세요.",
-      "call_to_action_text": "지금 무료 사전등록 신청하기"
-    },
-    "benefits": {
-      "visit_gifts": [
-        "현장 방문 상담 시 데일리 토스트기 증정",
-        "상담 고객 대상 100% 당첨 경품 이벤트"
-      ],
-      "contract_benefits": [
-        "웨딩홀 식대 및 대관료 할인",
-        "스드메 계약 시 최고급 웨딩패키지 할인",
-        "웨딩 드레스 무료 피팅권",
-        "보정 사진 원본 무료",
-        "한복/예물/맞춤정장 계약 특별 할인"
-      ],
-      "special_events": [
-        "삼성 AI 구독 페스티벌",
-        "스몰/하우스 웨딩 상담존 운영",
-        "허니문 여행지 특전 제공"
-      ]
-    },
-    "event_details": {
-      "event": {
-        "start_date": "2026-12-12",
-        "end_date": "2026-12-13",
-        "display_date": "12월 12일(토) ~ 12월 13일(일)",
-        "original_display_date": "12월 12일(토) ~ 12월 13일(일)"
-      },
-      "location": {
-        "sido": "충북",
-        "sido_en": "chungbuk",
-        "sigungu": "청주시",
-        "sigungu_en": "cheongju",
-        "address": "충북 청주시 서원구 남이면 남이가좌1길 195 3동 1층",
-        "venue": "리움웨딩컨벤션",
-        "parking_info": "행사장 내 전용 주차장 완비 (방문 전 약도 확인 권장)",
-        "region_code": "chungcheong"
-      }
-    },
-    "conversion_and_trust": {
-      "required_form_fields": [
-        "이름",
-        "연락처",
-        "예식 예정일"
-      ],
-      "gift_conditions": "박람회 현장 상담 완료 후 증정되며, 선착순 한정 수량으로 소진 시 마감될 수 있습니다.",
-      "trust_indicators": [
-        "검증된 우수 웨딩 업체 대거 참여",
-        "1:1 맞춤형 웨딩 컨설팅",
-        "투명한 웨딩 패키지 견적 공개"
-      ]
-    },
-    "structured_data": {
-      "event_schema": {
-        "@context": "https://schema.org",
-        "@type": "Event",
-        "name": "청주웨딩박람회",
-        "startDate": "2026-12-12",
-        "endDate": "2026-12-13",
-        "location": {
-          "@type": "Place",
-          "name": "리움웨딩컨벤션",
-          "address": "충북 청주시"
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "KRW",
-          "availability": "https://schema.org/InStock"
-        },
-        "organizer": {
-          "@type": "Organization",
-          "name": "더블유앤코",
-          "url": "https://ad.cpaad.co.kr/wncowedding01/"
-        }
-      },
-      "faq_schema": [
-        {
-          "question": "박람회 참가 비용은 얼마인가요?",
-          "answer": "청주웨딩박람회는 사전등록 시 무료로 입장 및 상담이 가능합니다."
-        },
-        {
-          "question": "방문 상담만 받아도 선물을 주나요?",
-          "answer": "네, 현장 상담 고객을 대상으로 데일리 토스트기 등 다양한 사은품을 선착순으로 증정하고 있습니다."
-        },
-        {
-          "question": "스드메 계약 시 어떤 혜택이 있나요?",
-          "answer": "웨딩패키지 할인, 드레스 무료 피팅권, 보정 사진 원본 제공 등 다양한 계약 특전이 마련되어 있습니다."
-        },
-        {
-          "question": "박람회에서 혼수 준비도 가능한가요?",
-          "answer": "네, 한복, 예물, 예복, 허니문, 가전 등 결혼 준비에 필요한 전반적인 업체가 입점하여 한자리에서 비교 상담이 가능합니다."
-        },
-        {
-          "question": "사전등록은 어떻게 하나요?",
-          "answer": "공식 페이지의 신청 양식에 이름과 연락처, 예식 예정일을 입력하시면 간편하게 사전등록이 완료됩니다."
-        }
-      ]
-    },
-    "content_depth": {
-      "target_audience_description": "결혼을 앞두고 막막함을 느끼는 예비부부, 스드메 비용과 구성 비교에 어려움을 겪는 커플들을 위해 기획되었습니다. 특히 합리적인 예산으로 퀄리티 높은 웨딩을 준비하고자 하는 6개월 이내 예식 예정자들에게 적합합니다. 웨딩홀 섭외부터 혼수가전, 신혼여행까지 결혼 준비의 시작부터 끝까지 전문가의 1:1 상담을 통해 효율적인 동선을 확인하고 싶으신 분들께 추천합니다.",
-      "exhibitor_highlights": [
-        "웨딩홀 컨벤션 업체",
-        "스드메 웨딩 패키지 스튜디오",
-        "명품 예물 및 맞춤 정장 브랜드",
-        "허니문 전문 여행사",
-        "한복 대여 및 맞춤 브랜드"
-      ],
-      "comparison_hooks": [
-        "현장 계약 시 즉시 할인 및 사은품 증정",
-        "청주 지역 최다 웨딩 브랜드 입점 및 1:1 비교",
-        "플래너와의 프라이빗한 맞춤형 상담 서비스 제공"
-      ]
-    },
-    "search_cluster": {
-      "related_queries": [
-        "청주 웨딩홀 추천",
-        "웨딩박람회 준비물",
-        "스드메 패키지 가격",
-        "결혼 준비 체크리스트",
-        "박람회 계약 후기",
-        "예물 예복 박람회 혜택",
-        "허니문 패키지 비용",
-        "청주 리움웨딩컨벤션 가격",
-        "웨딩드레스 피팅 팁",
-        "신혼가전 구매 혜택"
-      ],
-      "internal_link_anchors": [
-        {
-          "anchor": "충북 결혼 준비 가이드",
-          "category": "wedding_guide"
-        },
-        {
-          "anchor": "청주 지역 웨딩홀 리스트",
-          "category": "venue_info"
-        }
-      ],
-      "semantic_keywords": [
-        "스드메",
-        "혼수",
-        "예식장",
-        "웨딩홀",
-        "웨딩드레스",
-        "혼수가전",
-        "신혼여행",
-        "맞춤정장",
-        "웨딩컨설팅",
-        "예물"
-      ]
-    },
-    "social_meta": {
-      "og_title": "청주웨딩박람회, 결혼 준비 혜택 한눈에 보기",
-      "og_description": "12월 청주 리움웨딩컨벤션 개최! 상담만 받아도 선물 증정, 스드메 특가 혜택을 지금 확인하세요.",
-      "hashtags": [
-        "#청주웨딩박람회",
-        "#청주결혼준비",
-        "#청주웨딩홀",
-        "#청주스드메",
-        "#예비부부",
-        "#결혼준비",
-        "#웨딩박람회",
-        "#리움웨딩컨벤션",
-        "#웨딩페어",
-        "#스드메추천"
-      ]
-    },
-    "campaign_assets": {
-      "target_url": "https://ad.cpaad.co.kr/wncowedding01/",
-      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_UsHgHXrJe9gnB7tQbjr1cxymKVDppFA.jpg",
-      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_Pd17d89QZFwtGm2ihtXGdry6IQGc7yF3.jpg",
-      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202506/892ab487ea3d4bc46f77994e7078533a_cO712pRmk9wdoGh.jpg"
-    },
-    "updated_at": "2026-11-23 19:35:55",
-    "revenue": 30000
-  },
-  {
     "idx": 1428,
     "campaign_id": "larawedding01",
     "gather_name": "청주 라라웨딩박람회",
@@ -1661,6 +1456,212 @@
       "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_XNNBkIw4qFhd.jpg"
     },
     "updated_at": "2026-12-11 13:31:39",
+    "revenue": 35000
+  },
+  {
+    "idx": 1788,
+    "campaign_id": "howto27",
+    "gather_name": "청주 OCC 허니문박람회",
+    "organizer_name": "하우투웨딩",
+    "seo_metadata": {
+      "title": "청주 OCC 허니문박람회 | 스드메 혜택 및 허니문 특가 프로모션",
+      "meta_description": "12월 26일~27일, 청주 OCC오송컨벤션센터에서 열리는 허니문·웨딩박람회. 스드메 무료 체험, 최대 100만원 지원금 등 예비부부를 위한 알찬 혜택을 확인하고 사전등록하세요.",
+      "keywords": [
+        "청주웨딩박람회",
+        "청주허니문박람회",
+        "결혼준비",
+        "스드메견적",
+        "청주결혼박람회",
+        "허니문특가",
+        "OCC오송컨벤션센터",
+        "웨딩홀추천",
+        "신혼여행패키지",
+        "웨딩박람회사전등록"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼을 앞둔 예비부부라면 청주 OCC 허니문박람회 참가를 고민 중이실 텐데요. 이번 박람회는 허니문 여행지별 특가 프로모션부터 스드메 무료 체험까지 한곳에서 비교할 수 있는 실속 있는 기회입니다.",
+      "benefits_description": "이번 박람회에서는 현장 방문객을 위한 다양한 혜택이 준비되어 있습니다. 선착순 방문 시 스타벅스 에코백 증정은 물론, 상담 체결 고객에게는 신세계 상품권 10만원권과 여행용 러기지 2종 세트를 제공합니다. 또한 스튜디오 무료 촬영, 드레스 무료 피팅, 메이크업 서비스 등 예비부부의 니즈를 반영한 특별 체험 이벤트가 매일 진행되니 놓치지 마세요.",
+      "summary_for_search": "청주 OCC오송컨벤션센터에서 개최되는 청주 OCC 허니문박람회(12/26~27)는 허니문 특가와 스드메 혜택을 제공합니다. 사전등록 시 방문 사은품 및 계약 지원 혜택을 받을 수 있습니다."
+    },
+    "marketing_hooks": {
+      "primary_headline": "지금 사전등록하면 최대 100만원 지원금 혜택",
+      "secondary_headline": "허니문 특가 프로모션부터 스드메 무료 체험까지, 청주 최대 웨딩 페스티벌",
+      "urgency_text": "선착순 한정 방문 사은품 증정 및 매일 특별 경품 추첨",
+      "call_to_action_text": "지금 무료 박람회 참가 신청하기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "스타벅스 에코백 증정 (선착순)",
+        "현장 방문객 대상 매일 경품 추첨"
+      ],
+      "contract_benefits": [
+        "신세계 상품권 10만원권 증정",
+        "여행용 러기지 2종 세트 증정",
+        "허니문 계약 시 최대 100만원 지원금"
+      ],
+      "special_events": [
+        "스튜디오 무료 촬영",
+        "웨딩 드레스 무료 피팅",
+        "가봉스냅 촬영",
+        "전문가 메이크업 서비스 체험"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-26",
+        "end_date": "2026-12-27",
+        "display_date": "12월 26일(토) ~ 12월 27일(일)",
+        "original_display_date": "12월 26일(토) ~ 12월 27일(일)"
+      },
+      "location": {
+        "sido": "충북",
+        "sido_en": "chungbuk",
+        "sigungu": "청주시",
+        "sigungu_en": "cheongju",
+        "address": "충북 청주시 흥덕구 오송읍 연제1길 24-35",
+        "venue": "OCC오송컨벤션센터 4층 특별전시장",
+        "parking_info": "현장 주차 가능 (자세한 주차 안내는 이미지 내 지도 참조)",
+        "region_code": "chungcheong"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "예식 예정일"
+      ],
+      "gift_conditions": "현장 상담 완료 및 박람회장 내 비치된 이벤트 안내에 따라 수령",
+      "trust_indicators": [
+        "주요 휴양지 허니문 직거래 시스템",
+        "현장 즉시 비교 가능한 웨딩홀 및 스드메 정보",
+        "전문 웨딩 플래너 1:1 맞춤 상담"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "청주 OCC 허니문박람회",
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-27",
+        "location": {
+          "@type": "Place",
+          "name": "OCC오송컨벤션센터 4층 특별전시장",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "청주시",
+            "addressLocality": "충청북도",
+            "addressCountry": "KR"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "하우투웨딩",
+          "url": "https://ad.cpaad.co.kr/howto27/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 참가 비용은 어떻게 되나요?",
+          "answer": "청주 OCC 허니문박람회는 사전등록 시 무료로 입장 가능합니다."
+        },
+        {
+          "question": "방문 사은품은 어떻게 받나요?",
+          "answer": "박람회 현장을 방문하여 등록 확인 후 선착순으로 스타벅스 에코백을 증정해 드립니다."
+        },
+        {
+          "question": "주차는 가능한가요?",
+          "answer": "OCC오송컨벤션센터 내에 주차가 가능합니다. 상세 내용은 현장 안내를 확인해주세요."
+        },
+        {
+          "question": "상담 시 어떤 혜택이 있나요?",
+          "answer": "현장 계약 시 신세계 상품권 10만원권과 여행용 러기지, 최대 100만원의 지원금 혜택을 받으실 수 있습니다."
+        },
+        {
+          "question": "스드메 체험은 미리 예약해야 하나요?",
+          "answer": "박람회 현장 이벤트로 진행되며, 당일 선착순 인원이 마감될 수 있으니 가급적 서둘러 방문하시는 것이 좋습니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "결혼을 앞두고 막막함을 느끼는 예비부부, 스드메(스튜디오·드레스·메이크업) 비용과 허니문 여행지 선택을 고민하는 신혼부부에게 적합합니다. 결혼 준비의 전체적인 과정을 체계적으로 설계하고 싶거나, 웨딩홀 비교를 통해 합리적인 예식 비용을 산출하고자 하는 분들에게 실질적인 가이드를 제공합니다.",
+      "exhibitor_highlights": [
+        "허니문 전문 여행사(몰디브, 유럽, 발리, 푸켓 등)",
+        "웨딩 드레스샵",
+        "웨딩 스튜디오",
+        "웨딩홀 비교 상담 업체"
+      ],
+      "comparison_hooks": [
+        "허니문 여행지별 현장 특가 프로모션 제공",
+        "스드메 300만원 상당 업그레이드 서비스 제공",
+        "인기 웨딩홀 비교 및 무료 시식 안내"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "웨딩박람회 준비물",
+        "결혼 준비 시작 순서",
+        "허니문 박람회 혜택",
+        "청주 웨딩홀 투어",
+        "스드메 패키지 가격",
+        "웨딩박람회 사은품",
+        "신혼여행 예약 팁",
+        "결혼 준비 체크리스트",
+        "웨딩박람회 방문 후기",
+        "스드메 업그레이드 이벤트"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "충북 지역 웨딩 박람회 일정",
+          "category": "local_events"
+        },
+        {
+          "anchor": "신혼여행 준비 가이드",
+          "category": "honeymoon_prep"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "예식장",
+        "결혼준비",
+        "허니문",
+        "웨딩홀",
+        "신혼여행",
+        "박람회"
+      ]
+    },
+    "social_meta": {
+      "og_title": "청주 OCC 허니문박람회, 예비부부 필수템 확인",
+      "og_description": "최대 100만원 지원금부터 허니문 특가까지! 12월 26일, 청주에서 열리는 웨딩박람회 정보를 확인하세요.",
+      "hashtags": [
+        "#청주웨딩박람회",
+        "#청주결혼준비",
+        "#웨딩박람회",
+        "#스드메",
+        "#허니문박람회",
+        "#신혼여행",
+        "#OCC오송컨벤션센터",
+        "#결혼준비",
+        "#웨딩플래너",
+        "#청주예식장"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/howto27/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_PIAFM1pGyLQUG81Ue.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_Wg69DlSuT4m7Bfb.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_yvpNW8TB.jpg"
+    },
+    "updated_at": "2026-12-14 13:33:36",
     "revenue": 35000
   }
 ]
