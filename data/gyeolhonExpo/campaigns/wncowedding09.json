@@ -1,0 +1,208 @@
+{
+  "idx": 1578,
+  "campaign_id": "wncowedding09",
+  "gather_name": "천안/아산 웨딩박람회",
+  "organizer_name": "더블유앤코",
+  "seo_metadata": {
+    "title": "천안/아산 웨딩박람회 | 갤러리아백화점 스드메 계약 혜택 및 선물 증정",
+    "meta_description": "천안/아산 웨딩박람회 정보입니다. 1월 2일~3일 갤러리아백화점 센터시티점 개최. 방문 상담 시 데일리 토스터기 등 선물 증정 및 스드메 계약 최대 할인 혜택을 지금 확인해보세요.",
+    "keywords": [
+      "천안웨딩박람회",
+      "아산웨딩박람회",
+      "결혼준비",
+      "스드메견적",
+      "웨딩홀추천",
+      "천안결혼준비",
+      "웨딩박람회혜택",
+      "스몰웨딩",
+      "웨딩박람회일정",
+      "예물예복할인"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 첫 단추, 천안/아산 웨딩박람회 참가를 고민 중이시라면 아래 정보를 참고해 보세요. 이번 박람회는 갤러리아백화점 센터시티점에서 개최되며, 예비부부를 위한 실속 있는 웨딩 정보와 풍성한 현장 혜택을 한자리에서 확인하실 수 있습니다.",
+    "benefits_description": "이번 천안/아산 웨딩박람회에서는 방문 상담만 받아도 데일리 토스터기를 포함한 다양한 사은품을 증정합니다. 또한 스드메 패키지 계약 시 웨딩 드레스 무료 피팅, 본식 사진 원본 무료 등 파격적인 혜택이 준비되어 있습니다. 혼수, 예물, 예복 업체들도 대거 참가하여 계약 금액별 축하금과 추가 할인 혜택을 제공하고 있으니 결혼 준비 비용을 효율적으로 아끼고 싶은 분들께 좋은 기회가 될 것입니다.",
+    "summary_for_search": "천안/아산 웨딩박람회가 1월 2일~3일 갤러리아백화점 센터시티점에서 열립니다. 방문 상담 사은품 증정 및 스드메, 예물, 예복 특별 할인 혜택을 놓치지 마세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "지금 사전등록 시 상담 완료만 해도 데일리 토스터기 증정",
+    "secondary_headline": "천안/아산 최대 규모 웨딩박람회, 예비부부를 위한 특별 혜택을 지금 바로 확인하세요.",
+    "urgency_text": "선착순 방문 상담 고객 한정 사은품 제공",
+    "call_to_action_text": "무료 사전 참가 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "방문 상담 완료 시 데일리 토스터기 증정",
+      "웨딩 박람회 방문 사은품 100% 증정"
+    ],
+    "contract_benefits": [
+      "스드메 계약 시 최고급 패키지 혜택 및 드레스 무료 피팅",
+      "본식 사진 원본 무료",
+      "혼수/예물/예복 계약 시 금액별 축하금 및 추가 할인"
+    ],
+    "special_events": [
+      "웨딩홀 무료 섭외 및 대관료 할인",
+      "웨딩 드레스 무료 피팅 체험"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "display_date": "01월 02일(토) ~ 01월 03일(일)",
+      "original_display_date": "01월 02일(토) ~ 01월 03일(일)"
+    },
+    "location": {
+      "sido": "충남",
+      "sido_en": "chungnam",
+      "sigungu": "천안시",
+      "sigungu_en": "cheonan",
+      "address": "충남 천안시 서북구 공원로 227",
+      "venue": "갤러리아백화점 센터시티점 7층 특별행사장",
+      "parking_info": "백화점 주차장 이용 가능",
+      "region_code": "chungcheong"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "성함",
+      "연락처",
+      "예식 예정일"
+    ],
+    "gift_conditions": "박람회 현장 방문 및 상담 완료 후 증정",
+    "trust_indicators": [
+      "백화점 특별행사장 개최",
+      "다양한 웨딩 브랜드 입점",
+      "투명한 웨딩 견적 공개"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "천안/아산 웨딩박람회",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "location": {
+        "@type": "Place",
+        "name": "갤러리아백화점 센터시티점 7층",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "충남 천안시",
+          "addressLocality": "천안시",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "더블유앤코",
+        "url": "https://ad.cpaad.co.kr/wncowedding09/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "웨딩박람회 방문 예약은 필수인가요?",
+        "answer": "네, 원활한 상담과 방문 사은품 수령을 위해 사전 신청 후 방문하시는 것을 권장합니다."
+      },
+      {
+        "question": "상담 시 소요 시간은 얼마나 걸리나요?",
+        "answer": "개별 업체 상담 및 패키지 안내에 따라 다르지만 보통 1~2시간 정도 여유 있게 생각하시면 좋습니다."
+      },
+      {
+        "question": "주차는 가능한가요?",
+        "answer": "갤러리아백화점 센터시티점 내 주차장을 이용하실 수 있습니다."
+      },
+      {
+        "question": "사은품은 현장에서 바로 받을 수 있나요?",
+        "answer": "방문 상담 완료 시 현장에서 사은품 수령이 가능합니다."
+      },
+      {
+        "question": "박람회 참가 비용은 있나요?",
+        "answer": "사전 등록 시 무료로 입장하실 수 있습니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "이제 막 결혼 준비를 시작하여 웨딩홀 섭외부터 스드메 업체 선정까지 막막함을 느끼는 예비부부들을 위한 맞춤형 박람회입니다. 결혼식을 6개월에서 1년 정도 앞두고 합리적인 비용으로 퀄리티 높은 결혼 준비를 희망하는 커플들에게 적합합니다. 특히 여러 업체를 직접 발품 팔아 돌아다니기 어려운 바쁜 직장인 예비부부들이 한자리에서 비교하고 상담받을 수 있어 효율적인 시간 활용이 가능합니다.",
+    "exhibitor_highlights": [
+      "웨딩 스튜디오",
+      "드레스 샵",
+      "메이크업 전문 업체",
+      "예물 및 예복 브랜드",
+      "허니문 여행사",
+      "혼수 및 한복 업체"
+    ],
+    "comparison_hooks": [
+      "갤러리아백화점 내 개최로 신뢰도 높은 업체 위주 구성",
+      "상담만 받아도 증정되는 실속형 방문 사은품",
+      "스드메 계약 시 본식 원본 및 드레스 피팅 무료 혜택 제공"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "천안 웨딩홀 견적",
+      "천안 스드메 비용",
+      "웨딩박람회 필수 체크리스트",
+      "결혼 준비 순서",
+      "천안 예물 추천",
+      "천안 한복 대여",
+      "웨딩박람회 사은품",
+      "스몰웨딩 준비 방법",
+      "웨딩 드레스 투어 팁",
+      "신혼여행 패키지 추천"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "웨딩홀 섭외 리스트 바로가기",
+        "category": "wedding_hall"
+      },
+      {
+        "anchor": "스드메 패키지 가격 비교",
+        "category": "sdeume"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "부케",
+      "혼수가전",
+      "신혼여행",
+      "웨딩드레스",
+      "예복",
+      "한복"
+    ]
+  },
+  "social_meta": {
+    "og_title": "천안/아산 웨딩박람회 1월 개최! 사은품 혜택 확인",
+    "og_description": "1월 2일~3일 갤러리아백화점에서 열리는 웨딩박람회! 상담만 받아도 토스터기 증정, 지금 사전예약 하세요.",
+    "hashtags": [
+      "#천안웨딩박람회",
+      "#아산웨딩박람회",
+      "#결혼준비",
+      "#천안스드메",
+      "#웨딩박람회",
+      "#예비부부",
+      "#갤러리아웨딩박람회",
+      "#천안결혼",
+      "#웨딩드레스",
+      "#결혼식준비"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/wncowedding09/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202501/a0306c07cfce0aa955cf39a185c2ff26_B2XJFeTdv7wO5evuBitN.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202501/a0306c07cfce0aa955cf39a185c2ff26_TnTqoZW5noIrp9Y5.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202501/a0306c07cfce0aa955cf39a185c2ff26_jZ1OO7pRqSTsiNWmyCxD417Hd.jpg"
+  },
+  "updated_at": "2026-12-14 19:34:31",
+  "revenue": 30000
+}
