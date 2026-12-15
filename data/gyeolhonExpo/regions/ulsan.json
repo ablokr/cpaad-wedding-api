@@ -406,5 +406,209 @@
     },
     "updated_at": "2026-12-14 19:36:43",
     "revenue": 30000
+  },
+  {
+    "idx": 1653,
+    "campaign_id": "banhanaH06",
+    "gather_name": "울산 반하나 허니문 박람회",
+    "organizer_name": "반하나웨딩 컨설팅",
+    "seo_metadata": {
+      "title": "울산 반하나 허니문 박람회 | 예비부부 신혼여행 상담 시 최대 혜택",
+      "meta_description": "12월 19일~20일 울산 반하나투어에서 열리는 허니문 박람회! 2026 신혼여행지 추천부터 계약 시 현금 지원 및 캐리어 증정까지, 지금 사전등록하고 실속 있는 결혼 준비 혜택을 확인하세요.",
+      "keywords": [
+        "울산웨딩박람회",
+        "울산허니문박람회",
+        "결혼준비",
+        "반하나투어울산",
+        "신혼여행지추천",
+        "스드메",
+        "울산신혼여행",
+        "허니문특가",
+        "2026결혼준비",
+        "신혼여행패키지"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 막바지이자 가장 설레는 순간, 바로 완벽한 신혼여행을 계획하는 일입니다. 이번 울산 반하나 허니문 박람회는 복잡한 여행 준비를 한 번에 해결할 수 있도록 실질적인 혜택을 담아 준비되었습니다.",
+      "benefits_description": "이번 박람회에서는 방문하시는 예비부부들을 위해 다양한 현장 혜택을 제공합니다. 특히 허니문 상품 계약 시 현금 지원 및 캐리어 증정 등 실용적인 선물이 마련되어 있어 비용 절감에 큰 도움이 됩니다. 또한, 여행사 전문 상담을 통해 평소 궁금했던 인기 신혼여행지인 발리, 하와이, 코사무이, 유럽 등의 맞춤형 견적을 비교해 볼 수 있습니다. 10% 이상 저렴한 가격 경쟁력과 10억 여행업 배상책임 보험 가입으로 안심할 수 있는 여행 준비를 지금 시작해 보세요.",
+      "summary_for_search": "12월 19일부터 20일까지 울산 반하나투어에서 진행되는 허니문 박람회입니다. 신혼여행 특가 상담과 계약 시 현금 지원, 캐리어 증정 혜택을 놓치지 마세요. 지금 사전등록하고 알뜰하게 결혼 준비를 시작하세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "2026 허니문 최대 혜택, 지금 미리 계약하고 현금 환급받으세요",
+      "secondary_headline": "소비자 만족도 1위 반하나투어가 제안하는 울산 신혼여행 박람회",
+      "urgency_text": "이번 주말, 선착순 상담 신청자에 한해 특별 할인 혜택 제공",
+      "call_to_action_text": "지금 무료 상담 신청하기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "상담 신청 고객 맞춤형 여행지 컨설팅",
+        "현장 전문 플래너 1:1 상담 제공"
+      ],
+      "contract_benefits": [
+        "현장 계약 시 여행 경비 현금 지원",
+        "계약자 대상 여행용 캐리어 증정",
+        "평균 10% 가격 할인 혜택"
+      ],
+      "special_events": [
+        "인기 신혼여행지(발리, 하와이, 코사무이, 유럽) 베스트 4 상담",
+        "여행자 안심 보험 보장 안내"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-19",
+        "end_date": "2026-12-20",
+        "display_date": "12월 19일(토) ~ 12월 20일(일)",
+        "original_display_date": "12월 19일(토) ~ 12월 20일(일)"
+      },
+      "location": {
+        "sido": "울산",
+        "sido_en": "ulsan",
+        "sigungu": "북구",
+        "sigungu_en": "buk",
+        "address": "울산 북구 진장17길 10 (진장동 705)",
+        "venue": "신선도원몰 1층 반하나투어",
+        "parking_info": "신선도원몰 주차장 이용 가능",
+        "region_code": "gyeongsang"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "예식 예정일"
+      ],
+      "gift_conditions": "박람회 현장 방문 상담 및 허니문 상품 계약 완료 시 증정",
+      "trust_indicators": [
+        "소비자 만족도 1위 반하나투어",
+        "10억 여행업 배상책임 보험 가입",
+        "다녀온 고객의 실구매 후기 인증"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "울산 반하나 허니문 박람회",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-20",
+        "location": {
+          "@type": "Place",
+          "name": "신선도원몰 1층 반하나투어",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "울산 북구 진장유통로 62",
+            "addressLocality": "울산",
+            "addressCountry": "KR"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "반하나웨딩 컨설팅",
+          "url": "https://ad.cpaad.co.kr/banhanaH06/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 참가 비용은 어떻게 되나요?",
+          "answer": "울산 반하나 허니문 박람회는 사전 신청 시 무료로 참가하실 수 있습니다."
+        },
+        {
+          "question": "주차는 가능한가요?",
+          "answer": "행사가 열리는 신선도원몰 주차장을 이용하실 수 있습니다."
+        },
+        {
+          "question": "사전등록은 어떻게 하나요?",
+          "answer": "페이지 내 이름과 연락처, 예식 예정일을 입력 후 신청 버튼을 누르면 접수됩니다."
+        },
+        {
+          "question": "어떤 업체들이 참여하나요?",
+          "answer": "주로 허니문 여행 컨설팅 및 패키지 상품을 전문으로 하는 반하나투어 여행 전문가들이 참여합니다."
+        },
+        {
+          "question": "현장 계약 시 어떤 혜택이 있나요?",
+          "answer": "현장 계약 시 여행 경비 현금 지원과 여행용 캐리어 증정 등 실속 있는 혜택이 제공됩니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "결혼을 앞두고 예식 준비와 신혼여행지 선정 사이에서 고민 중인 예비부부를 위한 맞춤형 박람회입니다. 특히 2026년 봄/여름 시즌 결혼을 계획하며 합리적인 가격으로 허니문을 준비하고 싶은 커플, 스드메만큼이나 중요한 신혼여행을 전문가와 함께 안전하게 설계하고 싶은 신혼부부에게 권장합니다. 여행사별 가격 비교가 어렵거나 안심할 수 있는 여행사를 찾고 있는 분들이라면 이번 기회를 통해 신뢰할 수 있는 정보를 얻어가실 수 있습니다.",
+      "exhibitor_highlights": [
+        "반하나투어 여행 전문가팀",
+        "해외 허니문 패키지 여행사",
+        "신혼여행 맞춤 상담 부스"
+      ],
+      "comparison_hooks": [
+        "평균 10% 가격 경쟁력 확보",
+        "10억 여행업 배상책임 보험으로 안전성 보장",
+        "현장 즉시 계약 시 현금 지원 및 사은품 증정"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "울산 허니문 여행사 추천",
+        "신혼여행지 베스트 4",
+        "허니문 박람회 혜택",
+        "2026 신혼여행 트렌드",
+        "울산 웨딩 준비 일정",
+        "허니문 예약 시 주의사항",
+        "반하나투어 신혼여행 후기",
+        "코사무이 신혼여행 비용",
+        "하와이 허니문 패키지 비교",
+        "유럽 신혼여행 자유여행 vs 패키지"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "울산 웨딩박람회 일정 전체보기",
+          "category": "wedding_event"
+        },
+        {
+          "anchor": "신혼여행 준비 체크리스트",
+          "category": "honeymoon_info"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "예식장",
+        "웨딩홀",
+        "신혼여행",
+        "발리여행",
+        "하와이여행",
+        "허니문패키지",
+        "결혼박람회"
+      ]
+    },
+    "social_meta": {
+      "og_title": "울산 허니문 박람회, 지금 무료 사전등록하세요!",
+      "og_description": "계약 시 현금 환급+캐리어 증정! 2026년 신혼여행, 반하나투어 박람회에서 합리적으로 준비하세요.",
+      "hashtags": [
+        "#울산웨딩박람회",
+        "#울산허니문박람회",
+        "#결혼준비",
+        "#신혼여행지추천",
+        "#울산예비부부",
+        "#허니문혜택",
+        "#반하나투어",
+        "#2026결혼",
+        "#스드메",
+        "#울산결혼준비"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/banhanaH06/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_W3zUCkc4ddyRjJXcMWZp1.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_1je4JrU3YTom26my5ubyBqvTl16do5Mh.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_ZWaZq6vwu1CX.jpg"
+    },
+    "updated_at": "2026-12-15 13:31:16",
+    "revenue": 30000
   }
 ]
