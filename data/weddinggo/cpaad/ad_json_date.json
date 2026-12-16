@@ -1,7 +1,7 @@
 {
   "description": "[배너] ad_mainvisual = 700x300, ad_thumbnail = 320x320, ad_thumbnail2 = 250x100 [지역] 서울 = capital, 경기도 = gyeonggi, 인천 = incheon, \t충청도 = chungcheong, 전라도 = jeolla, 강원도 = gangwon, 경상도 = gyeongsang, 부산 = busan, 제주 = jeju, 기타 = etc [정보] ad_url = 배너 클릭시 링크 URL (예 : //ad.cpaad.co.kr/광고아이디/홍보회원아이디), gather_name = 광고명, ad_info = 홍보문, ad_date = 행사일자, ad_location = 행사장소",
   "api_version": "1.0",
-  "last_updated": "2026-12-15T19:00:02Z",
+  "last_updated": "2026-12-16T10:00:03Z",
   "total_ad_count": 136,
   "advertisements": {
     "wedingcrowd96": {
@@ -1587,9 +1587,9 @@
       "end_date": "2026-12-20"
     },
     "weddingplus01": {
-      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_pBCG4eqYHo2DLNLNTLc8tRdcg5VMTnJ.jpg",
-      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_fbXWES1gOEFu994pD11IUaf.jpg",
-      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_tiFk1fovzsMTMRRTVuEo.jpg",
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_OSeiD9EcAyHiltOsQkh4KqIXqRl.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_xrt6cMbPY3H.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_FjEItefCIzLlL.jpg",
       "ad_url": "https://ad.cpaad.co.kr/weddingplus01/",
       "region": "gangwon",
       "gather_name": "웨딩더하기 원주웨딩박람회",
@@ -1656,20 +1656,6 @@
       "start_date": "2026-12-19",
       "end_date": "2026-12-20"
     },
-    "lamour03": {
-      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202609/568762912459e51e2cbac9155f241418_hrCKb4JGAT678COWr2TsyQH6mGyAUZ.jpg",
-      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202609/568762912459e51e2cbac9155f241418_R77T5YoLOHEws6XEEK.jpg",
-      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202609/568762912459e51e2cbac9155f241418_5OP3fCpHSbNGJ1t6gDVuIb6rhP.jpg",
-      "ad_url": "https://ad.cpaad.co.kr/lamour03/",
-      "region": "gyeongsang",
-      "gather_name": "포항 라모르 웨딩박람회",
-      "ad_info": "품격있는 웨딩준비, 프리미엄 웨딩샾",
-      "ad_year": "2026",
-      "ad_date": "12월 19일(토) ~ 12월 20일(일)",
-      "ad_location": "경북 포항시 북구 학산로 62 롯데백화점 포항점 8층||(학산동 127-9)||LG전자베스트샵 롯데포항점",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-20"
-    },
     "dbfair01": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_wWFm9CRd5lx6ql7vmHSX3Kkcv3Wac.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_tUK6NP9J6qrhE1zH1V5wRIdj4oUCK.jpg",
@@ -1683,6 +1669,20 @@
       "ad_location": "대구 수성구 동대구로 305 (범어동 563-1)||대구그랜드호텔 특별행사장",
       "start_date": "2027-01-23",
       "end_date": "2027-01-24"
+    },
+    "lamour03": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202609/568762912459e51e2cbac9155f241418_hrCKb4JGAT678COWr2TsyQH6mGyAUZ.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202609/568762912459e51e2cbac9155f241418_R77T5YoLOHEws6XEEK.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202609/568762912459e51e2cbac9155f241418_5OP3fCpHSbNGJ1t6gDVuIb6rhP.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/lamour03/",
+      "region": "gyeongsang",
+      "gather_name": "포항 라모르 웨딩박람회",
+      "ad_info": "품격있는 웨딩준비, 프리미엄 웨딩샾",
+      "ad_year": "2026",
+      "ad_date": "12월 19일(토) ~ 12월 20일(일)",
+      "ad_location": "경북 포항시 북구 학산로 62 롯데백화점 포항점 8층||(학산동 127-9)||LG전자베스트샵 롯데포항점",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20"
     },
     "wwedding10": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202404/2337ea9ac0ebeb271ae4fe609b8d7149_8BLGRbUHUhviM4ZY.png",
