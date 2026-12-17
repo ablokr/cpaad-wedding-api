@@ -1,8 +1,8 @@
 {
   "description": "[배너] ad_mainvisual = 700x300, ad_thumbnail = 320x320, ad_thumbnail2 = 250x100 [지역] 서울 = capital, 경기도 = gyeonggi, 인천 = incheon, \t충청도 = chungcheong, 전라도 = jeolla, 강원도 = gangwon, 경상도 = gyeongsang, 부산 = busan, 제주 = jeju, 기타 = etc [정보] ad_url = 배너 클릭시 링크 URL (예 : //ad.cpaad.co.kr/광고아이디/홍보회원아이디), gather_name = 광고명, ad_info = 홍보문, ad_date = 행사일자, ad_location = 행사장소",
   "api_version": "1.0",
-  "last_updated": "2026-12-17T13:00:04Z",
-  "total_ad_count": 141,
+  "last_updated": "2026-12-17T16:00:03Z",
+  "total_ad_count": 142,
   "advertisements": {
     "wedingcrowd96": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202510/568762912459e51e2cbac9155f241418_pilk1CYdSRDcGIJbxCkcwscE.jpg",
@@ -297,6 +297,20 @@
       "ad_location": "서울 용산구 한강대로23길 55||(한강로3가 40-999)||용산 아이파크몰 리빙파크 5층 특별행사장",
       "start_date": "2026-12-19",
       "end_date": "2026-12-20"
+    },
+    "wedingcrowd59": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202408/2337ea9ac0ebeb271ae4fe609b8d7149_Pn8NxDbNUkHZEAWKQz6WjphdjtTiATzI.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202408/2337ea9ac0ebeb271ae4fe609b8d7149_Uwd3brUae1ZR1BVEqOyIrvLz9lwYr9Z.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202408/2337ea9ac0ebeb271ae4fe609b8d7149_qsELIIUX1Zb.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd59/",
+      "region": "capital",
+      "gather_name": "서울 세텍 대형 웨딩박람회",
+      "ad_info": "SETEC에서 열리는 서울 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 16일(토) ~ 01월 17일(일)",
+      "ad_location": "서울 강남구 남부순환로 3104||(대치동 514)||SETEC 2층 특별행사장",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17"
     },
     "planon53": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202503/a0306c07cfce0aa955cf39a185c2ff26_qOa2jUpwfOedgnMwCztXhRT8P.jpg",
