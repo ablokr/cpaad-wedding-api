@@ -1,9 +1,37 @@
 {
   "description": "[배너] ad_mainvisual = 700x300, ad_thumbnail = 320x320, ad_thumbnail2 = 250x100 [지역] 서울 = capital, 경기도 = gyeonggi, 인천 = incheon, \t충청도 = chungcheong, 전라도 = jeolla, 강원도 = gangwon, 경상도 = gyeongsang, 부산 = busan, 제주 = jeju, 기타 = etc [정보] ad_url = 배너 클릭시 링크 URL (예 : //ad.cpaad.co.kr/광고아이디/홍보회원아이디), gather_name = 광고명, ad_info = 홍보문, ad_date = 행사일자, ad_location = 행사장소",
   "api_version": "1.0",
-  "last_updated": "2026-12-21T16:00:03Z",
-  "total_ad_count": 100,
+  "last_updated": "2026-12-21T19:00:03Z",
+  "total_ad_count": 121,
   "advertisements": {
+    "wedingcrowd96": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202510/568762912459e51e2cbac9155f241418_pilk1CYdSRDcGIJbxCkcwscE.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202510/568762912459e51e2cbac9155f241418_2aZnrAXESPjEjB.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202510/568762912459e51e2cbac9155f241418_EcfIr4Us9r3IfbO9ieejmXcSl6Ya.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd96/",
+      "region": "capital",
+      "gather_name": "aT센터 서울 대형 웨딩페스티벌",
+      "ad_info": "웨딩전품목 우주급혜택과 함께 웨딩 드레스/메이크업 체험까지 !",
+      "ad_year": "2027",
+      "ad_date": "01월 30일(토) ~ 01월 31일(일)",
+      "ad_location": "서울 서초구 강남대로 27||(양재동 232)||양재 aT센터 4층 특별행사장",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-31"
+    },
+    "iniwedding05": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_QbmfW9Is2pRFp5vzxZGDFbhueHdd.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_eMirVELe.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_qsJWIlqyh8RHp.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/iniwedding05/",
+      "region": "capital",
+      "gather_name": "서울웨딩쇼 in 코엑스쇼",
+      "ad_info": "당신이 생각하던 웨딩테마파크 최고의 웨딩쇼를 만나보세요!",
+      "ad_year": "2027",
+      "ad_date": "01월 23일(토) ~ 01월 24일(일)",
+      "ad_location": "서울 강남구 영동대로 513||(삼성동 159)||코엑스 2층 더플라츠",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-24"
+    },
     "planon60": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202605/568762912459e51e2cbac9155f241418_oooULnwGT2.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202605/568762912459e51e2cbac9155f241418_elpkH21go.jpg",
@@ -43,6 +71,34 @@
       "ad_year": "2027",
       "ad_date": "01월 16일(토) ~ 01월 17일(일)",
       "ad_location": "서울 강남구 테헤란로7길 22 신관 지하1층||(역삼동 635-2)||한국과학기술회관 국제회의장",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17"
+    },
+    "wedingcrowd80": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202503/a0306c07cfce0aa955cf39a185c2ff26_fGNBuNKubBgFJZkF8ttG66sAu.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202503/a0306c07cfce0aa955cf39a185c2ff26_h2M92Q72J8.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202503/a0306c07cfce0aa955cf39a185c2ff26_GK8GVDiYBYUWaruw.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd80/",
+      "region": "capital",
+      "gather_name": "잠실 롯데백화점 웨딩박람회",
+      "ad_info": "우주급 혜택과 안심 보장제도로 믿을 수 있는 웨딩박람회!",
+      "ad_year": "2027",
+      "ad_date": "01월 16일(토) ~ 01월 17일(일)",
+      "ad_location": "서울 송파구 올림픽로 240||(잠실동 40-1)||롯데백화점 잠실점 특별행사장",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17"
+    },
+    "wedingcrowd90": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202507/892ab487ea3d4bc46f77994e7078533a_Tzl9aBGtpyXVbEAziRsCcAJRRRw.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202507/892ab487ea3d4bc46f77994e7078533a_FyPvl8tm63dMX29wL.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202507/892ab487ea3d4bc46f77994e7078533a_J3N1eMAN3xJalxTR.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd90/",
+      "region": "capital",
+      "gather_name": "청량리 롯데백화점 대형 웨딩박람회",
+      "ad_info": "우주급 혜택과 안심 보장제도로 믿을 수 있는 웨딩박람회!",
+      "ad_year": "2027",
+      "ad_date": "01월 16일(토) ~ 01월 17일(일)",
+      "ad_location": "서울 동대문구 왕산로 214||(전농동 588-1)||롯데백화점 청량리점 7층 특별행사장",
       "start_date": "2027-01-16",
       "end_date": "2027-01-17"
     },
@@ -129,6 +185,20 @@
       "ad_location": "서울 영등포구 영중로 9 리빙관 3층||(영등포동4가 434-5)||삼성스토어 신세계타임스퀘어",
       "start_date": "2026-12-26",
       "end_date": "2026-12-27"
+    },
+    "wedingcrowd108": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_EMFQQIJ4.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_LahYo3KWID69UUTv1thsSJcbdAfLco.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_s2tH2Mn13oUuZ.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd108/",
+      "region": "capital",
+      "gather_name": "용산 아이파크몰 대형 웨딩박람회",
+      "ad_info": "서울 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 02일(토) ~ 01월 03일(일)",
+      "ad_location": "서울 용산구 한강대로23길 55 리빙파크 4층||(한강로3가 40-999)||롯데하이마트 용산아이파크몰",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03"
     },
     "planon45": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202503/a0306c07cfce0aa955cf39a185c2ff26_n6NAHq1shVqTEfit.jpg",
@@ -257,9 +327,9 @@
       "end_date": "2027-01-10"
     },
     "hannawedding01": {
-      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_VwKbggpfoJ.jpg",
-      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_LKEXT6dusdMm9WPCgTMKpKmdY2ff5HiA.jpg",
-      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_8VZYKN8iZoKyKwBrWhURYzwkVJ.jpg",
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_NZvaw6Tb8uB2VynJLSe4icxMjgzCpvuP.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_bIBgFyER82Y39L.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_LHI6zFvJeWLhjXvQjeblw7lTD1Z.jpg",
       "ad_url": "https://ad.cpaad.co.kr/hannawedding01/",
       "region": "capital",
       "gather_name": "한나 웨딩박람회",
@@ -284,19 +354,33 @@
       "start_date": "2026-12-26",
       "end_date": "2026-12-27"
     },
+    "wedingcrowd33": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_tH7xLJTNUc3nF5duzAs.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_DAGrlTSL.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202310/42635e34d702a842a5408bf099b3a49d_afzaKdIk.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd33/",
+      "region": "gyeonggi",
+      "gather_name": "수원 컨벤션 초대형 웨딩박람회",
+      "ad_info": " 수원 컨벤션센터에서 열리는 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 16일(토) ~ 01월 17일(일)",
+      "ad_location": "경기 수원시 영통구 광교중앙로 140||(하동 855-2)||수원컨벤션센터 1층 전시관",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17"
+    },
     "wedingcrowd40": {
-      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_LluNowualk55t.jpg",
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_DaVXD3KNA54rr.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202405/2337ea9ac0ebeb271ae4fe609b8d7149_OlwDijMUO9ef4Ieo3WWPfry.jpg",
       "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202312/2337ea9ac0ebeb271ae4fe609b8d7149_8ay871tFALaOAfSBiuMi9i1.jpg",
       "ad_url": "https://ad.cpaad.co.kr/wedingcrowd40/",
       "region": "gyeonggi",
       "gather_name": "수원 메쎄 대형 웨딩박람회",
       "ad_info": "안심보장 제도로 믿을 수 있는 수원 최대규모 웨딩박람회",
-      "ad_year": "2026",
-      "ad_date": "12월 26일(토) ~ 12월 27일(일)",
+      "ad_year": "2027",
+      "ad_date": "01월 09일(토) ~ 01월 10일(일)",
       "ad_location": "경기 수원시 권선구 세화로134번길 37||(서둔동 296-124)||수원메쎄 특별행사장",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-27"
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10"
     },
     "wedingcrowd88": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202506/892ab487ea3d4bc46f77994e7078533a_OYJa299k2RK2Pm.jpg",
@@ -382,6 +466,20 @@
       "start_date": "2027-01-09",
       "end_date": "2027-01-10"
     },
+    "wedingcrowd51": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_EBZXjbKQ.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_OQ4fZFpa.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_QbY6P8VhmMmNOroPykeCMoK4Uw.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd51/",
+      "region": "gyeonggi",
+      "gather_name": "성남/분당 웨딩크라우드 웨딩박람회",
+      "ad_info": "성남 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 02일(토) ~ 01월 03일(일)",
+      "ad_location": "경기 성남시 분당구 황새울로360번길 42 AK플라자 5층||(서현동 263)||삼성스토어 AK분당",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03"
+    },
     "theshirleywedding04": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_eC9tgGgv.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_PJzEfz58k.jpg",
@@ -395,6 +493,20 @@
       "ad_location": "경기 의정부시 평화로 525 ||(의정부동 168-54)||신세계백화점 의정부점 8층||LG전자베스트샵 특별행사장",
       "start_date": "2027-01-09",
       "end_date": "2027-01-10"
+    },
+    "wedingcrowd56": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_Aqx2xN7c1VH9fV.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_ggtZRU5BbzJ.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_DylOnUtz.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd56/",
+      "region": "gyeonggi",
+      "gather_name": "안성 웨딩크라우드 웨딩박람회",
+      "ad_info": "안성 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 02일(토) ~ 01월 03일(일)",
+      "ad_location": "경기 안성시 공도읍 서동대로 3930-39 2층||(공도읍 진사리 354)||한샘디자인파크 안성스타필드점",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03"
     },
     "wncowedding05": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202412/2337ea9ac0ebeb271ae4fe609b8d7149_peAk7krRTYN9uKO3cYQVdTtQ3Lc3.jpg",
@@ -480,6 +592,20 @@
       "start_date": "2026-12-26",
       "end_date": "2026-12-27"
     },
+    "wedingcrowd77": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_LXClbartTPGetrQm1gOhQCzbAdO4.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_KuZSqgkUhinGKpxcfBuM.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_cbmDKmqyhA5qbXYoLtucwc.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd77/",
+      "region": "gyeonggi",
+      "gather_name": "의정부 웨딩크라우드 웨딩박람회",
+      "ad_info": "의정부 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 02일(토) ~ 01월 03일(일)",
+      "ad_location": "경기 의정부시 평화로 525||신세계백화점 8층 (의정부동 168-54)||삼성스토어 신세계 의정부점 특별행사장",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03"
+    },
     "withyouwedding12": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_gkbbSqjCmBKgg2kipg.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_QHgkMK21aKHQQtTP7g4.jpg",
@@ -493,6 +619,20 @@
       "ad_location": "경기 안산시 상록구 광덕1로 342||(이동 721)||삼성스토어 안산고잔점 특별행사장",
       "start_date": "2026-12-26",
       "end_date": "2026-12-27"
+    },
+    "revewedding02": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_BrZFhRAhBrf5.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_LWoxqHzIspyXJBJ1uQuDVxpxNP8RCS5X.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_SEwcU1yLfbTn56EyAL9F7PUaRzf.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/revewedding02/",
+      "region": "gyeonggi",
+      "gather_name": "수원 웨딩박람회",
+      "ad_info": "레브웨딩, 최고의 혜택과 안심보장제도 수원 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 16일(토) ~ 01월 17일(일)",
+      "ad_location": "경기 수원시 영통구 광교중앙로 140||(하동 1017)||수원컨벤션센터 특별행사장",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17"
     },
     "wncowedding21": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202605/568762912459e51e2cbac9155f241418_wGQRqL74X.jpg",
@@ -522,6 +662,34 @@
       "start_date": "2027-01-09",
       "end_date": "2027-01-10"
     },
+    "wedingcrowd06": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_5KVVY5tcQeIMPSMgTkG8XbbyyJDVwq8r.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_iPck4oFB3GvxtYaEAGfm4uUJDN1aG.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_gMKqS21Off6Gr7YjHjriDieCCuW.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd06/",
+      "region": "gyeonggi",
+      "gather_name": "고양 웨딩크라우드 웨딩박람회",
+      "ad_info": "스타필드 고양 삼성스토어에서 열리는 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 02일(토) ~ 01월 03일(일)",
+      "ad_location": "경기 고양시 덕양구 고양대로 1955||(동산동 370)||스타필드 고양 삼성스토어 특별행사장",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03"
+    },
+    "reveweddingH02": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_b98pXt7dPXZrDN9ZYk8NPC.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_bz921KjUAnCFg9.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_Vhvc2tonSXaVTCSc4yqPA.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/reveweddingH02/",
+      "region": "gyeonggi",
+      "gather_name": "수원 허니문박람회",
+      "ad_info": "레브웨딩, 최고의 혜택과 안심보장제도 남청주 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 16일(토) ~ 01월 17일(일)",
+      "ad_location": "경기 수원시 영통구 광교중앙로 140||(하동 855-2)||수원컨벤션센터 1층 특별행사장",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17"
+    },
     "labelleellin04": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_3UGkWHJTFpbdI3.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_GGZzWjb9IFoR3uUEQmULqnwVORhN.jpg",
@@ -536,6 +704,20 @@
       "start_date": "2026-12-26",
       "end_date": "2026-12-27"
     },
+    "withyouwedding21": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_at4NlziYeosiy5.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_movu9Je3KlL.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_SulHOdvk.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/withyouwedding21/",
+      "region": "gyeonggi",
+      "gather_name": "평택 위드유 웨딩박람회",
+      "ad_info": "당신만을 위한 평택 위드유 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 02일(토) ~ 01월 03일(일)",
+      "ad_location": "경기 평택시 경기대로 1251 1-2층||(이충동 433-5)||LG전자베스트샵 평택고덕",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03"
+    },
     "wncowedding10": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202501/a0306c07cfce0aa955cf39a185c2ff26_qU1YhNx72W7vAM99u3K.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202501/a0306c07cfce0aa955cf39a185c2ff26_oWbeLINXy7yS.jpg",
@@ -547,6 +729,20 @@
       "ad_year": "2027",
       "ad_date": "01월 09일(토) ~ 01월 10일(일)",
       "ad_location": "경기 용인시 수지구 포은대로 536 6층||(죽전동 1285)||신세계 사우스시티 6층 특별행사장",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10"
+    },
+    "wedingcrowd39": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_MNPMqStPS7maSJrymHRvQMn95nZp.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_bqjEXPkc.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202311/42635e34d702a842a5408bf099b3a49d_MBWgq6x6Lax7.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd39/",
+      "region": "incheon",
+      "gather_name": "인천 송도컨벤시아 웨딩박람회",
+      "ad_info": "인천 송도컨벤시아에서 열리는 인천 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 09일(토) ~ 01월 10일(일)",
+      "ad_location": "인천 연수구 센트럴로 123||(송도동 6-1)||송도컨벤시아 특별행사장",
       "start_date": "2027-01-09",
       "end_date": "2027-01-10"
     },
@@ -713,7 +909,7 @@
       "gather_name": "부산 KNN 웨딩박람회",
       "ad_info": "최대규모, 최고의 서비스, 명품웨딩박람회",
       "ad_year": "2026",
-      "ad_date": "12월 26일(토) ~ 12월 27일(일)",
+      "ad_date": "12월 26일(토) ~ 12월 27일(일) 01월 02일(토) ~ 01월 03일(일)",
       "ad_location": "부산 해운대구 센텀서로 30||(우동 1468)||KNN센텀신사옥 1층 로비",
       "start_date": "2026-12-26",
       "end_date": "2026-12-27"
@@ -759,6 +955,34 @@
       "ad_location": "대전 유성구 엑스포로 107||(도룡동 4-19)||DCC 대전 컨벤션센터 1층 특별행사장",
       "start_date": "2026-12-26",
       "end_date": "2026-12-27"
+    },
+    "wedingcrowd28": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202608/568762912459e51e2cbac9155f241418_FUfJ57kQHqiVHEvK2Oc.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202608/568762912459e51e2cbac9155f241418_3KxsilP1NX.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202608/568762912459e51e2cbac9155f241418_yij3Hfqh.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd28/",
+      "region": "chungcheong",
+      "gather_name": "청주 지웰시티몰 웨딩박람회",
+      "ad_info": "안심보장 제도로 믿을 수 있는 청주 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 09일(토) ~ 01월 10일(일)",
+      "ad_location": "충북 청주시 흥덕구 대농로 47-1 B1층 B13호 (복대동 3381)||청주 지웰시티몰2 특별전시장",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10"
+    },
+    "wedingcrowd58": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202407/2337ea9ac0ebeb271ae4fe609b8d7149_Dyak8lQmdOvhRJbw7q6lQQDVpD.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202407/2337ea9ac0ebeb271ae4fe609b8d7149_OUwyXAwa.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202407/2337ea9ac0ebeb271ae4fe609b8d7149_tOANbTu16dm935q6GmfpP5.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd58/",
+      "region": "chungcheong",
+      "gather_name": "대전 NC백화점 대형 웨딩박람회",
+      "ad_info": "NC백화점 대전유성점에서 열리는 대전 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 16일(토) ~ 01월 17일(일)",
+      "ad_location": "대전 유성구 계룡로 119||(봉명동 549-11)||NC백화점 대전유성점 7층 특별행사장",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17"
     },
     "revewedding05": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_7OcpQ1O237WIOmydQd2khNwYMGtUqWnM.jpg",
@@ -855,6 +1079,20 @@
       "ad_year": "2027",
       "ad_date": "01월 02일(토) ~ 01월 03일(일)",
       "ad_location": "충남 천안시 서북구 공원로 227||(불당동 1299)||갤러리아백화점 센터시티점 7층 특별행사장",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03"
+    },
+    "wedingcrowd01": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_9d7x5gwMelckuHDcDJANU6F4HLrXkfV.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_pFEynZZfqGHYeKiRcj.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_ajmVDNeRoXlD9uWTz8.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd01/",
+      "region": "chungcheong",
+      "gather_name": "천안아산 초대형웨딩박람회",
+      "ad_info": "모나밸리에서 진행하는 천안/아산 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 02일(토) ~ 01월 03일(일)",
+      "ad_location": "충남 아산시 순천향로 624||(장존동 185-7)||모나밸리 특별행사장",
       "start_date": "2027-01-02",
       "end_date": "2027-01-03"
     },
@@ -956,6 +1194,20 @@
       "start_date": "2027-01-16",
       "end_date": "2027-01-17"
     },
+    "wedingcrowd60": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_ftNPyhxOeTwOAafW8euqhY9.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_XM2639sKKFbweqHEbasIcF3bsNHs4oZ.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_uJH6fPeaqfy4jNwy4YLC4pfGsxPT.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd60/",
+      "region": "chungcheong",
+      "gather_name": "대전 웨딩크라우드 웨딩박람회",
+      "ad_info": "대전 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 02일(토) ~ 01월 03일(일)",
+      "ad_location": "대전 서구 대덕대로 254||(둔산동 1372)||삼성스토어 대전본점 특별행사장",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03"
+    },
     "wncowedding15": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202509/568762912459e51e2cbac9155f241418_NO7Lwi1q21KFUSb1QtqcMNGr2Q6GBe.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202509/568762912459e51e2cbac9155f241418_7Elma5QXHb8BrC7FFqSD5G3Tquy58.jpg",
@@ -983,6 +1235,20 @@
       "ad_location": "대전 서구 계룡로 639||(탄방동 81-7, 에이스침대대전사옥 2층 7호)||플래닛투어 본사",
       "start_date": "2026-12-26",
       "end_date": "2026-12-27"
+    },
+    "withyouwedding19": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_WaH7AaYpDQtx4dPaUaCyDZ.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_Cku6C5xhfEtc3w5Wn3Bkhon2KPHC.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_aBj6EhstjT6ksLNiwydHNBd9d.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/withyouwedding19/",
+      "region": "chungcheong",
+      "gather_name": "충주 위드유 웨딩박람회",
+      "ad_info": "당신만을 위한 충주 위드유 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 02일(토) ~ 01월 03일(일)",
+      "ad_location": "충북 충주시 탄금대로 139||(봉방동 88-1)||LG전자베스트샵 충주본점",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03"
     },
     "theBW07": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_apxwzv4LXxUFeccSHrMYjvx4.jpg",
@@ -1138,6 +1404,20 @@
       "start_date": "2026-12-26",
       "end_date": "2026-12-27"
     },
+    "wedingcrowd109": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_ByNCwWsyrt9xZwhp.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_tvYyR2VZ9HA6ViuOe9u1jbIE9YzW.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_iPNm6cywdTOAf9MoF2qqxz.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wedingcrowd109/",
+      "region": "gangwon",
+      "gather_name": "원주 웨딩크라우드 웨딩박람회",
+      "ad_info": "원주 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 02일(토) ~ 01월 03일(일)",
+      "ad_location": "강원특별자치도 원주시 동부순환로 200||(반곡동 1809-1)||호텔인터불고 원주 특별행사장",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03"
+    },
     "wncowedding04": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_BgAXbRSKqqYGsC.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_T1lvrj4bHb.jpg",
@@ -1175,10 +1455,10 @@
       "gather_name": "창원 프리마베라 웨딩박람회",
       "ad_info": "최대규모, 최고의 서비스, 명품웨딩박람회",
       "ad_year": "2026",
-      "ad_date": "12월 19일(토) ~ 12월 20일(일) 12월 26일(토) ~ 12월 27일(일)",
+      "ad_date": "12월 26일(토) ~ 12월 27일(일) 01월 02일(토) ~ 01월 03일(일)",
       "ad_location": "경남 창원시 성산구 용지로 112||(중앙동 94-1)||삼성스토어 창원점",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-20"
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27"
     },
     "dbfair01": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_wWFm9CRd5lx6ql7vmHSX3Kkcv3Wac.jpg",
@@ -1203,10 +1483,10 @@
       "gather_name": "울산 W웨딩박람회",
       "ad_info": "최대규모, 최고의 서비스, 명품웨딩박람회",
       "ad_year": "2026",
-      "ad_date": "12월 19일(토) ~ 12월 20일(일) 12월 26일(토) ~ 12월 27일(일)",
+      "ad_date": "12월 26일(토) ~ 12월 27일(일) 01월 02일(토) ~ 01월 03일(일)",
       "ad_location": "울산 남구 월평로203번길 5 2층||(삼산동 1502-10)||W웨딩 울산지사",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-20"
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27"
     },
     "palmfair06": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202603/568762912459e51e2cbac9155f241418_RCdEQC9E2no6EkpbqriLIh9PCf.jpg",
@@ -1263,6 +1543,20 @@
       "ad_location": "대구 북구 유통단지로 80||(산격동 1674)||인터불고엑스코",
       "start_date": "2027-01-09",
       "end_date": "2027-01-10"
+    },
+    "banhanaH06": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_nuSwIY6iXwV6E4kTfVIVv.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_lFQzDHixyzY9mnaetF3cFuUT.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_VDCz5c1sdads5HyR2uwSisLJt.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/banhanaH06/",
+      "region": "gyeongsang",
+      "gather_name": "울산 반하나 허니문 박람회",
+      "ad_info": "만족도 1등 브랜드의 차별화된 허니문박람회",
+      "ad_year": "2026",
+      "ad_date": "12월 26일(토) ~ 12월 27일(일)",
+      "ad_location": "울산 북구 진장17길 10 (진장동 705)||신선도원몰 1층 반하나투어",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27"
     },
     "paranfair03": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_a3WHfM5pd.jpg",
