@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total_count": 100,
+    "total_count": 106,
     "region_count": 15,
-    "district_count": 39,
-    "updated_at": "2026-12-21 13:04:22"
+    "district_count": 41,
+    "updated_at": "2026-12-21 16:09:32"
   },
   "items": [
     {
@@ -276,7 +276,7 @@
       "region_en": "seoul",
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202503/a0306c07cfce0aa955cf39a185c2ff26_q9CbWJtkA7kmO6I2.jpg",
       "updated_at": "2026-12-18 19:01:44",
-      "revenue": 30000
+      "revenue": 35000
     },
     {
       "idx": 1608,
@@ -360,13 +360,13 @@
       "idx": 1406,
       "campaign_id": "charlesWedBusan07",
       "gather_name": "롯데백화점 부산본점 웨딩엑스포",
-      "display_date": "12월 19일(토) ~ 12월 20일(일) 12월 26일(토) ~ 12월 27일(일)",
+      "display_date": "12월 26일(토) ~ 12월 27일(일) 01월 02일(토) ~ 01월 03일(일)",
       "venue": "롯데백화점 부산 본점 10층",
       "sido": "부산",
       "sigungu": "부산진구",
       "region_en": "busan",
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202406/2337ea9ac0ebeb271ae4fe609b8d7149_rGzwGsLAsKDBLwKy2LDTN8YHZQyjXT.jpg",
-      "updated_at": "2026-12-14 13:00:54",
+      "updated_at": "2026-12-21 16:07:30",
       "revenue": 30000
     },
     {
@@ -905,14 +905,14 @@
     {
       "idx": 1814,
       "campaign_id": "knockWed18",
-      "gather_name": "광주 신세계웨딩 팝업스토어",
+      "gather_name": "광주전남 착한웨딩박람회",
       "display_date": "12월 26일(토) ~ 12월 27일(일)",
       "venue": "신세계백화점 광주신세계점 8층",
       "sido": "광주",
       "sigungu": "서구",
       "region_en": "gwangju",
-      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_FlZnXAJTphwTX97nzvbFHsT1cCQtjpG.jpg",
-      "updated_at": "2026-12-14 19:04:18",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_yhcOMgISDMDHDon6gZ3JIOk.jpg",
+      "updated_at": "2026-12-21 16:07:45",
       "revenue": 30000
     },
     {
@@ -1176,6 +1176,7 @@
       "revenue": 30000
     },
     {
+      "idx": 583,
       "campaign_id": "palmfair03",
       "gather_name": "대전 팜투어 허니문박람회",
       "display_date": "12월 26일(토) ~ 12월 27일(일)",
@@ -1184,7 +1185,8 @@
       "sigungu": "서구",
       "region_en": "daejeon",
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_2sDmLitepq5O4aGAwfP3k.jpg",
-      "updated_at": "2026-12-21 13:01:40"
+      "updated_at": "2026-12-21 13:01:40",
+      "revenue": 35000
     },
     {
       "idx": 588,
@@ -1301,6 +1303,84 @@
       "region_en": "jeju",
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_CJTbNoCtJ6VEDYFBxAUriWTKYKZAzL.jpg",
       "updated_at": "2026-12-21 13:04:22",
+      "revenue": 30000
+    },
+    {
+      "idx": 1581,
+      "campaign_id": "wncowedding10",
+      "gather_name": "성남/용인웨딩박람회",
+      "display_date": "01월 09일(토) ~ 01월 10일(일)",
+      "venue": "신세계 사우스시티 6층 특별행사장",
+      "sido": "경기",
+      "sigungu": "용인시",
+      "region_en": "gyeonggi",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202501/a0306c07cfce0aa955cf39a185c2ff26_oWbeLINXy7yS.jpg",
+      "updated_at": "2026-12-21 16:08:19",
+      "revenue": 30000
+    },
+    {
+      "idx": 1545,
+      "campaign_id": "wncowedding04",
+      "gather_name": "원주 웨딩박람회",
+      "display_date": "01월 02일(토) ~ 01월 03일(일)",
+      "venue": "AK플라자 원주 6층 특별행사장",
+      "sido": "강원",
+      "sigungu": "원주시",
+      "region_en": "gangwon",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_T1lvrj4bHb.jpg",
+      "updated_at": "2026-12-21 16:08:35",
+      "revenue": 30000
+    },
+    {
+      "idx": 1549,
+      "campaign_id": "wncowedding05",
+      "gather_name": "수원 웨딩박람회",
+      "display_date": "01월 09일(토) ~ 01월 10일(일)",
+      "venue": "타임빌라스 수원 B1 특별행사장",
+      "sido": "경기",
+      "sigungu": "수원시",
+      "region_en": "gyeonggi",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202412/2337ea9ac0ebeb271ae4fe609b8d7149_H35nrpVGxxYIrA.jpg",
+      "updated_at": "2026-12-21 16:08:48",
+      "revenue": 30000
+    },
+    {
+      "idx": 1525,
+      "campaign_id": "paranfair03",
+      "gather_name": "김해 웨딩박람회",
+      "display_date": "01월 09일(토) ~ 01월 10일(일)",
+      "venue": "LG전자베스트샵 김해본점",
+      "sido": "경남",
+      "sigungu": "김해시",
+      "region_en": "gyeongnam",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_GQ6qeCJITpjv4XSB.jpg",
+      "updated_at": "2026-12-21 16:09:03",
+      "revenue": 30000
+    },
+    {
+      "idx": 1836,
+      "campaign_id": "wncowedding22",
+      "gather_name": "인천 웨딩박람회",
+      "display_date": "01월 09일(토) ~ 01월 10일(일)",
+      "venue": "롯데백화점 인천점 5층 특별행사장",
+      "sido": "인천",
+      "sigungu": "미추홀구",
+      "region_en": "incheon",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202605/568762912459e51e2cbac9155f241418_srBrsJzn54hAZbmsNucD.jpg",
+      "updated_at": "2026-12-21 16:09:19",
+      "revenue": 30000
+    },
+    {
+      "idx": 1765,
+      "campaign_id": "emywedding01",
+      "gather_name": "대전 신세계백화점 웨딩박람회",
+      "display_date": "01월 16일(토) ~ 01월 17일(일)",
+      "venue": "대전신세계 아트앤사이언스 B1 특별전시장",
+      "sido": "대전",
+      "sigungu": "유성구",
+      "region_en": "daejeon",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_wRuZlAwxlWkqWa9gpxzof91AftdJE.jpg",
+      "updated_at": "2026-12-21 16:09:32",
       "revenue": 30000
     }
   ]
