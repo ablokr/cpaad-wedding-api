@@ -1660,5 +1660,214 @@
     },
     "updated_at": "2026-12-17 13:00:42",
     "revenue": 30000
+  },
+  {
+    "idx": 588,
+    "campaign_id": "palmfair04",
+    "gather_name": "부산 팜투어 허니문박람회",
+    "organizer_name": "제이씨커뮤니케이션",
+    "seo_metadata": {
+      "title": "부산 팜투어 허니문박람회 | 신혼여행 최대 할인 및 단독 프로모션",
+      "meta_description": "부산 유성빌딩 12월 26-27일 개최! 2027 예비부부를 위한 팜투어 허니문박람회. 최대 240만원 상당 혜택과 지역별 단독 프로모션으로 알뜰한 신혼여행 준비하세요. 선착순 방문 사은품 증정!",
+      "keywords": [
+        "부산웨딩박람회",
+        "부산허니문박람회",
+        "팜투어부산",
+        "신혼여행박람회",
+        "부산결혼준비",
+        "허니문특가",
+        "부산신혼여행",
+        "팜투어단독프로모션",
+        "예비부부혜택",
+        "신혼여행비용"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 꽃, 신혼여행을 고민 중이신가요? 부산 팜투어 허니문박람회에서 2027년 예비부부를 위한 역대급 혜택을 준비했습니다. 직거래 방식으로 거품 없는 가격과 다양한 단독 프로모션을 경험해보세요.",
+      "benefits_description": "이번 박람회는 단순히 상담만 받는 자리가 아닙니다. 방문만 해도 14인치 레디백을 증정하며, 계약 시 최대 240만원 상당의 지원금과 고급 순수 무드등 등 푸짐한 사은품이 쏟아집니다. 또한 몰디브, 하와이, 유럽 등 인기 허니문 지역별로 박람회 단독 특가가 적용되어 일반 여행사 대비 약 10% 이상 저렴하게 예약할 수 있는 절호의 기회입니다. 팜투어만의 압도적인 혜택으로 스마트한 신혼여행을 완성하세요.",
+      "summary_for_search": "부산 부산진구 유성빌딩에서 12월 26-27일 개최되는 팜투어 허니문박람회. 방문 사은품 증정 및 계약 고객 최대 240만원 혜택 제공. 2027 신혼여행 최저가 프로모션을 지금 확인하세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "신혼여행 비용 최대 240만원 지원! 팜투어 부산 허니문박람회",
+      "secondary_headline": "2027년 예비부부 한정, 일반 여행사 대비 10% 더 저렴한 직거래 특가",
+      "urgency_text": "단 이틀간 진행되는 박람회 단독 프로모션! 선착순 한정 사은품 마감 주의",
+      "call_to_action_text": "무료 초대권 신청하고 혜택 받기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "방문 상담 시 14인치 레디백 증정",
+        "브랜드 면세점 할인 혜택"
+      ],
+      "contract_benefits": [
+        "계약 고객 최대 240만원 상당 지원금",
+        "스마트 순수 무드등 증정",
+        "지역별(몰디브, 하와이, 유럽, 코사무이 등) 단독 추가 할인",
+        "신혼여행 안심 보험 가입"
+      ],
+      "special_events": [
+        "허니문 직거래 전문가 1:1 맞춤 상담",
+        "2027년 허니문 최저가 프로모션"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-26",
+        "end_date": "2026-12-27",
+        "display_date": "12월 26일(토) ~ 12월 27일(일)",
+        "original_display_date": "12월 26일(토) ~ 12월 27일(일)"
+      },
+      "location": {
+        "sido": "부산",
+        "sido_en": "busan",
+        "sigungu": "부산진구",
+        "sigungu_en": "busanjin",
+        "address": "부산광역시 부산진구 황령대로9",
+        "venue": "유성빌딩 6층",
+        "parking_info": "별도 안내 없음(현장 문의 필요)",
+        "region_code": "busan"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "신랑/신부",
+        "결혼예정일",
+        "희망지역"
+      ],
+      "gift_conditions": "박람회 현장 상담 완료 후 증정",
+      "trust_indicators": [
+        "2023 한국 소비자 평가 최고 브랜드 대상 수상",
+        "신혼여행 전문 여행사 팜투어 직거래",
+        "실제 방문객들의 솔직한 후기 보유",
+        "1:1 전문 웨딩 플래너 상담"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "부산 팜투어 허니문박람회",
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-27",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "유성빌딩 6층",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "부산 부산진구",
+            "addressCountry": "KR"
+          }
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "제이씨커뮤니케이션",
+          "url": "https://ad.cpaad.co.kr/palmfair04/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 참가비는 얼마인가요?",
+          "answer": "부산 팜투어 허니문박람회는 무료로 입장이 가능하며, 사전에 무료 초대권을 신청하시면 다양한 방문 혜택을 챙기실 수 있습니다."
+        },
+        {
+          "question": "계약 혜택은 어떤 것이 있나요?",
+          "answer": "계약 고객님께는 최대 240만원 상당의 지원금과 고급 순수 무드등 증정, 그리고 지역별 단독 할인 프로모션 혜택을 제공합니다."
+        },
+        {
+          "question": "방문하면 무엇을 받을 수 있나요?",
+          "answer": "상담만 받으셔도 14인치 레디백을 증정하며, 면세점 할인 혜택 등 다양한 사은품을 준비했습니다."
+        },
+        {
+          "question": "타 여행사와 무엇이 다른가요?",
+          "answer": "팜투어는 직거래 시스템으로 중간 마진을 줄여 일반 여행사 대비 평균 10% 이상 저렴한 가격으로 신혼여행을 준비할 수 있습니다."
+        },
+        {
+          "question": "주차는 가능한가요?",
+          "answer": "박람회 장소인 유성빌딩 인근 주차를 이용하실 수 있으며, 자세한 주차 안내는 신청 후 발송되는 안내 메시지를 참고해주세요."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "2026년 하반기 및 2027년 결혼을 앞두고 신혼여행지 선정을 고민 중인 예비부부를 타겟으로 합니다. 특히 막연한 신혼여행 준비에 어려움을 겪고 있거나, 스드메 못지않게 중요한 신혼여행 비용을 알뜰하게 절약하고 싶은 커플들에게 최적화된 콘텐츠입니다. 전문가의 1:1 상담을 통해 나만의 맞춤 허니문을 설계하고 싶은 분들과, 검증된 여행사의 안전한 패키지 상품을 선호하는 분들에게 권장합니다.",
+      "exhibitor_highlights": [
+        "허니문 전문 여행사",
+        "지역별 특화 리조트 브랜드",
+        "신혼여행 보험 컨설팅",
+        "면세점 제휴 브랜드"
+      ],
+      "comparison_hooks": [
+        "중간 유통 단계 없는 팜투어 직거래로 평균 10% 이상 저렴",
+        "단 2일간만 진행되는 박람회 단독 한정 프로모션",
+        "업계 최고 수준의 소비자 만족도와 2023 브랜드 대상 수상 신뢰도"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "신혼여행지 추천",
+        "2027 신혼여행 비용",
+        "허니문박람회 혜택",
+        "몰디브 신혼여행 가격",
+        "하와이 신혼여행 프로모션",
+        "신혼여행 준비물 리스트",
+        "팜투어 평점",
+        "결혼 준비 순서",
+        "유럽 신혼여행 패키지",
+        "허니문 여행사 추천"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "부산 웨딩박람회 일정 전체보기",
+          "category": "busan_wedding"
+        },
+        {
+          "anchor": "신혼여행지 베스트 10",
+          "category": "honeymoon_info"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "결혼준비",
+        "신혼여행",
+        "리조트",
+        "허니문",
+        "웨딩컨설팅",
+        "직거래",
+        "패키지",
+        "예비부부",
+        "웨딩박람회"
+      ]
+    },
+    "social_meta": {
+      "og_title": "부산 허니문박람회 | 최대 240만원 혜택",
+      "og_description": "2027 예비부부 주목! 팜투어 단독 특가와 푸짐한 사은품을 지금 만나보세요.",
+      "hashtags": [
+        "#부산웨딩박람회",
+        "#부산허니문박람회",
+        "#팜투어",
+        "#신혼여행",
+        "#결혼준비",
+        "#부산예비부부",
+        "#허니문특가",
+        "#2027결혼",
+        "#신혼여행추천",
+        "#부산데이트"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/palmfair04/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_z5fkEjx6tNNpEtspsl7ypeP2TMVFGHiR.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_CQmRMY5R8U28WOA7.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_mWJSnBllNe9Ak7DGh71fllLnRJX.jpg"
+    },
+    "updated_at": "2026-12-21 13:01:56",
+    "revenue": 35000
   }
 ]

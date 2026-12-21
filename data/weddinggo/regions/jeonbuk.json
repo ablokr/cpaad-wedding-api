@@ -602,5 +602,823 @@
     },
     "updated_at": "2026-12-14 13:03:32",
     "revenue": 45000
+  },
+  {
+    "idx": 1634,
+    "campaign_id": "whw05",
+    "gather_name": "군산 웨딩스퀘어 웨딩박람회",
+    "organizer_name": "하얀웨딩",
+    "seo_metadata": {
+      "title": "군산 웨딩스퀘어 웨딩박람회 | 호텔은파팰리스 최대 200만원 할인",
+      "meta_description": "군산 웨딩스퀘어 웨딩박람회 매주 주말 개최! 호텔은파팰리스 특별행사장 방문 시 최대 200만원 할인 혜택과 스드메 패키지 상담을 제공합니다. 지금 무료 초대권을 신청하세요.",
+      "keywords": [
+        "군산웨딩박람회",
+        "군산결혼준비",
+        "호텔은파팰리스웨딩",
+        "군산스드메",
+        "전북웨딩박람회",
+        "군산웨딩홀추천",
+        "신혼부부혜택",
+        "군산웨딩스퀘어",
+        "결혼준비비용",
+        "군산드레스샵"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 시작, 군산 웨딩스퀘어 웨딩박람회에서 합리적인 웨딩을 설계하세요. 호텔은파팰리스에서 매주 주말 열리는 이번 박람회는 예비부부님을 위한 최신 트렌드와 파격적인 할인 혜택을 한자리에서 확인하실 수 있습니다.",
+      "benefits_description": "이번 군산 웨딩박람회에서는 계약 시 최대 200만원 할인이라는 역대급 혜택을 제공합니다. 전문 웨딩 플래너와의 1:1 상담을 통해 나만의 맞춤 스드메 패키지를 구성하고, 엘리자베스 그룹의 고급 드레스 피팅 기회까지 누려보세요. 복잡한 결혼 준비 과정을 전문가와 함께 투명한 가격과 퀄리티 높은 서비스로 해결할 수 있습니다.",
+      "summary_for_search": "군산 호텔은파팰리스에서 매주 토/일 개최되는 웨딩스퀘어 웨딩박람회. 최대 200만원 할인 및 최신 드레스 전시. 지금 무료 초대권을 신청하고 군산 결혼 준비의 모든 혜택을 확인하세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "웨딩스퀘어 단독, 최대 200만원 할인 및 특별 혜택",
+      "secondary_headline": "다른 박람회와 비교하고 결정하세요! 군산 호텔은파팰리스에서 열리는 프리미엄 웨딩 박람회.",
+      "urgency_text": "매주 토요일/일요일 한정 운영",
+      "call_to_action_text": "지금 무료 초대권 신청하기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "방문 상담 시 웨딩 트렌드 가이드 제공",
+        "예비부부 맞춤 플래닝 상담"
+      ],
+      "contract_benefits": [
+        "웨딩스퀘어 단독 최대 200만원 할인",
+        "호텔 예식 진행 시 추가 100만원 할인",
+        "엘리자베스 그룹 웨딩 드레스 피팅권"
+      ],
+      "special_events": [
+        "최신 명품 웨딩 드레스 전시",
+        "1:1 웨딩 전문가 심층 컨설팅"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-26",
+        "end_date": "2026-12-27",
+        "display_date": "매주 토요일/일요일",
+        "original_display_date": "매주 토요일/일요일"
+      },
+      "location": {
+        "sido": "전북",
+        "sido_en": "jeonbuk",
+        "sigungu": "군산시",
+        "sigungu_en": "gunsan",
+        "address": "전북 군산시 은파순환길 20",
+        "venue": "호텔은파팰리스 특별행사장",
+        "parking_info": "호텔 내 대형 주차장 완비",
+        "region_code": "jeolla"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "결혼예정일"
+      ],
+      "gift_conditions": "박람회 현장 방문 및 전문 상담 완료 시 혜택 적용",
+      "trust_indicators": [
+        "웨딩/호텔 스드메 진행 1위",
+        "전북/전주 인기 스튜디오 파트너십",
+        "엘리자베스 그룹 드레스 단독 보유"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "군산 웨딩스퀘어 웨딩박람회",
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-27",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "호텔은파팰리스",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "전북특별자치도 군산시 은파순환길 20",
+            "addressLocality": "군산시",
+            "addressCountry": "KR"
+          }
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "하얀웨딩",
+          "url": "https://ad.cpaad.co.kr/whw05/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 방문 예약은 어떻게 하나요?",
+          "answer": "상단 신청 폼에 이름, 연락처, 결혼 예정일을 입력하시면 무료 초대권이 발송됩니다."
+        },
+        {
+          "question": "주차는 가능한가요?",
+          "answer": "행사장인 호텔은파팰리스 내 넓은 주차장이 완비되어 있어 편리하게 이용 가능합니다."
+        },
+        {
+          "question": "계약 혜택은 어떤 것이 있나요?",
+          "answer": "웨딩스퀘어 단독 최대 200만원 할인 및 호텔 예식 추가 100만원 할인 혜택이 제공됩니다."
+        },
+        {
+          "question": "어떤 업체들이 참여하나요?",
+          "answer": "최고급 드레스샵인 엘리자베스 그룹과 전북 인기 스튜디오, 호텔 웨딩 베뉴가 참여합니다."
+        },
+        {
+          "question": "방문 시 복장은 어떻게 해야 하나요?",
+          "answer": "편안한 복장으로 오시면 되며, 상담 시 웨딩 플래너가 1:1로 맞춤 상담을 진행해 드립니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "군산 및 전북 지역에서 결혼을 앞둔 예비 신랑, 신부님을 위한 박람회입니다. 특히 결혼 준비를 어디서부터 시작해야 할지 막막한 커플, 호텔 예식의 품격을 원하시는 분, 스드메 비용을 합리적으로 비교하고 싶은 분들에게 최적화된 행사입니다. 1:1 맞춤 상담을 통해 복잡한 예산 수립부터 웨딩홀 예약까지 한 번에 해결할 수 있습니다.",
+      "exhibitor_highlights": [
+        "엘리자베스 그룹 웨딩드레스",
+        "전북 인기 웨딩 스튜디오",
+        "호텔은파팰리스 웨딩홀",
+        "스드메 패키지 전문 업체"
+      ],
+      "comparison_hooks": [
+        "현장 즉시 계약 할인 최대 200만원 보장",
+        "타 박람회 대비 엘리자베스 그룹 드레스 단독 보유",
+        "전문 웨딩 플래너의 1:1 심층 상담 제공"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "군산 웨딩홀 추천",
+        "전북 스드메 견적",
+        "결혼 준비 체크리스트",
+        "웨딩박람회 혜택",
+        "호텔 웨딩 비용",
+        "군산 예물 예복",
+        "신혼여행 패키지 추천",
+        "스드메 패키지 가격",
+        "웨딩드레스 피팅 예약",
+        "군산 결혼 준비 후기"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "전북 웨딩홀 전체 목록",
+          "category": "wedding_venues"
+        },
+        {
+          "anchor": "최신 스드메 트렌드",
+          "category": "sdm_guide"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "예식장",
+        "웨딩홀",
+        "신혼여행",
+        "예복",
+        "웨딩드레스",
+        "결혼준비",
+        "플래너",
+        "웨딩박람회"
+      ]
+    },
+    "social_meta": {
+      "og_title": "군산 웨딩박람회 | 최대 200만원 할인 혜택",
+      "og_description": "호텔은파팰리스에서 열리는 군산 웨딩스퀘어 박람회! 지금 무료 초대권 신청하고 파격 할인받으세요.",
+      "hashtags": [
+        "#군산웨딩박람회",
+        "#군산결혼준비",
+        "#호텔은파팰리스",
+        "#전북웨딩",
+        "#군산스드메",
+        "#웨딩박람회",
+        "#결혼준비",
+        "#신혼부부혜택",
+        "#예비부부",
+        "#군산웨딩홀"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/whw05/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202508/568762912459e51e2cbac9155f241418_Cvsa46HcRo.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202508/568762912459e51e2cbac9155f241418_srHpcf3bMKGpR88f82mWqbWdjBgr.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202508/568762912459e51e2cbac9155f241418_AbqFijwewMxmPFc6Su7XVuQTJyZNPN.jpg"
+    },
+    "updated_at": "2026-12-21 13:02:29",
+    "revenue": 40000
+  },
+  {
+    "idx": 1024,
+    "campaign_id": "whw01",
+    "gather_name": "전주 웨딩스퀘어 웨딩박람회",
+    "organizer_name": "하얀웨딩",
+    "seo_metadata": {
+      "title": "전주 웨딩스퀘어 웨딩박람회 | 전북 결혼 준비 할인 및 스드메 혜택",
+      "meta_description": "2026년 12월 26일~27일 전주 웨딩스퀘어 웨딩박람회 개최! 전북 최다 웨딩홀 할인, 스드메 패키지 특가, 계약 축하금 등 예비부부를 위한 최대 규모 결혼 준비 축제를 지금 확인하세요.",
+      "keywords": [
+        "전주웨딩박람회",
+        "전북결혼준비",
+        "전주웨딩스퀘어",
+        "전주스드메",
+        "전주웨딩홀",
+        "군산결혼준비",
+        "익산웨딩박람회",
+        "신혼부부혜택",
+        "웨딩패키지",
+        "전주예물"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 시작, 어디서부터 어떻게 해야 할지 고민이신가요? 2026년 12월 26일부터 27일까지 열리는 '전주 웨딩스퀘어 웨딩박람회'는 예비부부의 고민을 한 번에 해결해 드립니다. 전북 지역 최대 규모로 엄선된 웨딩홀부터 스드메 패키지까지, 합리적인 비용으로 완벽한 결혼식을 준비할 수 있는 최적의 기회를 놓치지 마세요.",
+      "benefits_description": "이번 웨딩박람회에서는 전주·군산·익산 지역 예비부부를 위해 파격적인 혜택을 준비했습니다. 방문만 해도 드리는 알찬 사은품은 물론, 박람회 현장에서 상담 및 계약 시 웨딩홀 대관료 최대 50% 할인, 맞춤형 스드메 패키지 특별가 제공, 그리고 계약 축하금 지원까지 풍성하게 구성했습니다. 전문가의 1:1 맞춤 상담을 통해 복잡한 결혼 준비를 쉽고 즐겁게 만들어 드립니다.",
+      "summary_for_search": "전주 웨딩스퀘어 웨딩박람회(12/26~12/27)에서 전북 지역 최저가 스드메와 웨딩홀 대관료 50% 할인 혜택을 만나보세요. 예비부부를 위한 상담 신청 시 풍성한 사은품과 계약 축하금 혜택이 기다립니다."
+    },
+    "marketing_hooks": {
+      "primary_headline": "전주 웨딩스퀘어 웨딩박람회, 결혼 준비 비용 확 줄이는 마지막 기회!",
+      "secondary_headline": "전북 최다 웨딩홀 할인부터 스드메 패키지까지, 1:1 전문 상담으로 완벽한 예식 완성",
+      "urgency_text": "12월 26일~27일 단 이틀간 진행되는 특별 혜택, 지금 사전 신청하고 놓치지 마세요!",
+      "call_to_action_text": "무료 초대권 신청하고 혜택 받기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "박람회 사전 신청 시 무료 입장권 증정",
+        "상담 완료 시 특별 사은품 증정"
+      ],
+      "contract_benefits": [
+        "웨딩홀 대관료 최대 50% 할인",
+        "스드메 패키지 특별 가격 적용",
+        "전주 웨딩 계약 시 축하금 지원"
+      ],
+      "special_events": [
+        "웨딩 드레스 피팅 체험",
+        "1:1 웨딩 플래너 맞춤 상담",
+        "호텔 및 웨딩홀 예약 확인 지원"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-26",
+        "end_date": "2026-12-27",
+        "display_date": "12월 26일(토) ~ 12월 27일(일)",
+        "original_display_date": "12월 26일(토) ~ 12월 27일(일)"
+      },
+      "location": {
+        "sido": "전북",
+        "sido_en": "jeonbuk",
+        "sigungu": "전주시",
+        "sigungu_en": "jeonju",
+        "address": "전북 전주시 완산구 백제대로 311길",
+        "venue": "웨딩스퀘어",
+        "parking_info": "전북 전주시 완산구 백제대로 711(중화산동 2가 570-4)",
+        "region_code": "jeolla"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "입춘예정일"
+      ],
+      "gift_conditions": "박람회 현장 방문 및 업체별 상담 완료 시 증정",
+      "trust_indicators": [
+        "전북 지역 다수 업체 입점",
+        "실제 신부들의 리얼 후기 인증",
+        "전문 웨딩 플래너 1:1 맞춤 상담"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "전주 웨딩스퀘어 웨딩박람회",
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-27",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "웨딩스퀘어",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "백제대로 711",
+            "addressLocality": "전주시",
+            "addressRegion": "전북",
+            "addressCountry": "KR"
+          }
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "하얀웨딩",
+          "url": "https://ad.cpaad.co.kr/whw01/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "웨딩박람회 입장료는 얼마인가요?",
+          "answer": "전주 웨딩스퀘어 웨딩박람회는 사전 신청 시 무료로 입장 가능합니다."
+        },
+        {
+          "question": "주차가 가능한가요?",
+          "answer": "행사장인 웨딩스퀘어 인근 주차장을 이용하실 수 있으며, 주차 정보는 상세 페이지 안내를 확인해주세요."
+        },
+        {
+          "question": "방문하면 무엇을 준비해야 하나요?",
+          "answer": "특별한 준비물은 없으나, 예식 예정일을 미리 정해오시면 더 정확한 상담이 가능합니다."
+        },
+        {
+          "question": "스드메 패키지 가격대는 어떤가요?",
+          "answer": "박람회 현장에서는 전북 지역 최저가 패키지를 제공하며, 상세 견적은 상담을 통해 확인하실 수 있습니다."
+        },
+        {
+          "question": "상담 시간은 얼마나 걸리나요?",
+          "answer": "개인별 상담 항목에 따라 다르지만, 보통 1시간에서 2시간 정도 소요됩니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "결혼 날짜를 잡고 막막함을 느끼는 예비부부, 스드메 비용 비교가 어려운 신혼부부, 전주·군산·익산 등 전북 지역에서 웨딩홀을 찾는 커플들을 위한 박람회입니다. 결혼 준비의 전체적인 타임라인 설정부터 최신 웨딩 트렌드 파악까지, 시행착오 없이 효율적으로 결혼식을 준비하고 싶은 분들을 위해 설계되었습니다.",
+      "exhibitor_highlights": [
+        "웨딩홀 대관 전문 업체",
+        "스드메 패키지 스튜디오/드레스/메이크업샵",
+        "혼수·예물·예복 전문 브랜드",
+        "허니문 여행사"
+      ],
+      "comparison_hooks": [
+        "전북 지역 유일의 웨딩홀 대관료 최대 50% 파격 할인",
+        "실제 방문자의 리얼 후기가 증명하는 검증된 만족도",
+        "플래너 1:1 맞춤 상담으로 숨은 비용까지 투명하게 공개"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "전주 웨딩홀 추천",
+        "전주 스드메 가격",
+        "전북 예식장 리스트",
+        "웨딩박람회 혜택",
+        "결혼 준비 체크리스트",
+        "신혼부부 가전 준비",
+        "전주 예물 추천",
+        "박람회 계약 후기",
+        "스드메 패키지 비교",
+        "군산 익산 결혼 준비"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "전주 웨딩홀 예약 일정",
+          "category": "wedding_venue"
+        },
+        {
+          "anchor": "스드메 패키지 상세 보기",
+          "category": "studio_dress_makeup"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "예식장",
+        "웨딩홀",
+        "부케",
+        "혼수가전",
+        "신혼여행",
+        "웨딩드레스",
+        "예복",
+        "대관료"
+      ]
+    },
+    "social_meta": {
+      "og_title": "전주 웨딩박람회 12월 특별전",
+      "og_description": "지금 신청하면 웨딩홀 50% 할인에 계약 축하금까지! 전북 예비부부 필수 코스.",
+      "hashtags": [
+        "#전주웨딩박람회",
+        "#전북웨딩",
+        "#전주결혼준비",
+        "#전주웨딩홀",
+        "#전주스드메",
+        "#군산결혼준비",
+        "#익산웨딩",
+        "#예신",
+        "#예랑",
+        "#웨딩스퀘어"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/whw01/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202407/2337ea9ac0ebeb271ae4fe609b8d7149_NDGQfbt6kYtOiW3tahYxh.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202407/2337ea9ac0ebeb271ae4fe609b8d7149_cLMAdT6ZDexfhXxDoy6K.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202407/2337ea9ac0ebeb271ae4fe609b8d7149_IaQWNKZpPfbvyMHlMECf11jbui5SEJ.jpg"
+    },
+    "updated_at": "2026-12-21 13:02:50",
+    "revenue": 40000
+  },
+  {
+    "idx": 1647,
+    "campaign_id": "whw06",
+    "gather_name": "익산 웨스턴라이프호텔 웨딩박람회",
+    "organizer_name": "하얀웨딩",
+    "seo_metadata": {
+      "title": "익산 웨스턴라이프호텔 웨딩박람회 | 최대 200만원 할인 혜택",
+      "meta_description": "익산 웨스턴라이프호텔 웨딩박람회에서 준비하는 특별한 결혼식! 하반기 잔여타임 최대 200만원 할인과 스드메 패키지 특전을 지금 바로 확인하세요. 선착순 무료 초대권 신청 중.",
+      "keywords": [
+        "익산웨딩박람회",
+        "익산웨스턴라이프호텔",
+        "전북결혼준비",
+        "익산스드메",
+        "웨딩박람회할인",
+        "익산결혼식장",
+        "웨스턴라이프웨딩",
+        "신혼부부혜택",
+        "결혼준비체크리스트",
+        "전주익산웨딩박람회"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 시작, 어디서부터 해야 할지 막막하신가요? 익산 웨스턴라이프호텔 웨딩박람회는 예비부부를 위한 프리미엄 상담과 단독 할인 혜택을 한자리에서 제공합니다. 하반기 잔여타임 최대 200만원 할인 혜택으로 더욱 합리적이고 특별한 웨딩을 완성해 보세요.",
+      "benefits_description": "이번 박람회는 단순한 정보 제공을 넘어, 실질적인 비용 절감과 퀄리티 높은 웨딩 서비스를 제안합니다. 방문하시는 모든 분들께 맞춤형 예산 컨설팅을 제공하며, 현장 계약 시 하반기 잔여타임 최대 200만원 파격 할인과 함께 엘리자베스 그룹 등 명품 드레스 피팅 기회를 선사합니다. 복잡한 스드메 고민을 1:1 전문 상담을 통해 명쾌하게 해결하고, 후회 없는 완벽한 결혼식을 준비해 보시기 바랍니다.",
+      "summary_for_search": "익산 웨스턴라이프호텔 웨딩박람회는 매주 토/일 진행됩니다. 하반기 잔여타임 최대 200만원 할인 및 명품 드레스 특전이 제공되니, 익산 결혼 준비 중이라면 지금 무료 초대권을 신청하세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "익산 웨스턴라이프호텔 하반기 잔여타임 최대 200만원 할인",
+      "secondary_headline": "다른 박람회와 비교 불가! 압도적인 퀄리티와 합리적인 비용으로 준비하는 완벽한 결혼식",
+      "urgency_text": "매주 주말 진행, 선착순 상담 예약 마감 임박",
+      "call_to_action_text": "무료 초대권 신청하고 혜택받기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "현장 1:1 맞춤형 웨딩 컨설팅",
+        "웨딩박람회 무료 초대권"
+      ],
+      "contract_benefits": [
+        "하반기 잔여타임 최대 200만원 할인",
+        "명품 드레스 업체 제휴 특전",
+        "스드메 패키지 특별 할인"
+      ],
+      "special_events": [
+        "엘리자베스 그룹 명품 드레스 전시",
+        "전북/전주 인기 웨딩스튜디오 상담"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2026-12-26",
+        "end_date": "2026-12-27",
+        "display_date": "매주 토요일/일요일",
+        "original_display_date": "매주 토요일/일요일"
+      },
+      "location": {
+        "sido": "전북",
+        "sido_en": "jeonbuk",
+        "sigungu": "익산시",
+        "sigungu_en": "iksan",
+        "address": "전북특별자치도 익산시 동서로 380",
+        "venue": "웨스턴라이프호텔",
+        "parking_info": "호텔 내 주차 시설 완비",
+        "region_code": "jeolla"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "결혼예정일"
+      ],
+      "gift_conditions": "온라인 사전 예약 후 현장 방문 및 전문 상담 완료 시 혜택 적용",
+      "trust_indicators": [
+        "호텔 단독 웨딩 프로모션",
+        "엘리자베스 그룹 제휴",
+        "전문 컨설턴트 1:1 매칭"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "익산 웨스턴라이프호텔 웨딩박람회",
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-27",
+        "location": {
+          "@type": "Place",
+          "name": "웨스턴라이프호텔",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "동서로 380",
+            "addressLocality": "익산시",
+            "addressRegion": "전북",
+            "addressCountry": "KR"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "하얀웨딩",
+          "url": "https://ad.cpaad.co.kr/whw06/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "웨딩박람회 방문 예약은 필수인가요?",
+          "answer": "원활한 상담과 할인 혜택 적용을 위해 사전 예약 후 방문하시는 것을 권장합니다."
+        },
+        {
+          "question": "주차는 가능한가요?",
+          "answer": "웨스턴라이프호텔 내 넓은 주차장이 마련되어 있어 편하게 이용하실 수 있습니다."
+        },
+        {
+          "question": "스드메 패키지 상담도 가능한가요?",
+          "answer": "네, 전문 컨설턴트가 고객님의 예산과 취향에 맞춘 스드메 패키지를 1:1로 안내해 드립니다."
+        },
+        {
+          "question": "박람회 현장 계약 혜택은 무엇인가요?",
+          "answer": "하반기 잔여타임 최대 200만원 할인 등 현장 계약 시에만 제공되는 특별 프로모션이 있습니다."
+        },
+        {
+          "question": "결혼 준비가 처음인데 상담이 가능할까요?",
+          "answer": "네, 결혼 준비 순서부터 예산 계획까지 전문가가 친절하게 안내해 드리므로 부담 없이 방문해 주세요."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "결혼을 앞두고 예식장부터 스드메(스튜디오, 드레스, 메이크업)까지 한 번에 준비하고 싶은 예비부부들을 위한 맞춤형 박람회입니다. 특히 합리적인 예산 내에서 호텔 웨딩의 고급스러움을 경험하고 싶은 분들, 웨딩홀 잔여타임 할인을 찾는 분들, 그리고 복잡한 준비 과정에서 전문가의 조언이 필요한 분들에게 최적화된 행사입니다. 결혼 준비 6개월~1년 전부터 박람회를 통해 비교 분석하는 스마트한 커플들의 방문이 이어지고 있습니다.",
+      "exhibitor_highlights": [
+        "호텔 웨딩홀",
+        "엘리자베스 그룹 드레스",
+        "웨딩 스튜디오",
+        "메이크업 아티스트",
+        "웨딩 패키지 전문 컨설턴트"
+      ],
+      "comparison_hooks": [
+        "현장 즉시 계약 시 최대 200만원 할인 제공",
+        "호텔 단독 박람회로 타 업체 대비 비교 불가한 품격",
+        "전문 컨설턴트의 1:1 맞춤형 플래닝 시스템"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "익산 결혼식장 추천",
+        "웨딩박람회 준비물",
+        "호텔 웨딩 견적",
+        "스드메 업체 비교",
+        "결혼 준비 비용 절약",
+        "전북 웨딩박람회 일정",
+        "결혼식 하반기 할인",
+        "웨딩 플래너 상담",
+        "엘리자베스 드레스 가격",
+        "신혼부부 웨딩 혜택"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "익산 웨딩홀 전체 보기",
+          "category": "wedding_venue"
+        },
+        {
+          "anchor": "스드메 패키지 알아보기",
+          "category": "wedding_package"
+        }
+      ],
+      "semantic_keywords": [
+        "웨딩홀",
+        "스드메",
+        "혼수",
+        "신혼여행",
+        "예물",
+        "결혼식 준비",
+        "웨딩 촬영",
+        "본식 드레스",
+        "웨딩 패키지",
+        "예비 부부"
+      ]
+    },
+    "social_meta": {
+      "og_title": "익산 웨딩박람회 | 호텔 웨딩 최대 200만원 할인",
+      "og_description": "매주 주말 진행! 익산 웨스턴라이프호텔 웨딩박람회에서 하반기 특별 할인과 명품 드레스 혜택을 놓치지 마세요.",
+      "hashtags": [
+        "#익산웨딩박람회",
+        "#웨스턴라이프호텔",
+        "#익산결혼준비",
+        "#전북웨딩",
+        "#익산웨딩홀",
+        "#스드메패키지",
+        "#호텔웨딩",
+        "#결혼준비체크리스트",
+        "#예비부부",
+        "#웨딩박람회혜택"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/whw06/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202507/892ab487ea3d4bc46f77994e7078533a_IPlB2jQB2mKmC.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202507/892ab487ea3d4bc46f77994e7078533a_wpk6r5w1YC.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202507/892ab487ea3d4bc46f77994e7078533a_aPkqrDtg5.jpg"
+    },
+    "updated_at": "2026-12-21 13:03:05",
+    "revenue": 40000
+  },
+  {
+    "idx": 795,
+    "campaign_id": "jwc02",
+    "gather_name": "청담스토리 웨딩&혼수 박람회",
+    "organizer_name": "제이웨딩 네트웍스",
+    "seo_metadata": {
+      "title": "청담스토리 웨딩박람회 | 전주 결혼준비 혜택 및 스드메 할인",
+      "meta_description": "2027년 전주 결혼 준비의 시작, 청담스토리 웨딩&혼수 박람회! 1월 2일~3일 개최. 방문 시 사은품 증정 및 스드메 패키지 최대 할인 혜택을 놓치지 마세요. 지금 바로 무료 상담 신청하세요.",
+      "keywords": [
+        "전주웨딩박람회",
+        "전주결혼준비",
+        "청담스토리박람회",
+        "전북웨딩홀",
+        "전주스드메",
+        "신혼부부혼수혜택",
+        "전주웨딩컨설팅",
+        "결혼준비체크리스트",
+        "웨딩패키지할인",
+        "전주웨딩샵"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 막막함을 해결해 줄 전주 최대 규모, 청담스토리 웨딩&혼수 박람회가 2027년 1월 2일부터 3일까지 개최됩니다. 바쁜 예비 부부를 위해 복잡한 스드메부터 혼수까지 한자리에서 전문가와 비교 상담할 수 있는 최고의 기회를 확인하세요.",
+      "benefits_description": "이번 박람회에서는 현장 방문 고객 전원에게 세스코 디퓨저를 증정하며, 상담 및 계약 시 웨딩 패키지 대폭 할인과 허니문 지원 등 파격적인 혜택이 준비되어 있습니다. 2026년 예신들이 선택한 인기 스튜디오 촬영권부터 예복, 예물, 혼수 가전까지 모든 과정에서 비용은 줄이고 퀄리티는 높인 맞춤형 솔루션을 제안합니다. 지금 바로 신청하고 예비 부부를 위한 특별한 선물을 모두 챙겨가세요.",
+      "summary_for_search": "2027년 1월 2일~3일, 전주 청담스토리 사옥에서 열리는 웨딩&혼수 박람회! 방문 상담 시 100% 사은품 증정 및 스드메 패키지 특가 혜택을 제공합니다. 전주 예비 부부라면 지금 바로 방문 예약하세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "2027년 전주 웨딩&혼수 박람회, 지금 예약하면 최대 혜택!",
+      "secondary_headline": "과장 광고에 속지 마세요. 진짜 압도적 스케일의 청담스토리가 제안하는 실속 있는 결혼 준비.",
+      "urgency_text": "선착순 조기 마감 예정, 이번 주말 단 2일간!",
+      "call_to_action_text": "무료 상담 신청하고 혜택받기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "현장 방문 상담 시 세스코 디퓨저 100% 증정"
+      ],
+      "contract_benefits": [
+        "웨딩 패키지 최대 할인 혜택",
+        "허니문 및 혼수 추가 할인",
+        "VVIP 프리미엄 웨딩 드레스 피팅 혜택"
+      ],
+      "special_events": [
+        "2027년 신상 웨딩 스튜디오 뉴샘플 공개",
+        "인기 웨딩홀 TOP 5 현장 비교",
+        "1:1 전문 웨딩 플래너 맞춤 컨설팅"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2027-01-02",
+        "end_date": "2027-01-03",
+        "display_date": "01월 02일(토) ~ 01월 03일(일)",
+        "original_display_date": "01월 02일(토) ~ 01월 03일(일)"
+      },
+      "location": {
+        "sido": "전북",
+        "sido_en": "jeonbuk",
+        "sigungu": "전주시",
+        "sigungu_en": "jeonju",
+        "address": "전북 전주시 완산구 홍산3길 11",
+        "venue": "청담스토리 사옥",
+        "parking_info": "별도 문의 필요",
+        "region_code": "jeolla"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "결혼 예정일"
+      ],
+      "gift_conditions": "현장 방문 상담 완료 고객 전원 증정",
+      "trust_indicators": [
+        "2026 예신 선정 인기 스튜디오 500여 개 보유",
+        "입증된 고객 후기 다수",
+        "1:1 맞춤형 웨딩 시스템 운영"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "청담스토리 웨딩&혼수 박람회",
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-03",
+        "location": {
+          "@type": "Place",
+          "name": "청담스토리 사옥",
+          "address": "전북 전주시"
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "제이웨딩 네트웍스",
+          "url": "https://ad.cpaad.co.kr/jwc02/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 방문 상담은 무료인가요?",
+          "answer": "네, 박람회 상담 및 관람은 모두 무료로 진행됩니다."
+        },
+        {
+          "question": "방문 사은품은 어떻게 받나요?",
+          "answer": "현장에서 웨딩 전문가와 상담을 완료하시는 모든 분께 100% 증정합니다."
+        },
+        {
+          "question": "주차 시설은 갖추어져 있나요?",
+          "answer": "행사장인 청담스토리 사옥 방문 시 주차 안내를 받으실 수 있습니다."
+        },
+        {
+          "question": "상담 시 무엇을 준비해야 하나요?",
+          "answer": "특별한 준비물은 없으나, 대략적인 결혼 예정일과 선호하는 스타일을 생각하고 오시면 더 구체적인 상담이 가능합니다."
+        },
+        {
+          "question": "입점 업체는 어떤 곳들이 있나요?",
+          "answer": "스튜디오, 드레스, 메이크업(스드메)을 비롯해 예복, 예물, 혼수 가전 등 웨딩 전반에 필요한 모든 업체가 입점해 있습니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "본 박람회는 결혼을 준비하는 전주 거주 예비 부부를 핵심 타겟으로 합니다. 이제 막 결혼 준비를 시작하여 무엇부터 해야 할지 막막한 예비 부부, 바쁜 직장 생활로 인해 스드메 패키지 비교가 어려운 커플, 거품 없는 합리적인 예산으로 고퀄리티 웨딩을 준비하고 싶은 신혼부부에게 최적화되어 있습니다. 결혼 준비 과정의 복잡한 절차를 1:1 전문가 상담을 통해 간소화하고, 현장에서만 제공되는 특별 할인 혜택으로 스마트한 결혼 준비를 돕습니다.",
+      "exhibitor_highlights": [
+        "스튜디오 500개 이상 브랜드",
+        "VVIP 프리미엄 웨딩 드레스샵",
+        "혼수 가전 브랜드",
+        "예물 및 남성 맞춤 예복"
+      ],
+      "comparison_hooks": [
+        "타 박람회 대비 1:1 맞춤형 웨딩플랜 제안",
+        "허위 광고 없는 실속 있는 패키지 구성",
+        "전주 지역 내 독보적인 웨딩업체 파트너십 구축"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "전주 웨딩박람회 일정",
+        "스드메 패키지 가격",
+        "결혼 준비 순서",
+        "전주 예식장 추천",
+        "웨딩박람회 방문 혜택",
+        "혼수 준비 리스트",
+        "전주 스튜디오 촬영 추천",
+        "웨딩 박람회 예약 방법",
+        "신혼부부 혼수 할인",
+        "전북 웨딩컨설팅"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "전주 웨딩 박람회 전체 일정",
+          "category": "jeonju_wed_event"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "예식장",
+        "웨딩홀",
+        "신혼여행",
+        "예복",
+        "예물",
+        "웨딩플래너",
+        "웨딩스튜디오",
+        "드레스투어"
+      ]
+    },
+    "social_meta": {
+      "og_title": "전주 청담스토리 웨딩&혼수 박람회",
+      "og_description": "1월 2일~3일, 전주 최대 규모 웨딩 박람회! 상담만 해도 100% 선물 증정.",
+      "hashtags": [
+        "#전주웨딩박람회",
+        "#전주결혼준비",
+        "#청담스토리",
+        "#전주스드메",
+        "#전북웨딩",
+        "#결혼박람회",
+        "#예신스타그램",
+        "#결혼준비시작",
+        "#전주웨딩홀",
+        "#신혼부부혜택"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/jwc02/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202507/6923e62565ab72369d5694a520a4d9e4_XIIeUi6HsaJYLoRiwaCPupaWtMcpwiu.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202507/6923e62565ab72369d5694a520a4d9e4_cKCbKOcDafWRf2th1ireK81EAx.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202507/6923e62565ab72369d5694a520a4d9e4_Z1tjrSIa9Rr12VG5.jpg"
+    },
+    "updated_at": "2026-12-21 13:04:06",
+    "revenue": 45000
   }
 ]
