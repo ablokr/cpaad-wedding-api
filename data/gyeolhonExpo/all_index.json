@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total_count": 123,
+    "total_count": 127,
     "region_count": 15,
     "district_count": 43,
-    "updated_at": "2026-12-22 13:30:34"
+    "updated_at": "2026-12-22 19:32:05"
   },
   "items": [
     {
@@ -1533,6 +1533,7 @@
       "revenue": 30000
     },
     {
+      "idx": 1653,
       "campaign_id": "banhanaH06",
       "gather_name": "울산 반하나 허니문 박람회",
       "display_date": "12월 26일(토) ~ 12월 27일(일)",
@@ -1541,7 +1542,8 @@
       "sigungu": "북구",
       "region_en": "ulsan",
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_lFQzDHixyzY9mnaetF3cFuUT.jpg",
-      "updated_at": "2026-12-21 20:11:33"
+      "updated_at": "2026-12-21 20:11:33",
+      "revenue": 30000
     },
     {
       "idx": 1525,
@@ -1607,6 +1609,58 @@
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_TXZcZCZn1SRL5YgOyZMKeftxQXBiaXQ.jpg",
       "updated_at": "2026-12-22 13:30:34",
       "revenue": 50000
+    },
+    {
+      "idx": 1097,
+      "campaign_id": "labelleellin01",
+      "gather_name": "수원 타임빌라스 웨딩박람회",
+      "display_date": "01월 02일(토) ~ 01월 03일(일)",
+      "venue": "LG베스트샵 특별행사장",
+      "sido": "경기",
+      "sigungu": "수원시",
+      "region_en": "gyeonggi",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_RcrVNhYMbgX3.jpg",
+      "updated_at": "2026-12-22 19:31:12",
+      "revenue": 30000
+    },
+    {
+      "idx": 1681,
+      "campaign_id": "weddingplus14",
+      "gather_name": "롯데백화점 안양평촌점 웨딩박람회",
+      "display_date": "01월 09일(토) ~ 01월 10일(일)",
+      "venue": "LG전자베스트샵 롯데백화점 평촌점 특별행사장",
+      "sido": "경기",
+      "sigungu": "안양시",
+      "region_en": "gyeonggi",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_HVR8wbi2IxrDKayVHNO98ePt.jpg",
+      "updated_at": "2026-12-22 19:31:36",
+      "revenue": 40000
+    },
+    {
+      "idx": 1100,
+      "campaign_id": "labelleellin02",
+      "gather_name": "수원 웨딩박람회",
+      "display_date": "01월 02일(토) ~ 01월 03일(일)",
+      "venue": "수원 결혼만들기 웨딩타운 전층",
+      "sido": "경기",
+      "sigungu": "수원시",
+      "region_en": "gyeonggi",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_YUs2Rylkb.jpg",
+      "updated_at": "2026-12-22 19:31:49",
+      "revenue": 30000
+    },
+    {
+      "idx": 946,
+      "campaign_id": "theBW01",
+      "gather_name": "광주 웨딩 페스타",
+      "display_date": "01월 01일(금) ~ 01월 03일(일)",
+      "venue": "더베스트웨딩컴퍼니 사옥",
+      "sido": "광주",
+      "sigungu": "동구",
+      "region_en": "gwangju",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_jp9WPxRjJhm7bgmAVDXhkZWIN5.jpg",
+      "updated_at": "2026-12-22 19:32:05",
+      "revenue": 30000
     }
   ]
 }
