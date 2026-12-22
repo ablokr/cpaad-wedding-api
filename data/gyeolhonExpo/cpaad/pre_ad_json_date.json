@@ -1,8 +1,8 @@
 {
   "description": "[배너] ad_mainvisual = 700x300, ad_thumbnail = 320x320, ad_thumbnail2 = 250x100 [지역] 서울 = capital, 경기도 = gyeonggi, 인천 = incheon, \t충청도 = chungcheong, 전라도 = jeolla, 강원도 = gangwon, 경상도 = gyeongsang, 부산 = busan, 제주 = jeju, 기타 = etc [정보] ad_url = 배너 클릭시 링크 URL (예 : //ad.cpaad.co.kr/광고아이디/홍보회원아이디), gather_name = 광고명, ad_info = 홍보문, ad_date = 행사일자, ad_location = 행사장소",
   "api_version": "1.0",
-  "last_updated": "2026-12-21T19:30:03Z",
-  "total_ad_count": 121,
+  "last_updated": "2026-12-22T13:30:03Z",
+  "total_ad_count": 123,
   "advertisements": {
     "wedingcrowd96": {
       "idx": 1692,
@@ -213,6 +213,7 @@
       "revenue": 35000
     },
     "howto01": {
+      "idx": 721,
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202507/892ab487ea3d4bc46f77994e7078533a_QhyZF2eifChkqKm6W9qqcY4.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202507/892ab487ea3d4bc46f77994e7078533a_MyFZlEtG7PWcpUuEefBcN4Pa.jpg",
       "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202507/892ab487ea3d4bc46f77994e7078533a_jPeBpRcaxMJGnlfcb8SWB8LK5t.jpg",
@@ -234,7 +235,8 @@
           "address": "서울 강남구 남부순환로 3104",
           "venue": "SETEC 2층 전시실"
         }
-      }
+      },
+      "revenue": 35000
     },
     "planon52": {
       "idx": 1608,
@@ -679,6 +681,7 @@
       "revenue": 30000
     },
     "wedingcrowd40": {
+      "idx": 1335,
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_DaVXD3KNA54rr.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202405/2337ea9ac0ebeb271ae4fe609b8d7149_OlwDijMUO9ef4Ieo3WWPfry.jpg",
       "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202312/2337ea9ac0ebeb271ae4fe609b8d7149_8ay871tFALaOAfSBiuMi9i1.jpg",
@@ -700,7 +703,8 @@
           "address": "경기 수원시 권선구 세화로134번길 37",
           "venue": "수원메쎄 특별행사장"
         }
-      }
+      },
+      "revenue": 30000
     },
     "wedingcrowd88": {
       "idx": 1655,
@@ -989,7 +993,6 @@
       "revenue": 30000
     },
     "wncowedding02": {
-      "idx": 1537,
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_wkoIHrzPGHkncQZyx9ju3hjN9URA4.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_Zx6ce3PrGLegmrhF.jpg",
       "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202411/2337ea9ac0ebeb271ae4fe609b8d7149_Bq2KGeWx.jpg",
@@ -1011,8 +1014,7 @@
           "address": "경기 화성시 동탄역로 160",
           "venue": "롯데백화점 동탄점 6층 특별행사장"
         }
-      },
-      "revenue": 30000
+      }
     },
     "withyouwedding34": {
       "idx": 1456,
@@ -1119,6 +1121,7 @@
       "revenue": 30000
     },
     "withyouwedding12": {
+      "idx": 1189,
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_gkbbSqjCmBKgg2kipg.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_QHgkMK21aKHQQtTP7g4.jpg",
       "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_GtaGWK35h3pqx1Xofx.jpg",
@@ -1140,7 +1143,8 @@
           "address": "경기 안산시 상록구 광덕1로 342",
           "venue": "삼성스토어 안산고잔점 특별행사장"
         }
-      }
+      },
+      "revenue": 30000
     },
     "revewedding02": {
       "idx": 1377,
@@ -1246,6 +1250,32 @@
       },
       "revenue": 30000
     },
+    "revewedding03": {
+      "idx": 1378,
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_umyXbeH1ek1X1fms1B.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_ehjTQWr6q8adPr62K4EChrgIyQRWj.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_ePAgkQQXs.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/revewedding03/",
+      "region": "gyeonggi",
+      "gather_name": "동탄 웨딩박람회",
+      "ad_info": "레브웨딩, 최고의 혜택과 안심보장제도 동탄 최대규모 웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 16일(토) ~ 01월 17일(일)",
+      "ad_location": "경기 화성시 동탄역로 160 롯데백화점 동탄점 6층||(오산동 1089)||LG전자베스트샵 롯데동탄점",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17",
+      "preprocessed": {
+        "location": {
+          "sido": "경기",
+          "sido_en": "gyeonggi",
+          "sigungu": "화성시",
+          "sigungu_en": "hwaseong",
+          "address": "경기 화성시 동탄역로 160 롯데백화점 동탄점 6층",
+          "venue": "LG전자베스트샵 롯데동탄점"
+        }
+      },
+      "revenue": 50000
+    },
     "reveweddingH02": {
       "idx": 1548,
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_b98pXt7dPXZrDN9ZYk8NPC.jpg",
@@ -1268,6 +1298,32 @@
           "sigungu_en": "suwon",
           "address": "경기 수원시 영통구 광교중앙로 140",
           "venue": "수원컨벤션센터 1층 특별행사장"
+        }
+      },
+      "revenue": 50000
+    },
+    "reveweddingH03": {
+      "idx": 1554,
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_8cJ7SXyqUQNz5glWVrxuXc96A.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_TXZcZCZn1SRL5YgOyZMKeftxQXBiaXQ.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_B3DRDHTIJ9.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/reveweddingH03/",
+      "region": "gyeonggi",
+      "gather_name": "동탄 신혼여행&혼수박람회",
+      "ad_info": "최고의 혜택과 안심보장제도 동탄 최대규모 신혼여행&혼수박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 16일(토) ~ 01월 17일(일)",
+      "ad_location": "경기 화성시 동탄역로 160 롯데백화점 동탄점 6층||(오산동 1089)||LG전자베스트샵 롯데동탄점",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17",
+      "preprocessed": {
+        "location": {
+          "sido": "경기",
+          "sido_en": "gyeonggi",
+          "sigungu": "화성시",
+          "sigungu_en": "hwaseong",
+          "address": "경기 화성시 동탄역로 160 롯데백화점 동탄점 6층",
+          "venue": "LG전자베스트샵 롯데동탄점"
         }
       },
       "revenue": 50000
@@ -1559,7 +1615,6 @@
       "revenue": 30000
     },
     "wwedding05": {
-      "idx": 1228,
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202401/2337ea9ac0ebeb271ae4fe609b8d7149_3I8IHYsGmC4rHCN.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202401/2337ea9ac0ebeb271ae4fe609b8d7149_5S4eEh6EMVpsWZ9UiX2AkkIneGQ1.jpg",
       "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202401/2337ea9ac0ebeb271ae4fe609b8d7149_kGekdZ3e3O528ArOvV7R.jpg",
@@ -1581,8 +1636,7 @@
           "address": "부산광역시 부산진구 자유평화로 11",
           "venue": "W웨딩시티"
         }
-      },
-      "revenue": 30000
+      }
     },
     "wwedding_mbexco01": {
       "idx": 1332,
@@ -2879,6 +2933,7 @@
       }
     },
     "paranfair03": {
+      "idx": 1525,
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_a3WHfM5pd.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_GQ6qeCJITpjv4XSB.jpg",
       "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_fujU2wiYeGAPcQjhqupScR4X.jpg",
@@ -2900,7 +2955,8 @@
           "address": "경남 김해시 김해대로 2294",
           "venue": "LG전자베스트샵 김해본점"
         }
-      }
+      },
+      "revenue": 30000
     },
     "laelwedding02": {
       "idx": 1272,
@@ -2955,7 +3011,6 @@
       "revenue": 35000
     },
     "laelwedding05": {
-      "idx": 1371,
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_ChZiaRPgBwPpFGBe5qAuVQ7y7.jpg",
       "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_KmVLjgYb.jpg",
       "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_MxOctRk6oujtCa4h8YrfMjEgGrA5gmj.jpg",
@@ -2977,8 +3032,7 @@
           "address": "제주특별자치도 제주시 노연로 80",
           "venue": "메종글래드 제주 특별행사장"
         }
-      },
-      "revenue": 30000
+      }
     },
     "atelierbella01": {
       "idx": 1865,
