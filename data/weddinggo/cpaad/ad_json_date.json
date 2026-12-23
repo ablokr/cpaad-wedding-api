@@ -1,8 +1,8 @@
 {
   "description": "[배너] ad_mainvisual = 700x300, ad_thumbnail = 320x320, ad_thumbnail2 = 250x100 [지역] 서울 = capital, 경기도 = gyeonggi, 인천 = incheon, \t충청도 = chungcheong, 전라도 = jeolla, 강원도 = gangwon, 경상도 = gyeongsang, 부산 = busan, 제주 = jeju, 기타 = etc [정보] ad_url = 배너 클릭시 링크 URL (예 : //ad.cpaad.co.kr/광고아이디/홍보회원아이디), gather_name = 광고명, ad_info = 홍보문, ad_date = 행사일자, ad_location = 행사장소",
   "api_version": "1.0",
-  "last_updated": "2026-12-23T16:00:03Z",
-  "total_ad_count": 130,
+  "last_updated": "2026-12-23T19:00:03Z",
+  "total_ad_count": 131,
   "advertisements": {
     "wedingcrowd96": {
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202510/568762912459e51e2cbac9155f241418_pilk1CYdSRDcGIJbxCkcwscE.jpg",
@@ -1667,6 +1667,20 @@
       "ad_year": "2027",
       "ad_date": "01월 09일(토) ~ 01월 10일(일)",
       "ad_location": "대구 북구 유통단지로 80||(산격동 1674)||인터불고엑스코",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10"
+    },
+    "wwedding20": {
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_vRsZFZz3YVMUbSwlLSS5qPfZYCToKup.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_yGshDewWUQbsSHd7g.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_A3rJiZaRcDeZ2iNETSg7kLWTfSYkhyO.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wwedding20/",
+      "region": "gyeongsang",
+      "gather_name": "울산 현대백화점 W웨딩박람회",
+      "ad_info": "최대규모, 최고의 서비스, 명품웨딩박람회",
+      "ad_year": "2027",
+      "ad_date": "01월 09일(토) ~ 01월 10일(일)",
+      "ad_location": "울산 남구 삼산로 261||(삼산동 1521-1)||현대백화점 울산점 F12 특별행사장",
       "start_date": "2027-01-09",
       "end_date": "2027-01-10"
     },
