@@ -1,0 +1,208 @@
+{
+  "campaign_id": "wwedding20",
+  "gather_name": "울산 현대백화점 W웨딩박람회",
+  "organizer_name": "더리본 주식회사",
+  "seo_metadata": {
+    "title": "울산 현대백화점 W웨딩박람회 | 결혼 준비 혜택 및 스드메 정보",
+    "meta_description": "울산 현대백화점 W웨딩박람회에서 스드메, 혼수, 예물까지 한 번에 준비하세요. 사전등록 시 상담 혜택과 다양한 계약 이벤트가 제공됩니다. 지금 바로 결혼 준비를 시작해보세요.",
+    "keywords": [
+      "울산웨딩박람회",
+      "현대백화점울산점박람회",
+      "울산결혼준비",
+      "W웨딩박람회",
+      "울산스드메",
+      "울산웨딩홀",
+      "울산혼수",
+      "울산예물",
+      "울산예복",
+      "울산허니문"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 막막함을 느끼고 계신 예비부부라면, 울산 현대백화점에서 열리는 W웨딩박람회를 주목해 보세요. 예식장부터 스드메, 혼수까지 결혼 준비의 전 과정을 한자리에서 비교하고 전문가의 상담을 받을 수 있습니다.",
+    "benefits_description": "이번 박람회는 방문해주시는 예비부부를 위해 다양한 상담 혜택을 마련했습니다. 분야별 전문가와의 1:1 맞춤 상담을 통해 두 분의 예산과 취향에 맞는 구성을 제안받으실 수 있으며, 현장 계약 시 제공되는 특별 이벤트와 추가 혜택을 통해 합리적인 결혼 준비가 가능합니다. 구체적인 경품 수량이나 계약 조건은 상담 시 안내받으실 수 있으니, 궁금한 점은 현장에서 주최 측에 확인해 보세요.",
+    "summary_for_search": "울산 현대백화점 W웨딩박람회(01/09~01/10)에서 스드메, 웨딩홀, 혼수 상담을 받아보세요. 예비부부를 위한 전문가 1:1 상담과 다양한 계약 혜택이 기다리고 있습니다."
+  },
+  "marketing_hooks": {
+    "primary_headline": "울산·경주 최대 규모 W웨딩박람회, 특별한 혜택을 확인하세요",
+    "secondary_headline": "현대백화점 울산점에서 만나는 웨딩의 모든 것, 전문가와 함께하는 1:1 맞춤 상담",
+    "urgency_text": "온라인 사전등록 시 상담 혜택 제공",
+    "call_to_action_text": "지금 사전등록하고 혜택받기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "현장 전문가 1:1 웨딩 상담 제공",
+      "분야별 웨딩 정보 및 혜택 안내"
+    ],
+    "contract_benefits": [
+      "스드메 패키지 계약 시 혜택",
+      "예물·예복·한복·허니문·가전 계약 이벤트",
+      "LG전자 가전 특가 및 할인"
+    ],
+    "special_events": [
+      "웨딩홀 추천 및 상담",
+      "인기 스튜디오 업체 전시",
+      "시즌 웨딩 드레스 특별전"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "display_date": "01월 09일(토) ~ 01월 10일(일)",
+      "original_display_date": "01월 09일(토) ~ 01월 10일(일)"
+    },
+    "location": {
+      "sido": "울산",
+      "sido_en": "ulsan",
+      "sigungu": "남구",
+      "sigungu_en": "nam",
+      "address": "울산 남구 삼산로 261",
+      "venue": "현대백화점 울산점 F12 특별행사장",
+      "parking_info": "대중교통 이용 권장 또는 현장 문의",
+      "region_code": "gyeongsang"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "신랑 성함",
+      "신부 성함",
+      "연락처",
+      "예식 예정일"
+    ],
+    "gift_conditions": "온라인 사전등록 후 현장 방문 및 상담 시 혜택 제공 (상세 조건은 상담 시 확인)",
+    "trust_indicators": [
+      "W웨딩 브랜드의 20년 노하우",
+      "울산·경주 최대 규모 박람회",
+      "분야별 전문 업체 다수 입점"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "울산 현대백화점 W웨딩박람회",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-10",
+      "location": {
+        "@type": "Place",
+        "name": "현대백화점 울산점 F12 특별행사장",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "울산 남구 삼산로 261",
+          "addressLocality": "울산 남구",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "더리본 주식회사",
+        "url": "https://ad.cpaad.co.kr/wwedding20/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 사전등록은 꼭 해야 하나요?",
+        "answer": "원활한 상담과 방문 혜택 확인을 위해 온라인 사전등록을 권장합니다."
+      },
+      {
+        "question": "스드메 패키지는 어떻게 구성되나요?",
+        "answer": "박람회장에 입점된 다양한 스튜디오, 드레스, 메이크업 업체를 비교하여 두 분의 취향에 맞게 맞춤형 패키지로 구성할 수 있습니다."
+      },
+      {
+        "question": "상담 시간은 얼마나 걸리나요?",
+        "answer": "상담 항목에 따라 다르지만 보통 1시간에서 2시간 정도 소요됩니다. 여유 있게 방문하시는 것을 추천합니다."
+      },
+      {
+        "question": "혼수와 예물도 박람회에서 한 번에 준비할 수 있나요?",
+        "answer": "네, 가전, 가구, 예물, 예복 등 결혼 준비에 필요한 혼수 업체가 박람회에 함께 참여하여 상담을 받으실 수 있습니다."
+      },
+      {
+        "question": "계약은 당일에 바로 해야 하나요?",
+        "answer": "상담 후 충분히 고민하신 뒤 결정하셔도 됩니다. 박람회 혜택은 현장 상담 시 안내받으실 수 있습니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼 날짜를 잡고 막연한 준비 과정에 고민 중인 울산 지역 예비부부, 효율적으로 스드메 업체를 비교하고 싶은 커플, 결혼 준비 예산을 체계적으로 세우고 싶은 분들께 권장합니다. 특히 웨딩홀 투어, 스튜디오 촬영, 예물·예복 등 결혼 준비의 모든 항목을 한 곳에서 해결하고 전문가의 조언이 필요한 분들에게 적합한 행사입니다.",
+    "exhibitor_highlights": [
+      "웨딩홀 제휴 업체",
+      "인기 스튜디오",
+      "웨딩 드레스 샵",
+      "예물·예복 브랜드",
+      "허니문 여행사",
+      "가전·가구 브랜드"
+    ],
+    "comparison_hooks": [
+      "울산·경주 지역 최대 규모의 웨딩 브랜드 참여",
+      "현대백화점 내부 행사로 높은 접근성과 신뢰도 확보",
+      "분야별 전문 상담사를 통한 1:1 맞춤형 플래닝"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "웨딩박람회 준비물",
+      "스드메 평균 비용",
+      "결혼 준비 순서",
+      "웨딩홀 투어 팁",
+      "웨딩박람회 사은품",
+      "울산 웨딩홀 추천",
+      "결혼 예물 고르는 법",
+      "신혼여행 예약 시기",
+      "가전 구매 타이밍",
+      "스드메 업체 비교"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "울산 웨딩홀 리스트",
+        "category": "wedding_venue"
+      },
+      {
+        "anchor": "스드메 패키지 구성 확인",
+        "category": "st_dr_me"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "부케",
+      "혼수가전",
+      "신혼여행",
+      "웨딩드레스",
+      "맞춤정장",
+      "결혼박람회"
+    ]
+  },
+  "social_meta": {
+    "og_title": "울산 현대백화점 W웨딩박람회 개최",
+    "og_description": "예비부부를 위한 결혼 준비의 모든 것! 현대백화점에서 열리는 울산 최대 웨딩박람회에서 혜택을 확인하세요.",
+    "hashtags": [
+      "#울산웨딩박람회",
+      "#울산결혼준비",
+      "#현대백화점울산점",
+      "#W웨딩",
+      "#울산스드메",
+      "#예신예랑",
+      "#결혼준비",
+      "#울산웨딩홀",
+      "#울산웨딩",
+      "#웨딩박람회"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/wwedding20/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_vRsZFZz3YVMUbSwlLSS5qPfZYCToKup.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_yGshDewWUQbsSHd7g.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_A3rJiZaRcDeZ2iNETSg7kLWTfSYkhyO.jpg"
+  },
+  "updated_at": "2026-12-23 20:00:34"
+}
