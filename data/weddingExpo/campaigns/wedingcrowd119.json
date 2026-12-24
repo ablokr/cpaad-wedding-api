@@ -1,0 +1,212 @@
+{
+  "idx": 1888,
+  "campaign_id": "wedingcrowd119",
+  "gather_name": "수원 스타필드 웨딩박람회",
+  "organizer_name": "웨딩크라우드",
+  "seo_metadata": {
+    "title": "수원 스타필드 웨딩박람회 | 결혼 준비 혜택 및 무료 초대권",
+    "meta_description": "수원 스타필드에서 열리는 대규모 웨딩박람회! 스드메 패키지, 혼수, 예물, 신혼여행까지 한곳에서 비교하고 풍성한 계약 혜택과 상담 선물을 받아보세요.",
+    "keywords": [
+      "수원 웨딩박람회",
+      "스타필드 수원 웨딩",
+      "결혼 준비",
+      "스드메 패키지",
+      "수원 웨딩홀",
+      "신혼여행 박람회",
+      "예물 예복",
+      "웨딩 다이어리",
+      "결혼 박람회 혜택",
+      "수원 예식장"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 시작, 어디서부터 어떻게 해야 할지 막막하신가요? 수원 스타필드에서 개최되는 이번 웨딩박람회는 복잡한 결혼 과정을 한자리에서 효율적으로 해결할 수 있는 최적의 기회입니다.",
+    "benefits_description": "이번 박람회는 방문만 해도 스타벅스 기프트 카드와 웨딩홀 대관료 할인 혜택을 제공하며, 스드메 상담 시 추가 사은품을 드립니다. 현장 계약 고객에게는 에어프라이어와 웨딩 다이어리 등 실속 있는 선물을 증정하고, 캐스퍼 자동차 등 푸짐한 경품 추첨 기회까지 드립니다. 꼼꼼한 비교가 필요한 결혼 준비, 전문가와 함께하는 상담을 통해 현명하고 알뜰한 예식을 준비해보세요.",
+    "summary_for_search": "수원 스타필드 웨딩박람회(01/09~01/10)에서 스드메, 혼수, 신혼여행 등 결혼 준비를 한 번에 해결하세요. 사전 등록 시 무료 상담 및 풍성한 사은품 혜택을 제공합니다."
+  },
+  "marketing_hooks": {
+    "primary_headline": "수원 스타필드 웨딩박람회, 지금 무료 참가 신청하세요!",
+    "secondary_headline": "스드메부터 신혼여행, 재무 설계까지 결혼 준비의 모든 것을 한눈에 비교하고 혜택도 챙기세요.",
+    "urgency_text": "한정된 인원, 사전 등록 필수",
+    "call_to_action_text": "무료 참가 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "스타벅스 기프트 카드 증정",
+      "웨딩홀 대관료 할인 쿠폰",
+      "참가자 전원 사은품 증정"
+    ],
+    "contract_benefits": [
+      "계약자 대상 캐스퍼 자동차 경품 추첨",
+      "웨딩(스드메)+혼수 계약 시 에어프라이어 증정",
+      "웨딩 다이어리 및 추가 사은품 증정",
+      "가전 구매 시 추가 사은품"
+    ],
+    "special_events": [
+      "허니문 최저가 직행",
+      "스드메 패키지 특가전",
+      "신혼부부 재무 설계 컨설팅"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "display_date": "01월 09일(토) ~ 01월 10일(일)",
+      "original_display_date": "01월 09일(토) ~ 01월 10일(일)"
+    },
+    "location": {
+      "sido": "경기",
+      "sido_en": "gyeonggi",
+      "sigungu": "수원시",
+      "sigungu_en": "suwon",
+      "address": "경기 수원시 장안구 수성로 175 6층",
+      "venue": "한샘 스타필드수원점",
+      "parking_info": "대중교통 이용 권장 또는 현장 문의",
+      "region_code": "gyeonggi"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "예식 예정일"
+    ],
+    "gift_conditions": "상담 완료 후 사은품 증정, 계약 시 혜택 적용",
+    "trust_indicators": [
+      "공식 웨딩박람회 운영",
+      "검증된 브랜드 업체 참여",
+      "1:1 맞춤형 웨딩 컨설팅"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "수원 스타필드 웨딩박람회",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-10",
+      "location": {
+        "@type": "Place",
+        "name": "한샘 스타필드수원점",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "스타필드 수원",
+          "addressLocality": "경기 수원시",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "웨딩크라우드",
+        "url": "https://ad.cpaad.co.kr/wedingcrowd119/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 참가비가 있나요?",
+        "answer": "무료로 참가 가능하며, 사전에 참가 신청을 완료하셔야 원활한 상담이 가능합니다."
+      },
+      {
+        "question": "어떤 업체들이 참여하나요?",
+        "answer": "스드메 패키지, 웨딩홀, 허니문, 혼수, 예물, 예복 등 결혼 준비에 필요한 전 카테고리의 브랜드가 참여합니다."
+      },
+      {
+        "question": "사은품은 어떻게 받나요?",
+        "answer": "현장 방문 및 상담 완료 시 지급되며, 계약 사은품은 현장에서 계약 체결 후 수령 가능합니다."
+      },
+      {
+        "question": "예약 없이 현장 방문해도 되나요?",
+        "answer": "사전 등록을 권장합니다. 현장 방문 시 대기 시간이 길어질 수 있으므로 예약을 통해 상담 시간을 확보하는 것이 좋습니다."
+      },
+      {
+        "question": "결혼 준비가 처음인데 상담이 가능할까요?",
+        "answer": "전문 웨딩 플래너가 1:1로 맞춤형 상담을 진행하므로 예산과 취향에 맞는 준비 과정을 안내받으실 수 있습니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞두고 막연함과 설렘을 동시에 느끼는 예비부부를 대상으로 합니다. 특히 스드메 견적 비교가 어렵거나 웨딩홀 섭외에 어려움을 겪는 커플, 효율적으로 혼수와 신혼여행을 준비하고 싶은 분들에게 전문적인 정보를 제공합니다. 결혼 준비 6개월~1년 전의 예비부부가 본인의 예산에 맞는 합리적인 선택을 할 수 있도록 돕는 실용적인 가이드를 담고 있습니다.",
+    "exhibitor_highlights": [
+      "웨딩 스튜디오·드레스·메이크업(스드메)",
+      "수원 지역 웨딩홀",
+      "허니문 여행사",
+      "예물 및 명품 주얼리",
+      "맞춤 정장 브랜드",
+      "혼수 및 가전",
+      "신혼부부 재무 설계"
+    ],
+    "comparison_hooks": [
+      "현장에서 스드메 패키지 실시간 가격 비교 가능",
+      "전문 웨딩 플래너와의 1:1 맞춤 컨설팅 보장",
+      "대형 쇼핑몰 내 입점으로 혼수 쇼핑과 웨딩 상담을 한곳에서 해결"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "웨딩박람회 준비물",
+      "수원 웨딩홀 추천",
+      "스드메 견적 비교",
+      "결혼 박람회 혜택",
+      "신혼여행지 추천",
+      "웨딩 예복 비용",
+      "혼수 가전 할인",
+      "웨딩 플래너 상담 예약",
+      "결혼식 예산 짜기",
+      "웨딩박람회 방문 팁"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "수원 웨딩홀 전체 리스트",
+        "category": "suwon_wedding"
+      },
+      {
+        "anchor": "결혼 준비 체크리스트 보기",
+        "category": "wedding_guide"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "부케",
+      "혼수가전",
+      "신혼여행",
+      "웨딩드레스",
+      "상견례",
+      "예물"
+    ]
+  },
+  "social_meta": {
+    "og_title": "수원 스타필드 웨딩박람회 | 결혼 준비 필수 혜택",
+    "og_description": "결혼 준비, 박람회에서 한 번에 해결하세요! 상담 시 스타벅스 카드 증정 및 계약 시 푸짐한 사은품까지, 예비부부라면 꼭 확인하세요.",
+    "hashtags": [
+      "#수원웨딩박람회",
+      "#스타필드수원",
+      "#결혼준비",
+      "#수원웨딩홀",
+      "#스드메",
+      "#예신예랑",
+      "#웨딩박람회혜택",
+      "#결혼준비시작",
+      "#예비부부",
+      "#수원결혼"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/wedingcrowd119/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_GpeWk6AhqXeKokPMTnklJ.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_S3rSPbB6cuyK.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_atqiikbe.jpg"
+  },
+  "updated_at": "2026-12-24 14:04:34",
+  "revenue": 30000
+}
