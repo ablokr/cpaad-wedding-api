@@ -1,0 +1,205 @@
+{
+  "idx": 1892,
+  "campaign_id": "tripkoreawed01",
+  "gather_name": "다이렉트 효성웨딩페어",
+  "organizer_name": "아트리움",
+  "seo_metadata": {
+    "title": "다이렉트 효성웨딩페어 | 서울 롯데호텔 월드 1월 웨딩 박람회",
+    "meta_description": "2027년 1월 2일~3일, 롯데호텔 월드에서 열리는 다이렉트 효성웨딩페어! 스드메 최대 혜택 보장과 혼수, 허니문까지 예비부부를 위한 실속 있는 상담을 지금 확인하세요.",
+    "keywords": [
+      "서울웨딩박람회",
+      "롯데호텔웨딩페어",
+      "다이렉트결혼준비",
+      "스드메견적",
+      "웨딩박람회일정",
+      "결혼준비꿀팁",
+      "웨딩홀추천",
+      "허니문할인",
+      "스드메패키지",
+      "송파웨딩박람회"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 첫걸음을 고민 중인 예비부부라면, 서울 롯데호텔 월드에서 열리는 다이렉트 효성웨딩페어에 주목해 보세요. 복잡한 결혼 준비 과정을 한자리에서 명쾌하게 해결할 수 있도록 스드메부터 혼수, 허니문까지 폭넓은 정보를 제공합니다.",
+    "benefits_description": "이번 페어에서는 스드메 최대 혜택 보장과 함께 현장 방문객을 위한 다양한 선물이 준비되어 있습니다. 상담 과정에서 각 업체의 패키지 포함 내역을 꼼꼼히 비교할 수 있으며, 웨딩홀과 허니문 상품에 대한 실질적인 할인 혜택도 확인 가능합니다. 특히 예산에 맞춘 합리적인 구성을 찾고 있다면, 상담을 통해 불필요한 추가 비용을 줄이고 두 분에게 꼭 필요한 항목 위주로 준비할 수 있는 좋은 기회가 될 것입니다. 상담 시 제공되는 프로모션 적용 조건은 행사장에서 꼭 확인하시길 바랍니다.",
+    "summary_for_search": "2027년 1월 2일~3일, 롯데호텔 월드 3층 펄룸에서 진행되는 다이렉트 효성웨딩페어. 스드메 패키지, 웨딩홀, 허니문 상담 및 현장 계약 혜택을 제공합니다."
+  },
+  "marketing_hooks": {
+    "primary_headline": "결혼 준비, 지금 시작해도 될까? 스드메 최대 혜택 보장!",
+    "secondary_headline": "합리적인 예산을 위한 다이렉트 효성웨딩페어, 롯데호텔 월드에서 만나요.",
+    "urgency_text": "1월 2일~3일, 단 이틀간 진행되는 특별한 웨딩 혜택을 놓치지 마세요.",
+    "call_to_action_text": "무료 상담 신청하고 혜택받기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "현장 방문 상담 시 제공되는 웨딩 관련 경품 이벤트"
+    ],
+    "contract_benefits": [
+      "스드메 최대 혜택 보장",
+      "드레스 피팅 무료 제공",
+      "메이크업 업그레이드",
+      "웨딩홀 및 허니문 특별 할인 패키지"
+    ],
+    "special_events": [
+      "스드메 TOP 10 패키지 비교 상담",
+      "1:1 맞춤형 결혼 준비 컨설팅"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "display_date": "01월 02일(토) ~ 01월 03일(일)",
+      "original_display_date": "01월 02일(토) ~ 01월 03일(일)"
+    },
+    "location": {
+      "sido": "서울",
+      "sido_en": "seoul",
+      "sigungu": "송파구",
+      "sigungu_en": "songpa",
+      "address": "서울 송파구 올림픽로 240",
+      "venue": "롯데호텔 월드 3층 펄룸",
+      "parking_info": "대중교통 이용 권장 또는 현장 문의",
+      "region_code": "capital"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "예식 예정일"
+    ],
+    "gift_conditions": "현장 방문 및 상담 완료 시 제공되며, 상세 조건은 현장 안내 데스크에서 확인 가능합니다.",
+    "trust_indicators": [
+      "다이렉트 결혼준비 주최",
+      "호텔에서 진행되는 신뢰도 높은 박람회",
+      "스드메 TOP 10 브랜드 엄선"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "다이렉트 효성웨딩페어",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "location": {
+        "@type": "Place",
+        "name": "롯데호텔 월드",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "3층 펄룸",
+          "addressLocality": "서울 송파구",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "아트리움",
+        "url": "https://ad.cpaad.co.kr/tripkoreawed01/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 신청은 어떻게 하나요?",
+        "answer": "온라인 사전 등록을 통해 예식 예정일과 기본 정보를 기재하면 상담 신청이 가능합니다."
+      },
+      {
+        "question": "스드메 비용은 어떻게 확인할 수 있나요?",
+        "answer": "행사장에 전시된 TOP 10 패키지 정보를 확인하거나 1:1 상담을 통해 맞춤형 견적을 받아보실 수 있습니다."
+      },
+      {
+        "question": "상담 시 무엇을 준비해야 하나요?",
+        "answer": "예식 희망 지역과 대략적인 예산, 선호하는 스타일을 미리 의논하고 오시면 상담이 더욱 수월합니다."
+      },
+      {
+        "question": "주차가 가능한가요?",
+        "answer": "자료에서 주차 여부는 확인되지 않으므로 주최 측이나 호텔 안내를 통해 미리 확인해 주세요."
+      },
+      {
+        "question": "현장 계약 혜택이 별도로 있나요?",
+        "answer": "네, 당일 계약 시 패키지 업그레이드나 추가 할인 등의 혜택이 적용될 수 있으며 상세 내용은 상담 시 문의 바랍니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞두고 막막함을 느끼는 예비부부, 효율적인 비용으로 스드메를 준비하고 싶은 커플을 대상으로 합니다. 특히 결혼 준비 6개월 이내의 신혼부부라면 예식장부터 예물, 혼수, 허니문까지 한곳에서 비교하고 싶어 하는 니즈가 강합니다. 웨딩홀 검색부터 복잡한 스드메 패키지 구성 차이를 알고 싶은 분, 합리적인 소비를 지향하는 신랑 신부님께 전문적인 컨설팅과 다양한 비교 자료를 제공합니다.",
+    "exhibitor_highlights": [
+      "스드메 스튜디오/드레스/메이크업 업체",
+      "예식장(웨딩홀) 상담",
+      "허니문 여행사",
+      "예물 및 예복 브랜드"
+    ],
+    "comparison_hooks": [
+      "스드메 구성과 포함 항목을 투명하게 공개하여 비교 가능",
+      "전문 컨설턴트와의 1:1 맞춤형 예산 상담",
+      "호텔 행사장에서 진행되는 쾌적하고 신뢰도 높은 상담 환경"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "웨딩박람회 방문 혜택",
+      "결혼 준비 순서 체크리스트",
+      "스드메 업체 고르는 법",
+      "웨딩홀 투어 팁",
+      "결혼 비용 예산표",
+      "웨딩박람회 예약 안 하면?",
+      "다이렉트 웨딩박람회 후기",
+      "혼수 준비 시기",
+      "허니문 여행 패키지 비교",
+      "결혼 준비 박람회 주의사항"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "서울 웨딩박람회 일정 전체보기",
+        "category": "wedding_events"
+      },
+      {
+        "anchor": "신혼부부 맞춤 가전/혼수 가이드",
+        "category": "home_appliances"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "부케",
+      "예복",
+      "허니문",
+      "결혼준비",
+      "웨딩컨설팅",
+      "신혼여행"
+    ]
+  },
+  "social_meta": {
+    "og_title": "다이렉트 효성웨딩페어 | 스드메 혜택 가득",
+    "og_description": "서울 롯데호텔 월드에서 열리는 특별한 웨딩페어! 방문하고 상담받으며 행복한 결혼 준비를 시작하세요.",
+    "hashtags": [
+      "#다이렉트웨딩",
+      "#효성웨딩페어",
+      "#서울웨딩박람회",
+      "#결혼준비",
+      "#스드메추천",
+      "#예비부부",
+      "#롯데호텔월드",
+      "#웨딩박람회혜택",
+      "#혼수준비",
+      "#웨딩홀상담"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/tripkoreawed01/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_O8JbMmmR5ihvNh6x1T1L8rfs93.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_vgLQkXoYOHbHenKjgIfAod42Bp9V.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_1eIOEnODh.jpg"
+  },
+  "updated_at": "2026-12-28 14:00:38",
+  "revenue": 40000
+}

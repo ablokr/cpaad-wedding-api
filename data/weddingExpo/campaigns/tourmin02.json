@@ -1,0 +1,202 @@
+{
+  "campaign_id": "tourmin02",
+  "gather_name": "제주 투어민 허니문 박람회",
+  "organizer_name": "투어민 제주",
+  "seo_metadata": {
+    "title": "제주 투어민 허니문 박람회 | 신혼여행 상담 및 계약 혜택 안내",
+    "meta_description": "제주 예비부부를 위한 투어민 허니문 박람회. 1월 16일~17일 개최. 전문 상담을 통한 신혼여행 상품 비교와 현장 계약 혜택을 확인하세요.",
+    "keywords": [
+      "제주허니문박람회",
+      "제주웨딩박람회",
+      "제주신혼여행",
+      "투어민",
+      "너랑같이제주",
+      "허니문상담",
+      "신혼여행패키지",
+      "제주결혼준비",
+      "해외신혼여행",
+      "허니문혜택"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 설렘만큼 중요한 것이 바로 둘만의 추억을 쌓을 신혼여행 계획입니다. 아직 허니문 목적지나 일정을 정하지 못하셨다면, 제주에서 열리는 투어민 허니문 박람회를 통해 맞춤형 여행 설계를 시작해 보세요.",
+    "benefits_description": "이번 박람회에서는 상담과 계약에 따른 풍성한 선물을 준비했습니다. 방문만으로도 캐리어 증정, 면세점 선불카드, 백화점 상품권 등 실속 있는 혜택을 기대할 수 있으며, 1:1 맞춤 상담을 통해 복잡한 여행지 정보를 쉽고 명확하게 비교할 수 있습니다. 상담 혜택과 계약 축하 혜택의 구체적인 조건은 현장에서 전문가와 함께 확인하여 두 분의 여행에 최적화된 구성을 제안받아 보세요.",
+    "summary_for_search": "1월 16일부터 17일까지 너랑같이제주 본점에서 투어민 허니문 박람회가 열립니다. 신혼여행 상담 및 계약 혜택을 제공하니 제주 예비부부라면 지금 무료 초대권을 신청하세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "제주 투어민 허니문 박람회, 둘만의 소중한 여행을 준비하세요",
+    "secondary_headline": "1:1 맞춤 상담부터 실속 있는 계약 혜택까지, 예비부부를 위한 허니문 전문 상담",
+    "urgency_text": "1월 16일 - 17일, 딱 이틀간만 진행되는 상담 기회",
+    "call_to_action_text": "무료 초대권 신청하고 혜택 받기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "현장 상담 시 캐리어 증정",
+      "선착순 및 상담 고객 대상 면세점 선불카드",
+      "계약 시 백화점 상품권 증정"
+    ],
+    "contract_benefits": [
+      "허니문 전문 1:1 맞춤 상담",
+      "계약 축하 혜택 제공",
+      "허니문 리조트 프로모션 특전"
+    ],
+    "special_events": [
+      "허니문 여행지 1:1 전문 상담",
+      "지역별 맞춤 여행 코스 추천"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17",
+      "display_date": "01월 16일(토) ~ 01월 17일(일)",
+      "original_display_date": "01월 16일(토) ~ 01월 17일(일)"
+    },
+    "location": {
+      "sido": "제주",
+      "sido_en": "jeju",
+      "sigungu": "제주시",
+      "sigungu_en": "jeju",
+      "address": "제주특별자치도 제주시 신성마을길 63 1층",
+      "venue": "너랑같이제주 본점",
+      "parking_info": "대중교통 이용 권장 또는 현장 문의",
+      "region_code": "jeju"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "성별",
+      "연락처",
+      "결혼예정일",
+      "방문예정일"
+    ],
+    "gift_conditions": "현장 상담 및 계약 체결 등 주최 측 지정 조건 완료 후 증정",
+    "trust_indicators": [
+      "허니문 전문 투어민 브랜드 주최",
+      "전문가 1:1 맞춤 상담",
+      "다양한 세계 여행지 확보"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "제주 투어민 허니문 박람회",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-17",
+      "location": {
+        "@type": "Place",
+        "name": "너랑같이제주 본점",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "신성마을길 63 1층",
+          "addressLocality": "제주시",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "투어민 제주",
+        "url": "https://ad.cpaad.co.kr/tourmin02/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 상담은 무료인가요?",
+        "answer": "네, 사전 신청을 통해 무료로 1:1 허니문 상담을 받으실 수 있습니다."
+      },
+      {
+        "question": "계약 혜택은 어떤 것이 있나요?",
+        "answer": "상담 및 계약 내용에 따라 백화점 상품권, 면세점 혜택, 여행 리조트 특전 등이 제공됩니다. 상세 조건은 현장 상담을 통해 확인 가능합니다."
+      },
+      {
+        "question": "결혼 예정일이 멀어도 상담이 가능한가요?",
+        "answer": "네, 여행지 정보를 미리 파악하고 계획하기 위해 상담 가능합니다. 구체적인 일정은 상담 시 문의해 주세요."
+      },
+      {
+        "question": "무료 초대권은 어떻게 신청하나요?",
+        "answer": "상단 신청 폼에 이름, 연락처 등 필수 정보를 입력하신 후 신청 버튼을 눌러주시면 됩니다."
+      },
+      {
+        "question": "주차는 가능한가요?",
+        "answer": "관련 정보는 안내 자료에서 확인되지 않으므로 방문 전 주최 측에 문의하시길 권장합니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞두고 신혼여행지 선정에 고민이 많은 예비부부들을 위한 상담 박람회입니다. 어디서부터 준비해야 할지 막막한 커플, 스드메와 함께 허니문을 전문적으로 비교하고 싶은 분, 인기 있는 신혼여행지 리조트 특전을 실속 있게 챙기고 싶은 신혼부부 모두에게 적합합니다. 단순히 여행사 패키지를 확인하는 것을 넘어, 전문가와 대면 상담을 통해 두 분의 취향에 맞는 최적의 신혼여행 루트를 제안받을 수 있습니다.",
+    "exhibitor_highlights": [
+      "허니문 전문 여행사",
+      "몰디브/코사무이/푸켓/모리셔스 리조트 협력업체",
+      "허니문 맞춤 상담 부스"
+    ],
+    "comparison_hooks": [
+      "허니문 전문 브랜드 투어민의 맞춤 설계",
+      "1:1 상담을 통한 여행지별 상세 특전 비교",
+      "현장 상담을 통한 여행 계획 즉시 준비 가능"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "허니문 박람회 추천",
+      "신혼여행 준비 리스트",
+      "허니문 여행사 선택 기준",
+      "제주 신혼여행 상담",
+      "결혼 준비 박람회 일정",
+      "신혼여행 특전 확인",
+      "허니문 리조트 비교",
+      "투어민 여행사 후기",
+      "신혼여행지 추천",
+      "결혼준비 웨딩박람회 혜택"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "허니문 박람회 일정 더 보기",
+        "category": "wedding_events"
+      }
+    ],
+    "semantic_keywords": [
+      "허니문",
+      "신혼여행",
+      "리조트",
+      "결혼준비",
+      "투어민",
+      "여행사",
+      "패키지",
+      "항공권",
+      "예식",
+      "특전"
+    ]
+  },
+  "social_meta": {
+    "og_title": "제주 투어민 허니문 박람회 | 신혼여행 상담 안내",
+    "og_description": "1월 16일-17일, 너랑같이제주 본점에서 진행되는 허니문 박람회! 1:1 맞춤 상담하고 실속 있는 계약 혜택을 챙기세요.",
+    "hashtags": [
+      "#제주웨딩박람회",
+      "#제주허니문박람회",
+      "#투어민",
+      "#결혼준비",
+      "#신혼여행",
+      "#제주예비부부",
+      "#허니문상담",
+      "#신혼여행패키지",
+      "#결혼준비시작",
+      "#제주데이트"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/tourmin02/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202601/568762912459e51e2cbac9155f241418_tAGIEUq8q5CIsTKa.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202601/568762912459e51e2cbac9155f241418_eNY46npRSC3oL1Sf.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202601/568762912459e51e2cbac9155f241418_GMvJdZllaL6Q.jpg"
+  },
+  "updated_at": "2026-12-28 14:17:32"
+}
