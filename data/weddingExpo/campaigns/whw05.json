@@ -1,0 +1,197 @@
+{
+  "idx": 1634,
+  "campaign_id": "whw05",
+  "gather_name": "군산 웨딩스퀘어 웨딩박람회",
+  "organizer_name": "하얀웨딩",
+  "seo_metadata": {
+    "title": "군산 웨딩스퀘어 웨딩박람회 | 호텔은파팰리스 단독 할인 및 혜택",
+    "meta_description": "군산 호텔은파팰리스 웨딩박람회에서 준비하는 특별한 결혼식. 스드메 패키지, 호텔 예식 할인 혜택을 확인하고 지금 사전등록하여 1:1 상담을 받아보세요.",
+    "keywords": [
+      "군산웨딩박람회",
+      "군산결혼준비",
+      "호텔은파팰리스",
+      "군산스드메",
+      "군산웨딩홀",
+      "전북웨딩박람회",
+      "군산예식장",
+      "군산결혼박람회",
+      "군산웨딩스퀘어",
+      "웨딩패키지상담"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 첫 단추를 어디서부터 끼워야 할지 고민 중인 예비부부라면 군산 웨딩스퀘어 웨딩박람회에 주목해 보세요. 호텔은파팰리스에서 열리는 이번 박람회는 스드메부터 웨딩홀까지 한자리에서 비교하고 합리적인 비용으로 준비할 수 있는 최적의 기회를 제공합니다.",
+    "benefits_description": "이번 박람회에서는 호텔 예식 계약 시 최대 100만 원 상당의 혜택을 제공하며, 스드메 패키지 구성에 따른 단독 할인 혜택도 준비되어 있습니다. 단순히 금액을 비교하는 것을 넘어, 전문가와의 1:1 상담을 통해 두 분의 취향에 맞는 드레스와 스튜디오 컨셉을 직접 확인하실 수 있습니다. 상담만 받아도 제공되는 혜택들이 있으니, 막막했던 결혼 준비를 구체적인 계획으로 바꾸는 소중한 시간이 될 것입니다. 정확한 계약 혜택 적용 범위는 현장 상담을 통해 안내받으시길 권장합니다.",
+    "summary_for_search": "군산 호텔은파팰리스에서 매주 주말 열리는 웨딩스퀘어 박람회. 스드메 패키지 할인과 호텔 예식 최대 100만원 혜택을 지금 사전 예약하고 상담받아 보세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "웨딩스퀘어 단독 200만원 할인 및 특별 혜택",
+    "secondary_headline": "군산 호텔은파팰리스에서 만나는 합리적인 결혼 준비, 다른 박람회와 꼼꼼히 비교하세요.",
+    "urgency_text": "매주 토요일/일요일 진행",
+    "call_to_action_text": "무료 초대권 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [],
+    "contract_benefits": [
+      "호텔 예식 계약 시 최대 100만원 혜택",
+      "웨딩스퀘어 단독 200만원 할인 및 특별 혜택"
+    ],
+    "special_events": [
+      "스드메 전문 1:1 상담",
+      "호텔 웨딩홀 트렌드 상담"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "display_date": "매주 토요일/일요일",
+      "original_display_date": "매주 토요일/일요일"
+    },
+    "location": {
+      "sido": "전북",
+      "sido_en": "jeonbuk",
+      "sigungu": "군산시",
+      "sigungu_en": "gunsan",
+      "address": "전북 군산시 은파순환길 20",
+      "venue": "호텔은파팰리스 특별행사장",
+      "parking_info": "대중교통 이용 권장 또는 현장 문의",
+      "region_code": "jeolla"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "결혼예정일"
+    ],
+    "gift_conditions": "안내 자료에서 확인되지 않으므로 주최 측에 확인해 주세요.",
+    "trust_indicators": [
+      "웨딩스퀘어 주관",
+      "호텔은파팰리스 특별행사장 개최",
+      "1:1 전문 상담 제공"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "군산 웨딩스퀘어 웨딩박람회",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "location": {
+        "@type": "Place",
+        "name": "호텔은파팰리스",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "전북 군산시",
+          "addressLocality": "군산시",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "하얀웨딩",
+        "url": "https://ad.cpaad.co.kr/whw05/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 참가 비용은 얼마인가요?",
+        "answer": "박람회는 사전 신청 시 무료로 참가하실 수 있습니다."
+      },
+      {
+        "question": "어떤 업체들이 참여하나요?",
+        "answer": "스튜디오, 드레스, 웨딩홀 등 다양한 웨딩 관련 업체가 참여하며 상세 업체 목록은 현장에서 확인 가능합니다."
+      },
+      {
+        "question": "예식 날짜가 정해지지 않았어도 상담이 가능한가요?",
+        "answer": "네, 예식 예정일이 미정이더라도 상담 신청이 가능합니다."
+      },
+      {
+        "question": "계약 혜택은 어떻게 되나요?",
+        "answer": "호텔 예식 계약 시 최대 100만원 혜택 등이 있으며 자세한 조건은 현장 상담을 통해 확인 바랍니다."
+      },
+      {
+        "question": "현장 방문 시 무엇을 준비해야 하나요?",
+        "answer": "특별한 준비물은 없으나, 평소 관심 있던 스타일의 사진을 미리 준비하시면 상담이 더욱 수월합니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞두고 막막함을 느끼는 예비부부, 전북 및 군산 지역에서 합리적인 비용으로 스드메와 웨딩홀을 준비하려는 신혼부부에게 적합합니다. 특히 호텔 예식을 선호하거나, 다양한 웨딩 업체를 한곳에서 비교하고 1:1 전문가의 도움을 받아 예산에 맞춘 결혼식을 설계하고 싶은 커플이라면 방문을 추천합니다.",
+    "exhibitor_highlights": [
+      "웨딩홀(호텔 예식)",
+      "스드메 패키지",
+      "웨딩 스튜디오",
+      "웨딩 드레스샵"
+    ],
+    "comparison_hooks": [
+      "다른 박람회와 비교할 수 있는 합리적인 구성",
+      "호텔은파팰리스 단독 프로모션 제공",
+      "분야별 전문가의 1:1 맞춤형 상담 지원"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "군산 웨딩박람회 일정",
+      "결혼 준비 체크리스트",
+      "스드메 비용 절약법",
+      "호텔은파팰리스 웨딩 견적",
+      "웨딩박람회 혜택 확인",
+      "군산 웨딩홀 추천",
+      "결혼식 예산 세우기",
+      "스드메 패키지 구성",
+      "박람회 계약 팁",
+      "예비부부 상담 추천"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "전북 웨딩 박람회 전체 일정",
+        "category": "local_events"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "웨딩홀",
+      "예식장",
+      "호텔웨딩",
+      "웨딩패키지",
+      "결혼준비",
+      "예비부부",
+      "웨딩드레스",
+      "스튜디오촬영"
+    ]
+  },
+  "social_meta": {
+    "og_title": "군산 웨딩스퀘어 웨딩박람회 | 예비부부 필수 정보",
+    "og_description": "호텔은파팰리스 단독 할인 혜택! 군산 예비부부를 위한 웨딩박람회 초대권을 신청하고 결혼 준비를 시작하세요.",
+    "hashtags": [
+      "#군산웨딩박람회",
+      "#결혼준비",
+      "#군산예식장",
+      "#군산스드메",
+      "#호텔은파팰리스",
+      "#웨딩박람회",
+      "#예비부부",
+      "#전북웨딩",
+      "#웨딩스퀘어",
+      "#결혼식준비"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/whw05/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202508/568762912459e51e2cbac9155f241418_Cvsa46HcRo.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202508/568762912459e51e2cbac9155f241418_srHpcf3bMKGpR88f82mWqbWdjBgr.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202508/568762912459e51e2cbac9155f241418_AbqFijwewMxmPFc6Su7XVuQTJyZNPN.jpg"
+  },
+  "updated_at": "2026-12-28 20:30:30",
+  "revenue": 40000
+}

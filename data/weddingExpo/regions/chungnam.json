@@ -1239,5 +1239,625 @@
     },
     "updated_at": "2026-12-24 14:06:07",
     "revenue": 30000
+  },
+  {
+    "idx": 1389,
+    "campaign_id": "wedingcrowd49",
+    "gather_name": "천안 갤러리아 대형 웨딩박람회",
+    "organizer_name": "웨딩크라우드",
+    "seo_metadata": {
+      "title": "천안 갤러리아 웨딩박람회 | 스드메 패키지 혜택 및 무료 상담 예약",
+      "meta_description": "천안 갤러리아 센터시티점에서 열리는 대형 웨딩박람회! 스드메 최저가 보장, 방문 상담 시 스타벅스 쿠폰 증정, 계약 시 다이슨 에어랩 등 풍성한 혜택을 지금 확인하고 사전 예약하세요.",
+      "keywords": [
+        "천안웨딩박람회",
+        "갤러리아웨딩박람회",
+        "천안결혼준비",
+        "천안스드메",
+        "천안웨딩홀",
+        "천안예물",
+        "천안맞춤정장",
+        "천안한복",
+        "결혼준비체크리스트",
+        "웨딩박람회혜택"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 첫걸음을 고민 중인 예비부부라면 천안 갤러리아 센터시티점에서 열리는 대형 웨딩박람회를 주목해 주세요. 합리적인 스드메 패키지부터 허니문, 혼수, 예물까지 한자리에서 비교하고 전문가의 1:1 맞춤 컨설팅을 받아볼 수 있는 좋은 기회입니다.",
+      "benefits_description": "이번 박람회는 방문만 해도 스타벅스 쿠폰을 증정하며, 상담 후 계약하시는 분들에게는 다이슨 에어랩과 같은 프리미엄 가전부터 100만 원 상당의 블랙라벨 드레스 무료 업그레이드 등 파격적인 혜택을 제공합니다. 스드메 패키지 비용은 110만 원부터 합리적으로 구성되어 있으며, 허니문 할인 혜택까지 더해져 예비부부의 예산 고민을 덜어드립니다. 모든 혜택은 상담 및 계약 조건에 따라 달라질 수 있으니 방문 전 상세한 적용 요건을 확인하시길 바랍니다.",
+      "summary_for_search": "1월 9일~10일, 천안 갤러리아 센터시티점에서 열리는 대형 웨딩박람회. 스드메 최저가 보장 및 계약 시 다이슨 에어랩, 블랙라벨 드레스 업그레이드 혜택을 만나보세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "천안 갤러리아 대형 웨딩박람회, 스드메 110만원부터 시작!",
+      "secondary_headline": "방문만 해도 스타벅스 쿠폰 증정, 계약 시 다이슨 에어랩 등 파격 혜택 제공",
+      "urgency_text": "1월 9일~10일, 단 이틀간 진행되는 특별 프로모션",
+      "call_to_action_text": "지금 무료 사전 등록하고 혜택 받기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "현장 방문 상담 시 스타벅스 쿠폰 증정"
+      ],
+      "contract_benefits": [
+        "계약 시 다이슨 에어랩 증정",
+        "블랙라벨 드레스 무료 업그레이드(100만원 상당)",
+        "허니문 최대 할인 혜택",
+        "웨딩홀 할인 및 혜택 제공"
+      ],
+      "special_events": []
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2027-01-09",
+        "end_date": "2027-01-10",
+        "display_date": "01월 09일(토) ~ 01월 10일(일)",
+        "original_display_date": "01월 09일(토) ~ 01월 10일(일)"
+      },
+      "location": {
+        "sido": "충남",
+        "sido_en": "chungnam",
+        "sigungu": "천안시",
+        "sigungu_en": "cheonan",
+        "address": "충남 천안시 서북구 공원로 227",
+        "venue": "천안 갤러리아 센터시티점 9층",
+        "parking_info": "대중교통 이용 권장 또는 현장 문의",
+        "region_code": "chungcheong"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "성함",
+        "연락처",
+        "예식 예정일",
+        "관심 분야"
+      ],
+      "gift_conditions": "상담 및 계약 완료 후 증정(상세 조건은 현장 안내 확인)",
+      "trust_indicators": [
+        "스드메 최저가 보장",
+        "1:1 맞춤 전문 상담 보장",
+        "천안 지역 대형 웨딩박람회"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "천안 갤러리아 대형 웨딩박람회",
+        "startDate": "2027-01-09",
+        "endDate": "2027-01-10",
+        "location": {
+          "@type": "Place",
+          "name": "천안 갤러리아 센터시티점",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "9층",
+            "addressLocality": "천안시",
+            "addressCountry": "KR"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "웨딩크라우드",
+          "url": "https://ad.cpaad.co.kr/wedingcrowd49/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 무료 입장이 가능한가요?",
+          "answer": "네, 사전 등록을 하시면 무료로 입장이 가능합니다."
+        },
+        {
+          "question": "방문 선물은 누구나 받을 수 있나요?",
+          "answer": "상담 완료 시 증정하며, 구체적인 조건은 현장에서 확인하실 수 있습니다."
+        },
+        {
+          "question": "스드메 패키지 비용은 어느 정도인가요?",
+          "answer": "패키지 구성에 따라 다르며, 시작가는 110만 원부터입니다."
+        },
+        {
+          "question": "계약 혜택은 어떤 것이 있나요?",
+          "answer": "다이슨 에어랩 증정 및 블랙라벨 드레스 업그레이드 등 다양한 계약 혜택이 마련되어 있습니다."
+        },
+        {
+          "question": "가전이나 가구도 상담받을 수 있나요?",
+          "answer": "네, 혼수 가전 및 가구 등 결혼 준비에 필요한 다양한 항목이 준비되어 있습니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "결혼을 앞두고 예식장, 스드메, 혼수 등 준비 항목이 많아 막막한 예비부부를 대상으로 합니다. 합리적인 가격의 패키지를 찾거나, 웨딩 전문가의 조언이 필요한 신혼부부, 혹은 여러 웨딩 업체를 한자리에서 편리하게 비교하고 싶은 커플에게 최적화된 박람회입니다.",
+      "exhibitor_highlights": [
+        "스드메 패키지 업체",
+        "웨딩홀 제휴처",
+        "허니문 여행사",
+        "예물 및 예복 브랜드",
+        "한복 대여 및 맞춤",
+        "혼수 가전 브랜드"
+      ],
+      "comparison_hooks": [
+        "스드메 최저가 보장제 실시",
+        "1:1 전문가 맞춤형 웨딩 컨설팅",
+        "한 자리에서 모든 혼수·허니문 해결 가능"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "웨딩박람회 준비물",
+        "결혼준비 체크리스트",
+        "천안 웨딩홀 견적 비교",
+        "스드메 비용 절약 팁",
+        "허니문 박람회 혜택",
+        "웨딩박람회 계약 주의사항",
+        "천안 한복 대여 가격",
+        "혼수 가전 할인 정보",
+        "웨딩 컨설팅 박람회 추천",
+        "결혼식 준비 시작 단계"
+      ],
+      "internal_link_anchors": [],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "예식장",
+        "웨딩홀",
+        "허니문",
+        "예물",
+        "예복",
+        "한복",
+        "웨딩드레스",
+        "신혼가전"
+      ]
+    },
+    "social_meta": {
+      "og_title": "천안 갤러리아 웨딩박람회 | 스드메 혜택 총집합",
+      "og_description": "상담 시 다이슨 에어랩 증정! 천안 예비부부를 위한 대형 웨딩박람회 지금 무료 사전 등록하세요.",
+      "hashtags": [
+        "#천안웨딩박람회",
+        "#천안결혼준비",
+        "#천안스드메",
+        "#결혼준비",
+        "#웨딩박람회",
+        "#예신예랑",
+        "#갤러리아웨딩박람회",
+        "#천안웨딩홀",
+        "#신혼부부",
+        "#허니문"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/wedingcrowd49/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202404/2337ea9ac0ebeb271ae4fe609b8d7149_GgY2hWN5VCMe6S.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202404/2337ea9ac0ebeb271ae4fe609b8d7149_K4BVr5MBOrHjFFsRP.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202404/2337ea9ac0ebeb271ae4fe609b8d7149_vvnWQbeVaF1Nv91UaxDVLQl.jpg"
+    },
+    "updated_at": "2026-12-28 20:08:12",
+    "revenue": 30000
+  },
+  {
+    "idx": 1895,
+    "campaign_id": "wantwedfair08",
+    "gather_name": "천안 원트웨딩 웨딩박람회 ",
+    "organizer_name": "패밀리투어",
+    "seo_metadata": {
+      "title": "천안 원트웨딩박람회 | 천안 갤러리아센터시티점 상담 혜택 안내",
+      "meta_description": "천안 원트웨딩박람회에서 스드메, 혼수, 웨딩홀 등 결혼 준비를 한 번에 해결하세요. 방문 및 계약 시 제공되는 다양한 사은품과 할인 혜택을 지금 확인하고 무료로 상담을 신청하세요.",
+      "keywords": [
+        "천안웨딩박람회",
+        "천안결혼준비",
+        "천안스드메",
+        "원트웨딩",
+        "천안웨딩홀",
+        "천안혼수",
+        "갤러리아센터시티점",
+        "천안예물",
+        "천안한복",
+        "천안웨딩컨설팅"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 시작, 어디서부터 어떻게 해야 할지 막막하신가요? 천안 갤러리아센터시티점에서 열리는 '원트웨딩 웨딩박람회'는 예비부부님들을 위해 스드메부터 가전, 예물까지 한자리에서 비교하고 상담받을 수 있는 기회를 제공합니다.",
+      "benefits_description": "이번 박람회에서는 방문만 해도 스타벅스 쿠폰 등 다양한 사은품을 드리는 것은 물론, 현장 계약 시 대형 가전, 혼수 할인, 웨딩 드레스 50% 할인 등 파격적인 혜택을 준비했습니다. 각 분야 전문가와 1:1 상담을 통해 두 분의 예산에 맞춘 합리적인 결혼 준비를 도와드립니다. 상세 혜택과 경품 수령 조건은 행사장에서 꼭 확인하시어 놓치는 혜택이 없도록 꼼꼼히 챙겨보시길 바랍니다.",
+      "summary_for_search": "천안 갤러리아센터시티점 원트웨딩박람회 개최. 스드메 패키지, 웨딩홀 상담부터 혼수 가전 혜택까지. 1월 16일~17일, 사전 신청하고 다양한 계약 사은품을 받아보세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "천안 원트웨딩 대형 웨딩박람회 개최",
+      "secondary_headline": "스드메부터 혼수까지, 결혼 준비의 모든 것을 한자리에 모았습니다.",
+      "urgency_text": "단 2일간 진행되는 VIP 혜택을 놓치지 마세요.",
+      "call_to_action_text": "무료 참가 신청하기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "방문 상담 시 스타벅스 쿠폰 증정",
+        "웨딩 박람회 참가 선물 증정"
+      ],
+      "contract_benefits": [
+        "대한민국 명품 가전 1종 증정",
+        "스드메 패키지 현장 계약 할인",
+        "웨딩 드레스 50% 할인",
+        "예물 25% 할인",
+        "한복 30% 할인",
+        "정장 25% 할인",
+        "웨딩홀 대관료 할인 및 부가 서비스 제공"
+      ],
+      "special_events": [
+        "스드메 1:1 전문 컨설팅",
+        "인기 웨딩홀 비교 서비스",
+        "가전&혼수 특별 이벤트"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2027-01-16",
+        "end_date": "2027-01-17",
+        "display_date": "01월 16일(토) ~ 01월 17일(일)",
+        "original_display_date": "01월 16일(토) ~ 01월 17일(일)"
+      },
+      "location": {
+        "sido": "충남",
+        "sido_en": "chungnam",
+        "sigungu": "천안시",
+        "sigungu_en": "cheonan",
+        "address": "충남 천안시 서북구 공원로 227",
+        "venue": "LG전자베스트샵 갤러리아센터시티점",
+        "parking_info": "대중교통 이용 권장 또는 현장 문의",
+        "region_code": "chungcheong"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "이름",
+        "연락처",
+        "예식 예정일"
+      ],
+      "gift_conditions": "상담 완료 후 행사장에서 수령 가능합니다. 구체적인 경품 지급 조건은 안내 데스크에 문의 바랍니다.",
+      "trust_indicators": [
+        "천안 갤러리아 대형 웨딩박람회",
+        "분야별 전문가 1:1 상담",
+        "검증된 입점 업체 네트워크"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "천안 원트웨딩 웨딩박람회",
+        "startDate": "2027-01-16",
+        "endDate": "2027-01-17",
+        "location": {
+          "@type": "Place",
+          "name": "LG전자베스트샵 갤러리아센터시티점",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "천안시",
+            "addressRegion": "충남",
+            "addressCountry": "KR"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "패밀리투어",
+          "url": "https://ad.cpaad.co.kr/wantwedfair08/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 무료 입장이 가능한가요?",
+          "answer": "네, 사전 등록을 완료하시면 무료로 입장하여 상담받으실 수 있습니다."
+        },
+        {
+          "question": "상담 시 무엇을 준비해야 하나요?",
+          "answer": "예식 예정일과 대략적인 예산을 미리 생각하고 오시면 상담 시 더 구체적인 안내를 받으실 수 있습니다."
+        },
+        {
+          "question": "가전 제품 상담도 가능한가요?",
+          "answer": "네, 가전 및 혼수 전문 브랜드가 입점하여 패키지 할인 혜택을 안내받으실 수 있습니다."
+        },
+        {
+          "question": "계약 사은품은 언제 받을 수 있나요?",
+          "answer": "상담 또는 계약 조건에 따라 수령 방법이 상이하므로, 현장 담당자에게 확인하시기 바랍니다."
+        },
+        {
+          "question": "스드메 패키지 구성은 어떻게 되나요?",
+          "answer": "업체별로 구성이 다양하며, 현장에서 직접 포트폴리오를 확인하고 예비부부님의 취향에 맞게 선택하실 수 있습니다."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "본 박람회는 결혼을 앞두고 막막함을 느끼는 예비부부를 위한 행사입니다. 특히 스드메(스튜디오, 드레스, 메이크업)의 비용 합리성을 고민하거나, 직장 생활로 인해 일일이 웨딩홀과 혼수를 비교할 시간이 부족한 커플들에게 최적화되어 있습니다. 결혼 준비가 처음이라 무엇부터 시작해야 할지 모르는 분들부터, 실속 있는 가격으로 고퀄리티 웨딩을 계획하는 신혼부부까지 모두 환영합니다.",
+      "exhibitor_highlights": [
+        "스드메 패키지 업체",
+        "웨딩홀 추천 컨설팅",
+        "혼수 가전 브랜드",
+        "예물 및 예복 브랜드",
+        "허니문 여행사",
+        "한복 대여 브랜드"
+      ],
+      "comparison_hooks": [
+        "분야별 전문 컨설턴트의 1:1 맞춤 상담",
+        "현장 계약 시 가전 및 품목별 최대 할인 혜택",
+        "스드메부터 혼수까지 원스톱 비교 가능"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "웨딩박람회 준비물",
+        "천안 웨딩홀 추천",
+        "결혼 준비 비용 산출",
+        "스드메 업체 비교",
+        "박람회 계약 사은품",
+        "혼수 가전 저렴하게 사는 법",
+        "천안 예복 투어",
+        "웨딩 박람회 방문 후기",
+        "상담 예약 방법",
+        "결혼 준비 체크리스트"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "천안 웨딩박람회 일정",
+          "category": "events"
+        },
+        {
+          "anchor": "스드메 패키지 가이드",
+          "category": "wedding_prep"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "혼수",
+        "웨딩홀",
+        "결혼준비",
+        "예물",
+        "예복",
+        "혼수가전",
+        "신혼여행",
+        "웨딩박람회",
+        "예식"
+      ]
+    },
+    "social_meta": {
+      "og_title": "천안 원트웨딩박람회에서 준비 시작하기",
+      "og_description": "천안 갤러리아센터시티점 상담 혜택 가득! 지금 사전 신청하고 풍성한 계약 선물을 받아보세요.",
+      "hashtags": [
+        "#천안웨딩박람회",
+        "#천안결혼준비",
+        "#원트웨딩",
+        "#천안스드메",
+        "#천안웨딩홀",
+        "#결혼준비",
+        "#예비부부",
+        "#천안예물",
+        "#천안혼수",
+        "#웨딩상담"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/wantwedfair08/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_eq5pNwRt.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_9AwlWlr6vgepfCv2I5Bn2kQK7.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_6mwk8s2UD2Dcov1mM5gKPP85lRHzy5zC.jpg"
+    },
+    "updated_at": "2026-12-28 20:08:43",
+    "revenue": 30000
+  },
+  {
+    "idx": 1520,
+    "campaign_id": "withyouwedding35",
+    "gather_name": "천안 아일랜드유웨딩홀 웨딩박람회",
+    "organizer_name": "위드유 웨딩박람회",
+    "seo_metadata": {
+      "title": "천안 아일랜드유 웨딩박람회 | 스드메 견적 및 웨딩홀 상담 혜택",
+      "meta_description": "천안 아일랜드유에서 열리는 웨딩박람회. 예비부부를 위한 스드메 패키지, 웨딩홀 상담, 계약 시 다양한 선물과 할인 혜택을 확인하세요. 사전등록으로 무료 초대를 받으실 수 있습니다.",
+      "keywords": [
+        "천안웨딩박람회",
+        "천안결혼준비",
+        "천안웨딩홀",
+        "천안스드메",
+        "아일랜드유웨딩홀",
+        "웨딩박람회혜택",
+        "결혼준비체크리스트",
+        "천안예복",
+        "천안예물",
+        "스드메패키지"
+      ]
+    },
+    "detailed_content": {
+      "intro_text": "결혼 준비의 시작, 무엇부터 해야 할지 막막한 예비부부님들을 위해 천안 아일랜드유 웨딩박람회가 열립니다. 복잡한 웨딩홀 투어부터 스드메 구성까지, 전문가와 1:1 상담을 통해 두 분만의 특별한 예식을 설계할 수 있는 기회입니다.",
+      "benefits_description": "이번 박람회에서는 방문만 해도 드리는 100% 증정 선물을 비롯하여, 상담과 계약 시 제공되는 푸짐한 혜택이 준비되어 있습니다. 식전영상, 모바일 청첩장, 웨딩 건강검진권 등 결혼 준비의 필수 항목을 합리적으로 해결할 수 있습니다. 또한, 현장 계약 시 제공되는 축하금과 추가 할인 혜택은 예산을 아끼고 싶은 신혼부부님들께 큰 도움이 될 것입니다. 구체적인 할인폭과 적용 조건은 상담 시 꼭 확인하여 현명한 결정을 내리시길 바랍니다.",
+      "summary_for_search": "1월 9일~10일, 천안 아일랜드유 웨딩홀에서 열리는 웨딩박람회. 스드메 패키지 상담, 계약 축하금, 건강검진권 등 다양한 예비부부 혜택을 사전등록으로 만나보세요."
+    },
+    "marketing_hooks": {
+      "primary_headline": "천안 아일랜드유 웨딩박람회 무료 초대장 신청",
+      "secondary_headline": "결혼 준비의 정석, 스드메부터 웨딩홀까지 한 번에 비교하고 알뜰하게 준비하세요.",
+      "urgency_text": "선착순 방문객을 위한 특별 혜택 및 사은품이 준비되어 있습니다.",
+      "call_to_action_text": "지금 무료 사전등록하고 혜택 받기"
+    },
+    "benefits": {
+      "visit_gifts": [
+        "방문객 전원 식전영상 무료 쿠폰",
+        "방문객 전원 모바일 청첩장 무료 쿠폰",
+        "방문객 전원 청첩장 할인 쿠폰",
+        "선착순 방문객 대상 웨딩 다이어리 증정"
+      ],
+      "contract_benefits": [
+        "웨딩 건강검진권 무료 증정",
+        "알뜰신부 프로젝트 계약 축하금 제공",
+        "티파니앤코 목걸이 추첨 이벤트",
+        "바디관리권 및 다양한 웨딩홀/스드메 추가 할인 혜택"
+      ],
+      "special_events": [
+        "웨딩 찐후기 이벤트",
+        "선착순 없는 혜택 패키지 상담"
+      ]
+    },
+    "event_details": {
+      "event": {
+        "start_date": "2027-01-09",
+        "end_date": "2027-01-10",
+        "display_date": "01월 09일(토) ~ 01월 10일(일)",
+        "original_display_date": "01월 09일(토) ~ 01월 10일(일)"
+      },
+      "location": {
+        "sido": "충남",
+        "sido_en": "chungnam",
+        "sigungu": "천안시",
+        "sigungu_en": "cheonan",
+        "address": "충남 천안시 서북구 부대3길 26",
+        "venue": "아일랜드유 Cafe&웨딩홀",
+        "parking_info": "대중교통 이용 권장 또는 현장 문의",
+        "region_code": "chungcheong"
+      }
+    },
+    "conversion_and_trust": {
+      "required_form_fields": [
+        "성함",
+        "연락처",
+        "예식 예정일"
+      ],
+      "gift_conditions": "상세 혜택 수령 조건은 현장 상담 및 계약 여부에 따라 상이하며, 자세한 내용은 상담 시 담당자를 통해 확인 가능합니다.",
+      "trust_indicators": [
+        "이미 인증된 신혼부부의 찐후기 공개",
+        "다양한 웨딩 전문 업체 입점",
+        "1:1 맞춤 상담 서비스 제공"
+      ]
+    },
+    "structured_data": {
+      "event_schema": {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "천안 아일랜드유웨딩홀 웨딩박람회",
+        "startDate": "2027-01-09",
+        "endDate": "2027-01-10",
+        "location": {
+          "@type": "Place",
+          "name": "아일랜드유 Cafe&웨딩홀",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "천안시",
+            "addressRegion": "충남",
+            "addressCountry": "KR"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "위드유 웨딩박람회",
+          "url": "https://ad.cpaad.co.kr/withyouwedding35/"
+        }
+      },
+      "faq_schema": [
+        {
+          "question": "박람회 사전등록은 꼭 해야 하나요?",
+          "answer": "사전등록을 하시면 무료 입장과 함께 현장에서 제공되는 다양한 방문 선물을 수령하실 수 있습니다."
+        },
+        {
+          "question": "상담 시 무엇을 준비해야 하나요?",
+          "answer": "예식 예정일과 대략적인 예산 범위를 생각하고 오시면 더 구체적인 상담이 가능합니다."
+        },
+        {
+          "question": "웨딩홀 계약 혜택이 어떻게 되나요?",
+          "answer": "웨딩홀 계약 시 제공되는 할인 및 추가 혜택은 업체별로 다르며, 현장 상담을 통해 안내받으실 수 있습니다."
+        },
+        {
+          "question": "박람회에서 스드메 패키지 계약이 가능한가요?",
+          "answer": "네, 다양한 업체가 입점하여 상담과 계약이 가능하며, 패키지 구성은 업체와 협의가 가능합니다."
+        },
+        {
+          "question": "행사 당일 혜택은 모두에게 동일한가요?",
+          "answer": "일부 혜택은 선착순으로 진행되거나 계약 시점에 따라 다를 수 있으니 가급적 상담 시 상세 내용을 확인하세요."
+        }
+      ]
+    },
+    "content_depth": {
+      "target_audience_description": "결혼식을 앞두고 장소 선정부터 스드메 패키지, 예물, 예복 등 준비 항목이 많아 고민이 깊은 예비부부님을 위한 행사입니다. 특히 결혼 준비를 어디서부터 시작해야 할지 막막한 초보 예비부부, 합리적인 비용으로 퀄리티 있는 예식을 준비하고자 하는 커플에게 적합합니다. 웨딩홀 투어 시간은 줄이고, 실제 계약 후기 데이터를 기반으로 신뢰할 수 있는 업체 정보를 얻고 싶은 분들이라면 이번 박람회를 통해 맞춤형 정보를 확인해보세요.",
+      "exhibitor_highlights": [
+        "웨딩홀",
+        "스드메 패키지 전문 업체",
+        "허니문 여행사",
+        "예물 및 주얼리 브랜드",
+        "예복 테일러샵",
+        "메이크업 아티스트"
+      ],
+      "comparison_hooks": [
+        "실제 방문 커플의 리얼 후기를 기반으로 한 신뢰 중심 상담",
+        "현장에서 즉시 확인할 수 있는 식전영상 및 청첩장 무료 쿠폰 혜택",
+        "웨딩 건강검진권 등 실속 있는 필수 준비물 중심의 프로모션"
+      ]
+    },
+    "search_cluster": {
+      "related_queries": [
+        "웨딩박람회 준비물",
+        "웨딩박람회 상담 팁",
+        "천안 웨딩홀 투어 순서",
+        "스드메 비용 절약법",
+        "결혼 준비 체크리스트",
+        "웨딩박람회 혜택 확인",
+        "예복 계약 시 체크사항",
+        "신혼여행 예약 시기",
+        "천안 예물 전문점 추천",
+        "웨딩 박람회 방문 사은품"
+      ],
+      "internal_link_anchors": [
+        {
+          "anchor": "천안 웨딩홀 정보 더보기",
+          "category": "wedding_hall"
+        },
+        {
+          "anchor": "스드메 패키지 전체 보기",
+          "category": "studiomakeupdress"
+        }
+      ],
+      "semantic_keywords": [
+        "스드메",
+        "웨딩홀",
+        "예복",
+        "예물",
+        "결혼준비",
+        "청첩장",
+        "식전영상",
+        "신혼여행",
+        "건강검진",
+        "웨딩박람회"
+      ]
+    },
+    "social_meta": {
+      "og_title": "천안 아일랜드유 웨딩박람회, 예비부부 필수 혜택 총집합!",
+      "og_description": "1월 9일~10일, 천안에서 열리는 웨딩박람회! 지금 사전등록하고 상담 혜택과 푸짐한 사은품을 받아가세요.",
+      "hashtags": [
+        "#천안웨딩박람회",
+        "#천안결혼준비",
+        "#아일랜드유웨딩홀",
+        "#천안웨딩홀",
+        "#천안스드메",
+        "#예비부부",
+        "#결혼준비",
+        "#웨딩박람회혜택",
+        "#스드메패키지",
+        "#천안웨딩"
+      ]
+    },
+    "campaign_assets": {
+      "target_url": "https://ad.cpaad.co.kr/withyouwedding35/",
+      "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_7ntT49Zw73nTULYGs33.jpg",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_Y9hzA5sdmJ.jpg",
+      "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_yTrSjmjQuntqLwwU9cR.jpg"
+    },
+    "updated_at": "2026-12-28 20:08:58",
+    "revenue": 30000
   }
 ]
