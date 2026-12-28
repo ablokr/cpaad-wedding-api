@@ -1,0 +1,208 @@
+{
+  "idx": 580,
+  "campaign_id": "palmfair01",
+  "gather_name": "팜투어 직거래 허니문 박람회",
+  "organizer_name": "제이씨커뮤니케이션",
+  "seo_metadata": {
+    "title": "팜투어 허니문 박람회 | 서울 강남 1월 웨딩·신혼여행 할인 혜택",
+    "meta_description": "2027년 1월 2일~3일, 서울 건설회관에서 열리는 팜투어 허니문 박람회! 현장 계약 시 최대 100만원 현금 캐시백과 신라 면세점 혜택, 방문 사은품까지. 지금 사전 등록하고 결혼 준비 비용을 아껴보세요.",
+    "keywords": [
+      "서울웨딩박람회",
+      "팜투어허니문박람회",
+      "신혼여행박람회",
+      "결혼준비박람회",
+      "허니문특가",
+      "신혼여행비용",
+      "강남웨딩박람회",
+      "스드메상담",
+      "결혼준비비용절약",
+      "웨딩박람회혜택"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 설렘과 허니문의 낭만을 동시에 챙길 수 있는 최고의 기회, '팜투어 직거래 허니문 박람회'가 개최됩니다. 복잡한 웨딩 준비 과정에서 전문가의 1:1 맞춤 상담을 통해 가장 합리적이고 완벽한 일정을 계획해 보세요.",
+    "benefits_description": "이번 박람회는 단순 관람을 넘어 실질적인 혜택을 제공합니다. 현장 방문객에게는 여행용 캐리어 등 알찬 사은품을 증정하며, 상담 및 계약 시 최대 100만원 현금 캐시백과 신라 면세점 특별 혜택을 드립니다. 또한 스팀다리미, 포인트 쇼핑 등 신혼 생활에 꼭 필요한 선물까지 마련되어 있어 예비 부부들의 알뜰한 결혼 준비를 강력하게 지원합니다.",
+    "summary_for_search": "2027년 1월 2일부터 3일까지 서울 건설회관에서 팜투어 허니문 박람회가 열립니다. 최대 100만원 현금 캐시백과 허니문 특별 프로모션을 확인하고, 전문가와 함께하는 1:1 맞춤형 결혼 준비를 지금 바로 시작하세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "허니문 여행 시 최대 100만원 현금 캐시백!",
+    "secondary_headline": "2027년 새해맞이 팜투어 직거래 허니문 박람회, 단 2일간의 특별 프로모션",
+    "urgency_text": "선착순 방문객 한정 사은품 증정 및 단 2일간의 특별 혜택",
+    "call_to_action_text": "무료 초대권 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "방문 상담 시 여행용 캐리어 증정 (AM 10시~PM 1시 선착순)",
+      "신라 면세점 온·오프라인 특별 혜택"
+    ],
+    "contract_benefits": [
+      "현장 계약 시 최대 100만원 현금 캐시백",
+      "포인트 쇼핑 20만원 상당",
+      "테팔 2in1 스팀다리미 증정"
+    ],
+    "special_events": [
+      "팜투어 직거래를 통한 10% 이상 저렴한 가격 보장",
+      "전문가 1:1 허니문 맞춤 상담",
+      "전 세계 유명 휴양지 박람회 단독 프로모션"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "display_date": "01월 02일(토) ~ 01월 03일(일)",
+      "original_display_date": "01월 02일(토) ~ 01월 03일(일)"
+    },
+    "location": {
+      "sido": "서울",
+      "sido_en": "seoul",
+      "sigungu": "강남구",
+      "sigungu_en": "gangnam",
+      "address": "서울시 강남구 언주로 711",
+      "venue": "건설회관빌딩 1층",
+      "parking_info": "무료 주차 지원",
+      "region_code": "capital"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "신랑/신부 구분",
+      "예식 예정일"
+    ],
+    "gift_conditions": "현장 상담 완료 후 증정되며, 특정 시간대 방문 시 혜택이 상이할 수 있습니다.",
+    "trust_indicators": [
+      "2023년 대한민국 소비자 평가 최고 브랜드 대상 수상",
+      "허니문 여행 안심보험 21억 5천만원 가입",
+      "226만쌍이 선택한 검증된 여행사"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "팜투어 직거래 허니문 박람회",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "location": {
+        "@type": "Place",
+        "name": "건설회관빌딩 1층",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "강남구",
+          "addressLocality": "서울특별시",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "제이씨커뮤니케이션",
+        "url": "https://ad.cpaad.co.kr/palmfair01/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 참가비는 얼마인가요?",
+        "answer": "팜투어 직거래 허니문 박람회는 사전 신청 시 무료로 입장 가능합니다."
+      },
+      {
+        "question": "주차는 가능한가요?",
+        "answer": "네, 행사 장소인 건설회관빌딩에서 무료 주차를 지원해 드립니다."
+      },
+      {
+        "question": "방문 사은품은 어떻게 받나요?",
+        "answer": "현장 방문 후 상담을 완료하시면 선착순으로 다양한 사은품을 증정합니다."
+      },
+      {
+        "question": "계약 혜택은 어떤 것들이 있나요?",
+        "answer": "현장 계약 시 최대 100만원 현금 캐시백, 포인트 쇼핑, 생활 가전 증정 등 다양한 프로모션이 준비되어 있습니다."
+      },
+      {
+        "question": "신혼여행 상담 외 스드메 상담도 가능한가요?",
+        "answer": "네, 허니문 전문 박람회이지만 결혼 준비 전반에 걸친 상담이 가능하도록 전문 업체가 함께합니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞둔 예비 부부로서 효율적인 예산 절감을 고민하는 분들께 최적화되어 있습니다. 특히 허니문 여행지를 결정하지 못했거나, 스드메 패키지 비용 비교에 어려움을 겪는 분들, 그리고 신뢰할 수 있는 업체와의 직거래를 원하는 커플들을 위한 맞춤형 행사입니다. 복잡한 결혼 준비를 어떻게 시작해야 할지 막막한 초보 예비 부부들에게 전문가의 1:1 상담을 통해 명확한 로드맵을 제시합니다.",
+    "exhibitor_highlights": [
+      "허니문 여행사",
+      "웨딩홀 제휴처",
+      "스드메 웨딩 패키지",
+      "혼수·예물 브랜드"
+    ],
+    "comparison_hooks": [
+      "여행사 직거래를 통해 중간 마진을 제거하여 10% 이상 저렴한 가격 제공",
+      "21억 5천만원 안심보험 가입으로 신뢰도 높은 허니문 예약 보장",
+      "업계 유일 226만쌍이 선택한 대한민국 최고 브랜드 대상 수상 여행사"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "신혼여행 준비물 체크리스트",
+      "허니문 박람회 혜택 비교",
+      "결혼 준비 비용 절약 팁",
+      "팜투어 박람회 후기",
+      "강남 웨딩박람회 일정",
+      "스드메 상담 비용",
+      "허니문 캐시백 이벤트",
+      "2027년 결혼 준비 박람회",
+      "신혼여행지 추천",
+      "웨딩 박람회 방문시 준비사항"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "서울 지역 웨딩박람회 일정 전체보기",
+        "category": "seoul_events"
+      },
+      {
+        "anchor": "신혼여행 상품 할인 혜택 확인",
+        "category": "honeymoon_deals"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "허니문",
+      "신혼여행",
+      "웨딩박람회",
+      "예식장",
+      "결혼준비",
+      "혼수",
+      "웨딩홀",
+      "직거래",
+      "예비부부"
+    ]
+  },
+  "social_meta": {
+    "og_title": "2027 팜투어 허니문 박람회 | 최대 100만원 환급",
+    "og_description": "단 2일간 열리는 팜투어 단독 프로모션! 현장 상담받고 캐시백 혜택까지 챙기세요.",
+    "hashtags": [
+      "#웨딩박람회",
+      "#결혼준비",
+      "#팜투어",
+      "#허니문박람회",
+      "#신혼여행",
+      "#신혼부부혜택",
+      "#강남웨딩박람회",
+      "#예신스타그램",
+      "#스드메",
+      "#결혼준비시작"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/palmfair01/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_kOzQ7ljjiXGVdLwZyYzi6ZQ4WckeN5.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_lOGVcpYCCIt.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_CrgDTpKXBmQSLuqJ.jpg"
+  },
+  "updated_at": "2026-12-28 13:04:00",
+  "revenue": 40000
+}

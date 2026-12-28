@@ -1,0 +1,206 @@
+{
+  "idx": 583,
+  "campaign_id": "palmfair03",
+  "gather_name": "대전 팜투어 허니문박람회",
+  "organizer_name": "제이씨커뮤니케이션",
+  "seo_metadata": {
+    "title": "대전 팜투어 허니문 박람회 | 예비부부 신혼여행 특가 및 계약 혜택",
+    "meta_description": "2027년 결혼을 준비하는 예비부부를 위한 대전 팜투어 허니문 박람회! 1월 2일~3일 대자빌딩에서 개최. 허니문 직거래 할인, 최대 215만원 안심 보험 및 다양한 방문·계약 사은품을 지금 확인하세요.",
+    "keywords": [
+      "대전웨딩박람회",
+      "대전허니문박람회",
+      "팜투어허니문",
+      "신혼여행준비",
+      "결혼준비박람회",
+      "예비부부혜택",
+      "대전결혼준비",
+      "허니문직거래",
+      "신혼여행패키지",
+      "대전웨딩박람회일정"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 설렘과 허니문 고민을 한 번에 해결할 수 있는 '대전 팜투어 허니문 박람회'가 찾아옵니다. 2027년 예식을 앞둔 예비부부님들을 위해 허니문 직거래 시스템을 기반으로 거품 없는 가격과 최상의 혜택을 준비했습니다. 대전 서구 대자빌딩에서 열리는 이번 행사에서 전문가와 함께 꿈꾸던 신혼여행을 현실로 만들어보세요.",
+    "benefits_description": "이번 박람회 방문객 전원에게는 프리미엄 캐리어 등 실속 있는 방문 선물이 제공되며, 현장 계약 시 최대 20% 추가 할인 및 포인트 증정 혜택을 드립니다. 특히 215만 원 상당의 신혼여행 안심 보험 지원과 함께 발리, 몰디브, 하와이, 유럽 등 인기 지역별 단독 프로모션이 진행됩니다. 단순히 여행 상품을 보는 것을 넘어, 전문가와의 1:1 상담을 통해 나만의 맞춤 허니문 일정을 구성해보세요.",
+    "summary_for_search": "대전 팜투어 허니문 박람회(1/2~1/3, 대자빌딩) 개최! 허니문 직거래로 비용 절감은 물론, 현장 계약 시 사은품과 추가 할인, 215만 원 상당의 안심 보험까지 모두 챙겨가세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "허니문 고민 끝! 2027 대전 팜투어 직거래 박람회",
+    "secondary_headline": "상담만 받아도 선물 증정! 팜투어 허니문 직거래로 신혼여행 비용 10% 이상 절감하세요.",
+    "urgency_text": "단 2일간 진행되는 특별 프로모션, 선착순 한정 혜택을 놓치지 마세요!",
+    "call_to_action_text": "지금 무료 초대권 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "방문객 전원 대상 프리미엄 캐리어 증정",
+      "상담 시 1:1 허니문 맞춤 컨설팅 제공"
+    ],
+    "contract_benefits": [
+      "최대 215만 원 상당 신혼여행 안심 보험 지원",
+      "포인트 쇼핑몰 상품권 20만 원 상당 증정",
+      "테팔 2in1 스팀 다리미 증정",
+      "지역별 단독 프로모션 및 추가 할인"
+    ],
+    "special_events": [
+      "신혼여행지별 발리/몰디브/하와이/유럽 단독 프로모션",
+      "현장 전문가 상담 및 허니문 예산 설계"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "display_date": "01월 02일(토) ~ 01월 03일(일)",
+      "original_display_date": "01월 02일(토) ~ 01월 03일(일)"
+    },
+    "location": {
+      "sido": "대전",
+      "sido_en": "daejeon",
+      "sigungu": "서구",
+      "sigungu_en": "seo",
+      "address": "대전 서구 둔산로 63",
+      "venue": "대자빌딩 4층",
+      "parking_info": "대자빌딩 주차장 이용 가능",
+      "region_code": "chungcheong"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "예식 예정일",
+      "관심 지역"
+    ],
+    "gift_conditions": "박람회 현장 방문 및 상담 완료 시 증정",
+    "trust_indicators": [
+      "2023년 한국 소비자 평가 최고 브랜드 대상 수상",
+      "팜투어 누적 허니문 진행 22만 쌍 돌파",
+      "허니문 직거래 시스템으로 중간 마진 제거"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "대전 팜투어 허니문 박람회",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": {
+        "@type": "Place",
+        "name": "대전 대자빌딩",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "대전광역시 서구",
+          "addressLocality": "대전",
+          "addressCountry": "KR"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "제이씨커뮤니케이션",
+        "url": "https://ad.cpaad.co.kr/palmfair03/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 참가비가 있나요?",
+        "answer": "아니요, 대전 팜투어 허니문 박람회는 예비부부를 위해 무료로 운영됩니다. 홈페이지를 통해 무료 초대권을 신청 후 방문해주세요."
+      },
+      {
+        "question": "주차장은 이용 가능한가요?",
+        "answer": "네, 행사 장소인 대자빌딩 내 주차장을 이용하실 수 있습니다."
+      },
+      {
+        "question": "상담 시간은 얼마나 걸리나요?",
+        "answer": "개인별 맞춤 상담으로 인해 보통 1시간에서 1시간 30분 정도 소요됩니다."
+      },
+      {
+        "question": "허니문 직거래의 장점은 무엇인가요?",
+        "answer": "중간 유통 과정을 줄여 일반 여행사 대비 거품 없는 가격으로 합리적인 신혼여행 준비가 가능합니다."
+      },
+      {
+        "question": "어떤 지역 신혼여행지가 상담 가능한가요?",
+        "answer": "발리, 몰디브, 하와이, 유럽 등 인기 지역을 포함한 전 세계 허니문 상품을 상담받으실 수 있습니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "2027년 결혼을 앞둔 예비부부, 허니문 비용 절감을 위해 직거래 업체를 찾는 신혼부부, 스드메만큼이나 중요한 신혼여행을 꼼꼼하게 비교하고 싶은 커플들을 대상으로 합니다. 막연하게 '결혼 준비 어떻게 시작할까' 고민하는 분들에게 전문적인 예산 컨설팅과 여행지 큐레이션을 제공하여 준비 과정을 보다 효율적으로 안내합니다.",
+    "exhibitor_highlights": [
+      "허니문 여행사",
+      "신혼여행 맞춤 컨설팅 업체",
+      "허니문 안심 보험 서비스"
+    ],
+    "comparison_hooks": [
+      "중간 거품을 뺀 허니문 직거래 시스템",
+      "22만 쌍이 선택한 신뢰의 브랜드",
+      "지역별 단독 프로모션 및 최고가 할인 보장"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "대전 허니문 박람회",
+      "허니문 여행사 추천",
+      "결혼 준비 체크리스트",
+      "신혼여행지 추천",
+      "허니문 직거래 장점",
+      "대전 웨딩 박람회 일정",
+      "2027 결혼 준비",
+      "신혼여행 비용 절약",
+      "허니문 보험이란",
+      "대전 신혼여행 상담"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "대전 웨딩 박람회 전체 일정",
+        "category": "wedding_event"
+      },
+      {
+        "anchor": "허니문 준비 꿀팁 보기",
+        "category": "honeymoon_guide"
+      }
+    ],
+    "semantic_keywords": [
+      "신혼여행",
+      "허니문",
+      "직거래",
+      "패키지",
+      "결혼준비",
+      "예비부부",
+      "맞춤여행",
+      "여행사",
+      "할인",
+      "프로모션"
+    ]
+  },
+  "social_meta": {
+    "og_title": "대전 팜투어 허니문 박람회 | 신혼여행 특가",
+    "og_description": "1월 2일~3일 대전 대자빌딩! 2027 예비부부를 위한 신혼여행 직거래 특가전. 지금 신청하고 다양한 사은품과 혜택을 받으세요.",
+    "hashtags": [
+      "#대전웨딩박람회",
+      "#대전허니문박람회",
+      "#팜투어",
+      "#신혼여행준비",
+      "#결혼준비",
+      "#예비부부",
+      "#신혼여행지추천",
+      "#허니문직거래",
+      "#대전결혼",
+      "#2027결혼"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/palmfair03/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_SmK2slqewWUfBXYfq.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_dI9B3aVfLeliqQWlghccDtVE8xVWye.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_wTrIZYuwj.jpg"
+  },
+  "updated_at": "2026-12-28 13:04:13",
+  "revenue": 35000
+}
