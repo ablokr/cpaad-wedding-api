@@ -1,0 +1,208 @@
+{
+  "idx": 1360,
+  "campaign_id": "wedingcrowd45",
+  "gather_name": "수원 웨딩크라우드 웨딩박람회",
+  "organizer_name": "웨딩크라우드",
+  "seo_metadata": {
+    "title": "수원 웨딩크라우드 웨딩박람회 | 삼성스토어 AK수원 상담 혜택",
+    "meta_description": "2027년 1월 수원 웨딩크라우드 웨딩박람회 개최! 삼성스토어 AK수원 방문 시 상담·계약 혜택과 캐스퍼 경품 이벤트까지. 지금 바로 사전등록하고 결혼 준비의 첫 단추를 완벽하게 끼워보세요.",
+    "keywords": [
+      "수원웨딩박람회",
+      "경기결혼박람회",
+      "수원스드메",
+      "삼성스토어AK수원",
+      "웨딩크라우드",
+      "수원웨딩홀",
+      "결혼준비박람회",
+      "신혼여행박람회",
+      "예물예복",
+      "웨딩상담이벤트"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 시작, 어디서부터 어떻게 해야 할지 고민하고 계신가요? 수원 웨딩크라우드 웨딩박람회는 예비부부님들을 위한 맞춤형 웨딩 정보를 한자리에서 비교하고 합리적으로 선택할 수 있도록 돕는 실속 있는 자리입니다.",
+    "benefits_description": "이번 박람회에서는 방문만 해도 스타벅스 기프트카드와 청첩장 15% 할인권 등 풍성한 방문객 혜택이 준비되어 있습니다. 또한, 계약자분들께는 에어프라이어와 같은 실속 있는 사은품부터 허니문 여행권까지 다양한 혜택을 제공합니다. 상담을 통해 스드메 패키지의 포함 내역을 꼼꼼히 확인하시고, 예비부부님을 위한 맞춤형 재무 설계 컨설팅까지 함께 받아보세요. 상담 중 궁금한 점은 현장 전문가에게 직접 질문하며 후회 없는 선택을 하시길 바랍니다.",
+    "summary_for_search": "2027년 1월 16일~17일, 삼성스토어 AK수원에서 열리는 수원 웨딩크라우드 웨딩박람회. 상담 및 계약 시 제공되는 다양한 사은품과 최적가 허니문 패키지를 지금 확인해보세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "수원 초대형 웨딩박람회, 캐스퍼를 잡을 기회!",
+    "secondary_headline": "웨딩(스드메)+혼수 상담 시 풍성한 사은품과 특별한 할인 혜택을 드립니다.",
+    "urgency_text": "01월 16일 ~ 01월 17일, 단 이틀간 진행",
+    "call_to_action_text": "지금 무료 참가 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "스타벅스 기프트카드 증정",
+      "청첩장 15% 할인권",
+      "참가자 100% 사은품 증정"
+    ],
+    "contract_benefits": [
+      "캐스퍼 경품 추첨 기회",
+      "웨딩(스드메)+혼수 계약 시 사은품(에어프라이어 등)",
+      "허니문 최적가 보장",
+      "삼성 가전 특별 할인 및 혼수 패키지 혜택"
+    ],
+    "special_events": [
+      "삼성 AI 가전 페스티벌 공동 진행",
+      "신혼부부 재무 설계 컨설팅"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17",
+      "display_date": "01월 16일(토) ~ 01월 17일(일)",
+      "original_display_date": "01월 16일(토) ~ 01월 17일(일)"
+    },
+    "location": {
+      "sido": "경기",
+      "sido_en": "gyeonggi",
+      "sigungu": "수원시",
+      "sigungu_en": "suwon",
+      "address": "경기 수원시 팔달구 덕영대로 924 AK플라자 5층",
+      "venue": "삼성스토어 AK수원",
+      "parking_info": "대중교통 이용 권장 또는 현장 문의",
+      "region_code": "gyeonggi"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "예식 예정일"
+    ],
+    "gift_conditions": "참가 신청 후 현장 방문 및 상담 완료 시 제공 (상세 조건은 주최 측 확인 요망)",
+    "trust_indicators": [
+      "웨딩크라우드 공식 개최",
+      "삼성스토어와 함께하는 신뢰 있는 브랜드 협업",
+      "검증된 스드메·혼수 업체 입점"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "수원 웨딩크라우드 웨딩박람회",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-17",
+      "location": {
+        "@type": "Place",
+        "name": "삼성스토어 AK수원",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "경기 수원시",
+          "addressCountry": "KR"
+        }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "웨딩크라우드",
+        "url": "https://ad.cpaad.co.kr/wedingcrowd45/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "박람회 무료 참가는 어떻게 하나요?",
+        "answer": "상단 페이지의 참가 신청 양식을 통해 정보를 입력하고 사전등록을 완료하시면 무료로 입장하실 수 있습니다."
+      },
+      {
+        "question": "상담 시 어떤 혜택을 받나요?",
+        "answer": "방문 상담만으로도 스타벅스 기프트카드 등 방문객 전용 사은품을 받으실 수 있으며, 상세 내용은 현장에서 확인 가능합니다."
+      },
+      {
+        "question": "스드메 비용은 얼마인가요?",
+        "answer": "업체별, 패키지 구성별로 상이하므로 박람회 현장에서 상담을 통해 정확한 견적을 확인하는 것이 좋습니다."
+      },
+      {
+        "question": "주차는 가능한가요?",
+        "answer": "장소인 삼성스토어 AK수원 주차 시설을 이용하실 수 있으나, 자세한 주차 안내는 방문 전 주최 측에 확인 부탁드립니다."
+      },
+      {
+        "question": "예물이나 혼수 가전도 볼 수 있나요?",
+        "answer": "네, 예물, 예복, 가전, 신혼여행 등 결혼 준비에 필요한 모든 카테고리 업체가 입점하여 상담 가능합니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞두고 막막함을 느끼는 예비부부, 효율적인 스드메 패키지 구성과 혼수 가전을 고민하는 6개월 이내 예식 예정자, 그리고 바쁜 일상 속에서 여러 업체를 비교해야 하는 실속파 신혼부부님들을 대상으로 합니다. 막연하게 '결혼 준비 어떻게 시작하지?'라고 생각하는 분들께, 전문가의 1:1 상담과 현장에서만 제공되는 특별한 견적을 통해 시간과 비용을 동시에 절약할 수 있는 구체적인 가이드를 제시합니다.",
+    "exhibitor_highlights": [
+      "스드메(스튜디오·드레스·메이크업) 패키지",
+      "혼수 가전(삼성스토어)",
+      "허니문 여행사",
+      "예물·예복 브랜드",
+      "웨딩홀 컨설팅",
+      "신혼부부 재무 설계"
+    ],
+    "comparison_hooks": [
+      "삼성스토어 제휴를 통한 가전·혼수 통합 혜택 강화",
+      "수원 지역 초대형 규모의 다양한 입점 업체 비교",
+      "참가자 100% 증정 사은품 및 캐스퍼 경품 이벤트 차별화"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "수원 웨딩박람회 일정",
+      "웨딩박람회 준비물",
+      "스드메 패키지 가격대",
+      "신혼여행지 추천",
+      "결혼 준비 체크리스트",
+      "웨딩 박람회 계약 주의사항",
+      "수원 웨딩홀 대관료",
+      "웨딩 박람회 상담 후기",
+      "예물 예복 브랜드 추천",
+      "혼수 가전 할인 행사"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "수원 웨딩홀 정보 더보기",
+        "category": "wedding_hall"
+      },
+      {
+        "anchor": "결혼 준비 가이드 모음",
+        "category": "planning_guide"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "웨딩스튜디오",
+      "신혼여행",
+      "맞춤정장",
+      "예물",
+      "결혼준비",
+      "웨딩플래너"
+    ]
+  },
+  "social_meta": {
+    "og_title": "수원 웨딩박람회, 상담만 해도 사은품!",
+    "og_description": "삼성스토어 AK수원에서 열리는 초대형 웨딩박람회. 지금 신청하고 다양한 혜택과 캐스퍼 경품의 주인공이 되어보세요.",
+    "hashtags": [
+      "#수원웨딩박람회",
+      "#결혼준비",
+      "#수원스드메",
+      "#웨딩박람회혜택",
+      "#수원예신",
+      "#삼성스토어AK수원",
+      "#허니문",
+      "#혼수준비",
+      "#예비부부",
+      "#웨딩박람회일정"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/wedingcrowd45/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_LpnhlZ1HIW7yPYswjty4NX6ALRd4ORg.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_RjBD5dFqLBoKG4QwjBSXU3Pt2.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_7JfySN1JNgZEUzk.jpg"
+  },
+  "updated_at": "2026-12-29 14:01:17",
+  "revenue": 30000
+}
