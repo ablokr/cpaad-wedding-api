@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total_count": 153,
+    "total_count": 157,
     "region_count": 15,
     "district_count": 49,
-    "updated_at": "2026-12-29 13:03:24"
+    "updated_at": "2026-12-29 16:02:15"
   },
   "items": [
     {
@@ -522,7 +522,7 @@
       "sigungu": "해운대구",
       "region_en": "busan",
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202410/2337ea9ac0ebeb271ae4fe609b8d7149_HbSgtLSHXKdVjViZzEDvU.jpg",
-      "updated_at": "2026-12-15 16:00:19",
+      "updated_at": "2026-12-29 16:00:30",
       "revenue": 30000
     },
     {
@@ -1159,7 +1159,7 @@
       "sigungu": "동구",
       "region_en": "gwangju",
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_jp9WPxRjJhm7bgmAVDXhkZWIN5.jpg",
-      "updated_at": "2026-12-22 19:01:41",
+      "updated_at": "2026-12-29 16:01:01",
       "revenue": 30000
     },
     {
@@ -1202,6 +1202,7 @@
       "revenue": 30000
     },
     {
+      "idx": 1913,
       "campaign_id": "wwedding20",
       "gather_name": "울산 현대백화점 W웨딩박람회",
       "display_date": "01월 09일(토) ~ 01월 10일(일)",
@@ -1210,7 +1211,8 @@
       "sigungu": "남구",
       "region_en": "ulsan",
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_NABkOEf53wW7ngrj2G9.jpg",
-      "updated_at": "2026-12-24 13:02:50"
+      "updated_at": "2026-12-24 13:02:50",
+      "revenue": 30000
     },
     {
       "idx": 1069,
@@ -1651,7 +1653,7 @@
       "sigungu": "서구",
       "region_en": "gwangju",
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_VFBPk1QLV7b6t5FbvGw8z8Tz7.jpg",
-      "updated_at": "2026-12-28 16:27:12",
+      "updated_at": "2026-12-29 16:00:46",
       "revenue": 30000
     },
     {
@@ -1941,6 +1943,7 @@
       "revenue": 30000
     },
     {
+      "idx": 1851,
       "campaign_id": "wedingcrowd115",
       "gather_name": "서울 영등포 웨딩크라우드 웨딩박람회",
       "display_date": "01월 16일(토) ~ 01월 17일(일)",
@@ -1949,7 +1952,8 @@
       "sigungu": "영등포구",
       "region_en": "seoul",
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_ZlFzSCfcG8Iwl.jpg",
-      "updated_at": "2026-12-29 13:02:25"
+      "updated_at": "2026-12-29 13:02:25",
+      "revenue": 30000
     },
     {
       "idx": 1084,
@@ -1989,6 +1993,56 @@
       "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_vgCt6NtTYsvYod2YZcGrJOeJ3UpnG.jpg",
       "updated_at": "2026-12-29 13:03:24",
       "revenue": 30000
+    },
+    {
+      "campaign_id": "reveweddingH23",
+      "gather_name": "원주 AK 허니문박람회",
+      "display_date": "01월 23일(토) ~ 01월 24일(일)",
+      "venue": "AKPLAZA원주점 특별행사장",
+      "sido": "강원",
+      "sigungu": "원주시",
+      "region_en": "gangwon",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_VoxQsJfTvfp4BNX11VSteMy75gp.jpg",
+      "updated_at": "2026-12-29 16:01:30"
+    },
+    {
+      "idx": 1899,
+      "campaign_id": "reveweddingH24",
+      "gather_name": "부천 신혼여행 박람회",
+      "display_date": "01월 23일(토) ~ 01월 24일(일)",
+      "venue": "롯데백화점 중동점 9층",
+      "sido": "경기",
+      "sigungu": "부천시",
+      "region_en": "gyeonggi",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_bLvgqP2KccI8Letbp.jpg",
+      "updated_at": "2026-12-29 16:01:46",
+      "revenue": 50000
+    },
+    {
+      "idx": 1784,
+      "campaign_id": "revewedding23",
+      "gather_name": "원주 AK 웨딩박람회",
+      "display_date": "01월 23일(토) ~ 01월 24일(일)",
+      "venue": "AKPLAZA원주점 특별행사장",
+      "sido": "강원",
+      "sigungu": "원주시",
+      "region_en": "gangwon",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_GrxzOLIuRFdxv8CKT.jpg",
+      "updated_at": "2026-12-29 16:02:00",
+      "revenue": 50000
+    },
+    {
+      "idx": 1793,
+      "campaign_id": "revewedding24",
+      "gather_name": "부천 웨딩 박람회",
+      "display_date": "01월 23일(토) ~ 01월 24일(일)",
+      "venue": "롯데백화점 중동점 9층",
+      "sido": "경기",
+      "sigungu": "부천시",
+      "region_en": "gyeonggi",
+      "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_ZThwPEYQq7Az9GgrIQIV3EX.jpg",
+      "updated_at": "2026-12-29 16:02:15",
+      "revenue": 50000
     }
   ]
 }
