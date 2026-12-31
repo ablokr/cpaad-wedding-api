@@ -1,0 +1,213 @@
+{
+  "idx": 1905,
+  "campaign_id": "theshirleywedding15",
+  "gather_name": "하남 더셜리 웨딩페어",
+  "organizer_name": "더셜리",
+  "seo_metadata": {
+    "title": "하남 웨딩박람회 | 신세계 스타필드 하남점 결혼 준비 혜택 및 무료 초대권",
+    "meta_description": "2027년 1월 23일~24일 신세계 스타필드 하남점 개최! 더셜리 웨딩페어에서 스드메 최대 30% 할인, 혼수 40% 할인 혜택을 확인하세요. 사전 예약 시 특별 선물 증정.",
+    "keywords": [
+      "하남웨딩박람회",
+      "스타필드하남웨딩박람회",
+      "경기결혼박람회",
+      "스드메할인",
+      "혼수박람회",
+      "결혼준비비용",
+      "신혼부부혜택",
+      "하남결혼준비",
+      "웨딩패키지",
+      "웨딩홀상담"
+    ]
+  },
+  "detailed_content": {
+    "intro_text": "결혼 준비의 첫 단추, 어디서부터 어떻게 시작해야 할지 막막하신가요? 2027년 1월 23일부터 양일간 신세계백화점 스타필드 하남점에서 열리는 '더셜리 웨딩페어'는 예비부부의 고민을 한 번에 해결해 드릴 특별한 기회입니다.",
+    "benefits_description": "이번 웨딩페어에서는 스드메 최대 30% 할인과 혼수 40% 파격 할인을 제공하며, 방문하시는 모든 분들께 프리미엄 건강검진권, 예단 세트 등 풍성한 선물 보따리를 드립니다. 현장에서 1:1 전문 상담을 통해 나만의 맞춤 웨딩 플랜을 설계하고, 실속 있는 가격으로 품격 있는 결혼식을 준비해 보세요. 선착순 방문객을 위한 추가 이벤트도 마련되어 있으니 이번 주말을 놓치지 마세요.",
+    "summary_for_search": "1월 23일~24일 스타필드 하남점에서 열리는 더셜리 웨딩페어! 스드메 30%, 혼수 40% 할인 혜택과 상담 시 특별 선물까지. 성공적인 결혼 준비를 위한 하남 웨딩박람회를 지금 사전 예약하세요."
+  },
+  "marketing_hooks": {
+    "primary_headline": "2027년 첫 웨딩페어, 스타필드 하남점 대공개! 최대 40% 할인",
+    "secondary_headline": "결혼 준비의 모든 것, 스드메부터 신혼여행까지 한곳에서 비교하고 혜택받으세요.",
+    "urgency_text": "단 2일간 진행되는 특별 혜택! 선착순 마감 주의",
+    "call_to_action_text": "무료 초대권 신청하기"
+  },
+  "benefits": {
+    "visit_gifts": [
+      "프리미엄 건강검진권",
+      "플루바디 세트 300ml",
+      "유전자 키트",
+      "초콜릿 미니 무무산",
+      "마스크팩 1박스"
+    ],
+    "contract_benefits": [
+      "스드메 최대 30% 할인",
+      "혼수 전 품목 최대 40% 할인",
+      "예식장 대관료 할인 및 무료 섭외",
+      "허니문 여행지 맞춤 특전"
+    ],
+    "special_events": [
+      "1:1 맞춤 웨딩 컨설팅",
+      "VIP 메이크업 업그레이드",
+      "웨딩 드레스 컬렉션 전시",
+      "혼수 가전/가구 특별 상담"
+    ]
+  },
+  "event_details": {
+    "event": {
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-24",
+      "display_date": "01월 23일(토) ~ 01월 24일(일)",
+      "original_display_date": "01월 23일(토) ~ 01월 24일(일)"
+    },
+    "location": {
+      "sido": "경기",
+      "sido_en": "gyeonggi",
+      "sigungu": "하남시",
+      "sigungu_en": "hanam",
+      "address": "경기 하남시 미사대로 750",
+      "venue": "신세계백화점 스타필드하남점 B1 특별행사장",
+      "parking_info": "스타필드 하남점 주차장 이용 가능",
+      "region_code": "gyeonggi"
+    }
+  },
+  "conversion_and_trust": {
+    "required_form_fields": [
+      "이름",
+      "연락처",
+      "예식 예정일"
+    ],
+    "gift_conditions": "사전 예약 후 방문 상담 완료 시 증정",
+    "trust_indicators": [
+      "스타필드 하남점 공식 개최",
+      "전문 웨딩 플래너 1:1 상담",
+      "입점 업체 정찰제 운영",
+      "투명한 견적 비교 시스템"
+    ]
+  },
+  "structured_data": {
+    "event_schema": {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "하남 더셜리 웨딩페어",
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-24",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": {
+        "@type": "Place",
+        "name": "신세계백화점 스타필드하남점",
+        "address": "경기 하남시"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "더셜리",
+        "url": "https://ad.cpaad.co.kr/theshirleywedding15/"
+      }
+    },
+    "faq_schema": [
+      {
+        "question": "방문 상담 시 정말 무료인가요?",
+        "answer": "네, 사전 신청 후 방문하시면 별도의 비용 없이 1:1 웨딩 전문가 상담 및 사은품 혜택을 받으실 수 있습니다."
+      },
+      {
+        "question": "주차는 가능한가요?",
+        "answer": "신세계 스타필드 하남점의 대형 주차장을 편리하게 이용하실 수 있습니다."
+      },
+      {
+        "question": "사전 예약은 꼭 해야 하나요?",
+        "answer": "현장 혼잡을 방지하고 예약자 전용 특별 사은품과 추가 할인 혜택을 제공해 드리기 위해 사전 예약 권장드립니다."
+      },
+      {
+        "question": "어떤 업체들이 참여하나요?",
+        "answer": "드레스샵, 스튜디오, 메이크업, 예물, 예복, 가전 등 결혼 준비에 필요한 모든 카테고리의 엄선된 브랜드가 참여합니다."
+      },
+      {
+        "question": "예식 날짜가 아직 확정되지 않았는데 가도 되나요?",
+        "answer": "네, 충분히 방문 가능합니다. 전문가와 상담하며 대략적인 결혼 준비 일정과 예산을 세우는 좋은 계기가 될 것입니다."
+      }
+    ]
+  },
+  "content_depth": {
+    "target_audience_description": "결혼을 앞둔 예비부부, 효율적인 결혼 준비를 위해 스드메 업체 견적을 비교 중인 커플, 결혼 준비를 어떻게 시작해야 할지 막막한 초보 신혼부부에게 최적화된 행사입니다. 웨딩홀 섭외부터 허니문, 혼수까지 한 번에 끝내고 싶은 바쁜 직장인 예비부부에게 전문적인 1:1 맞춤 가이드를 제공하여 준비 기간을 획기적으로 줄여드립니다.",
+    "exhibitor_highlights": [
+      "스드메 패키지 전문 업체",
+      "프리미엄 웨딩 드레스 컬렉션",
+      "허니문 전문 여행사",
+      "예물 및 명품 예복 브랜드",
+      "웨딩홀 섭외 전문 데스크"
+    ],
+    "comparison_hooks": [
+      "백화점 내 개최로 이동 편의성 및 신뢰도 극대화",
+      "타 박람회 대비 계약 사은품 혜택 강화",
+      "전문 플래너의 1:1 맞춤 컨설팅 보장"
+    ]
+  },
+  "search_cluster": {
+    "related_queries": [
+      "웨딩박람회 준비물",
+      "스드메 계약 시 주의사항",
+      "하남 웨딩홀 추천",
+      "혼수가전 준비 팁",
+      "웨딩 박람회 사은품 비교",
+      "결혼 준비 체크리스트",
+      "신혼여행지 추천",
+      "스드메 패키지 가격대",
+      "웨딩플래너 상담 비용",
+      "예복 투어 팁"
+    ],
+    "internal_link_anchors": [
+      {
+        "anchor": "스드메 패키지 상세 보기",
+        "category": "wedding_services"
+      },
+      {
+        "anchor": "웨딩홀 추천 리스트",
+        "category": "venues"
+      },
+      {
+        "anchor": "신혼여행지 특가 보기",
+        "category": "honeymoon"
+      }
+    ],
+    "semantic_keywords": [
+      "스드메",
+      "혼수",
+      "예식장",
+      "웨딩홀",
+      "부케",
+      "혼수가전",
+      "신혼여행",
+      "웨딩드레스",
+      "결혼박람회",
+      "예물"
+    ]
+  },
+  "social_meta": {
+    "og_title": "하남 웨딩페어! 스드메 30% 할인 혜택",
+    "og_description": "신세계 스타필드 하남점에서 열리는 웨딩박람회! 지금 사전 예약하고 사은품 혜택 챙기세요.",
+    "hashtags": [
+      "#하남웨딩박람회",
+      "#결혼준비",
+      "#스타필드하남",
+      "#웨딩페어",
+      "#스드메할인",
+      "#예비부부",
+      "#웨딩박람회후기",
+      "#신혼여행",
+      "#혼수준비",
+      "#결혼박람회"
+    ]
+  },
+  "campaign_assets": {
+    "target_url": "https://ad.cpaad.co.kr/theshirleywedding15/",
+    "mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_xIKbpDMIjG.jpg",
+    "thumbnail": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_BGOpYCO2RqCTuf.jpg",
+    "thumbnail2": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_6EUSfjKzNogdM.jpg"
+  },
+  "updated_at": "2026-12-31 13:13:37",
+  "revenue": 30000
+}
