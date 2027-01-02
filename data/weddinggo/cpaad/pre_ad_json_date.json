@@ -1,7 +1,7 @@
 {
   "description": "[배너] ad_mainvisual = 700x300, ad_thumbnail = 320x320, ad_thumbnail2 = 250x100 [지역] 서울 = capital, 경기도 = gyeonggi, 인천 = incheon, \t충청도 = chungcheong, 전라도 = jeolla, 강원도 = gangwon, 경상도 = gyeongsang, 부산 = busan, 제주 = jeju, 기타 = etc [정보] ad_url = 배너 클릭시 링크 URL (예 : //ad.cpaad.co.kr/광고아이디/홍보회원아이디), gather_name = 광고명, ad_info = 홍보문, ad_date = 행사일자, ad_location = 행사장소",
   "api_version": "1.0",
-  "last_updated": "2027-01-02T10:00:04Z",
+  "last_updated": "2027-01-02T13:00:04Z",
   "total_ad_count": 161,
   "advertisements": {
     "iniwedding05": {
@@ -2130,6 +2130,32 @@
       },
       "revenue": 30000
     },
+    "wwedding_mbexco01": {
+      "idx": 1332,
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202410/2337ea9ac0ebeb271ae4fe609b8d7149_XNhbRHfEUCCtfmZ1.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202410/2337ea9ac0ebeb271ae4fe609b8d7149_HbSgtLSHXKdVjViZzEDvU.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202410/2337ea9ac0ebeb271ae4fe609b8d7149_au3P8O92kC4A5.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/wwedding_mbexco01/",
+      "region": "busan",
+      "gather_name": "부산 MBC 벡스코 웨딩페어",
+      "ad_info": "부산MBC 주최! 믿을 수 있는 부산MBC웨딩페어",
+      "ad_year": "2027",
+      "ad_date": "01월 22일(금) ~ 01월 24일(일)",
+      "ad_location": "부산광역시 해운대구 APEC로 30||(우동 1413-4)||벡스코 제2전시장 1층 4F홀",
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-24",
+      "preprocessed": {
+        "location": {
+          "sido": "부산",
+          "sido_en": "busan",
+          "sigungu": "해운대구",
+          "sigungu_en": "haeundae",
+          "address": "부산광역시 해운대구 APEC로 30",
+          "venue": "벡스코 제2전시장 1층 4F홀"
+        }
+      },
+      "revenue": 30000
+    },
     "wwedding04": {
       "idx": 1210,
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202509/568762912459e51e2cbac9155f241418_hxXOVYaNHozpf.jpg",
@@ -2181,32 +2207,6 @@
         }
       },
       "revenue": 35000
-    },
-    "wwedding_mbexco01": {
-      "idx": 1332,
-      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202410/2337ea9ac0ebeb271ae4fe609b8d7149_XNhbRHfEUCCtfmZ1.jpg",
-      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202410/2337ea9ac0ebeb271ae4fe609b8d7149_HbSgtLSHXKdVjViZzEDvU.jpg",
-      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202410/2337ea9ac0ebeb271ae4fe609b8d7149_au3P8O92kC4A5.jpg",
-      "ad_url": "https://ad.cpaad.co.kr/wwedding_mbexco01/",
-      "region": "busan",
-      "gather_name": "부산 MBC 벡스코 웨딩페어",
-      "ad_info": "부산MBC 주최! 믿을 수 있는 부산MBC웨딩페어",
-      "ad_year": "2027",
-      "ad_date": "01월 22일(금) ~ 01월 24일(일)",
-      "ad_location": "부산광역시 해운대구 APEC로 30||(우동 1413-4)||벡스코 제2전시장 1층 4F홀",
-      "start_date": "2027-01-22",
-      "end_date": "2027-01-24",
-      "preprocessed": {
-        "location": {
-          "sido": "부산",
-          "sido_en": "busan",
-          "sigungu": "해운대구",
-          "sigungu_en": "haeundae",
-          "address": "부산광역시 해운대구 APEC로 30",
-          "venue": "벡스코 제2전시장 1층 4F홀"
-        }
-      },
-      "revenue": 30000
     },
     "charlesWedBusan12": {
       "idx": 1544,
@@ -3658,6 +3658,32 @@
       },
       "revenue": 30000
     },
+    "yeonwedding02": {
+      "idx": 1907,
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_WqPBp7IO5MiOXXfwTsOF4shw.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_mLzmLSQejadYKp9cu.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_Oz5Olx1AJnjUWNC5ec7oq5h.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/yeonwedding02/",
+      "region": "gyeongsang",
+      "gather_name": "대구연웨딩 웨딩박람회",
+      "ad_info": "연웨딩의 완벽한 동행서비스 가격은 다이렉트!",
+      "ad_year": "2027",
+      "ad_date": "01월 09일(토) ~ 01월 10일(일)",
+      "ad_location": "대구 북구 유통단지로 80||(산격동 1674)||인터불고엑스코",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "preprocessed": {
+        "location": {
+          "sido": "대구",
+          "sido_en": "daegu",
+          "sigungu": "북구",
+          "sigungu_en": "buk",
+          "address": "대구 북구 유통단지로 80",
+          "venue": "인터불고엑스코"
+        }
+      },
+      "revenue": 30000
+    },
     "wwedding10": {
       "idx": 1384,
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202404/2337ea9ac0ebeb271ae4fe609b8d7149_8BLGRbUHUhviM4ZY.png",
@@ -3710,32 +3736,6 @@
       },
       "revenue": 30000
     },
-    "lamour01": {
-      "idx": 1745,
-      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_H2RycAMNNdV3rJ3ccSKlPcRLaykjLzK4.jpg",
-      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_MDyeZWMnU7Mde76.jpg",
-      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_NBbmy38Ci1m7.jpg",
-      "ad_url": "https://ad.cpaad.co.kr/lamour01/",
-      "region": "gyeongsang",
-      "gather_name": "대구 라모르 웨딩박람회",
-      "ad_info": "품격있는 웨딩준비, 프리미엄 웨딩샾",
-      "ad_year": "2027",
-      "ad_date": "01월 09일(토) ~ 01월 10일(일)",
-      "ad_location": "대구 동구 동부로 149 신세계백화점 대구점 7층||(신천동 1506)||LG전자베스트샵 신세계대구점",
-      "start_date": "2027-01-09",
-      "end_date": "2027-01-10",
-      "preprocessed": {
-        "location": {
-          "sido": "대구",
-          "sido_en": "daegu",
-          "sigungu": "동구",
-          "sigungu_en": "dong",
-          "address": "대구 동구 동부로 149 신세계백화점 대구점 7층",
-          "venue": "LG전자베스트샵 신세계대구점"
-        }
-      },
-      "revenue": 30000
-    },
     "wwedding20": {
       "idx": 1913,
       "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202612/568762912459e51e2cbac9155f241418_dOblhhV5cT4UI77Vq8Lzw.jpg",
@@ -3762,28 +3762,28 @@
       },
       "revenue": 30000
     },
-    "yeonwedding02": {
-      "idx": 1907,
-      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_WqPBp7IO5MiOXXfwTsOF4shw.jpg",
-      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_mLzmLSQejadYKp9cu.jpg",
-      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202611/568762912459e51e2cbac9155f241418_Oz5Olx1AJnjUWNC5ec7oq5h.jpg",
-      "ad_url": "https://ad.cpaad.co.kr/yeonwedding02/",
+    "lamour01": {
+      "idx": 1745,
+      "ad_mainvisual": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_H2RycAMNNdV3rJ3ccSKlPcRLaykjLzK4.jpg",
+      "ad_thumbnail": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_MDyeZWMnU7Mde76.jpg",
+      "ad_thumbnail2": "https://ad.cpaad.co.kr/data/ad/202512/568762912459e51e2cbac9155f241418_NBbmy38Ci1m7.jpg",
+      "ad_url": "https://ad.cpaad.co.kr/lamour01/",
       "region": "gyeongsang",
-      "gather_name": "대구연웨딩 웨딩박람회",
-      "ad_info": "연웨딩의 완벽한 동행서비스 가격은 다이렉트!",
+      "gather_name": "대구 라모르 웨딩박람회",
+      "ad_info": "품격있는 웨딩준비, 프리미엄 웨딩샾",
       "ad_year": "2027",
       "ad_date": "01월 09일(토) ~ 01월 10일(일)",
-      "ad_location": "대구 북구 유통단지로 80||(산격동 1674)||인터불고엑스코",
+      "ad_location": "대구 동구 동부로 149 신세계백화점 대구점 7층||(신천동 1506)||LG전자베스트샵 신세계대구점",
       "start_date": "2027-01-09",
       "end_date": "2027-01-10",
       "preprocessed": {
         "location": {
           "sido": "대구",
           "sido_en": "daegu",
-          "sigungu": "북구",
-          "sigungu_en": "buk",
-          "address": "대구 북구 유통단지로 80",
-          "venue": "인터불고엑스코"
+          "sigungu": "동구",
+          "sigungu_en": "dong",
+          "address": "대구 동구 동부로 149 신세계백화점 대구점 7층",
+          "venue": "LG전자베스트샵 신세계대구점"
         }
       },
       "revenue": 30000
